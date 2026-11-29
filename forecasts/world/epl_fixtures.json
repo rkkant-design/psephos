@@ -1,6 +1,6 @@
 {
  "source": "https://fixturedownload.com/feed/json/epl-2026",
- "fetched_utc": "2026-11-28T14:39:26+00:00",
+ "fetched_utc": "2026-11-29T14:40:08+00:00",
  "fixtures": [
   {
    "MatchNumber": 1,
@@ -1342,9 +1342,9 @@
    "HomeTeam": "Leeds",
    "AwayTeam": "Coventry",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 3,
+   "AwayTeamScore": 0,
+   "Winner": "Leeds"
   },
   {
    "MatchNumber": 118,
@@ -1354,9 +1354,9 @@
    "HomeTeam": "Man Utd",
    "AwayTeam": "Brentford",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 0,
+   "AwayTeamScore": 4,
+   "Winner": "Brentford"
   },
   {
    "MatchNumber": 116,
@@ -1366,9 +1366,9 @@
    "HomeTeam": "Ipswich",
    "AwayTeam": "Aston Villa",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 2,
+   "AwayTeamScore": 2,
+   "Winner": "Draw"
   },
   {
    "MatchNumber": 114,
