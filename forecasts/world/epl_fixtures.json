@@ -1,6 +1,6 @@
 {
  "source": "https://fixturedownload.com/feed/json/epl-2026",
- "fetched_utc": "2026-11-30T07:49:15+00:00",
+ "fetched_utc": "2026-11-30T17:36:31+00:00",
  "fixtures": [
   {
    "MatchNumber": 1,
@@ -1378,9 +1378,9 @@
    "HomeTeam": "Everton",
    "AwayTeam": "Liverpool",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 1,
+   "AwayTeamScore": 1,
+   "Winner": "Draw"
   },
   {
    "MatchNumber": 112,
@@ -1390,9 +1390,9 @@
    "HomeTeam": "Brighton",
    "AwayTeam": "Newcastle",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 0,
+   "AwayTeamScore": 1,
+   "Winner": "Newcastle"
   },
   {
    "MatchNumber": 113,
@@ -1402,9 +1402,9 @@
    "HomeTeam": "Crystal Palace",
    "AwayTeam": "Hull",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 2,
+   "AwayTeamScore": 3,
+   "Winner": "Hull"
   },
   {
    "MatchNumber": 115,
@@ -1414,9 +1414,9 @@
    "HomeTeam": "Fulham",
    "AwayTeam": "Bournemouth",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 1,
+   "AwayTeamScore": 2,
+   "Winner": "Bournemouth"
   },
   {
    "MatchNumber": 120,
@@ -1426,9 +1426,9 @@
    "HomeTeam": "Sunderland",
    "AwayTeam": "Spurs",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 0,
+   "AwayTeamScore": 2,
+   "Winner": "Spurs"
   },
   {
    "MatchNumber": 111,
@@ -1438,9 +1438,9 @@
    "HomeTeam": "Arsenal",
    "AwayTeam": "Man City",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 2,
+   "AwayTeamScore": 2,
+   "Winner": "Draw"
   },
   {
    "MatchNumber": 125,
