@@ -1,0 +1,29 @@
+{
+ "matchweek": 13,
+ "built_utc": "2026-11-30T06:30:00+00:00",
+ "market": {
+  "source": "oddschecker.com PL coupon best-price 1X2 (all 10 fixtures)",
+  "source_url": "https://www.oddschecker.com/football/english/premier-league",
+  "fetched_utc": "2026-11-30T06:30:00+00:00",
+  "odds_date": "2026-11-30",
+  "odds_format": "fractional",
+  "note": "Best available price per outcome from the oddschecker PL Match Result coupon, fetched in the built-in browser 2026-11-30, 1-3 days before kickoff. All 10 MW13 fixtures present (single source).",
+  "odds": {
+   "EPL2627-M121": {"home": "6/5", "draw": "27/10", "away": "23/10"},
+   "EPL2627-M122": {"home": "1/1", "draw": "11/4", "away": "27/10"},
+   "EPL2627-M123": {"home": "13/4", "draw": "11/4", "away": "19/20"},
+   "EPL2627-M124": {"home": "4/6", "draw": "7/2", "away": "19/5"},
+   "EPL2627-M125": {"home": "7/5", "draw": "11/4", "away": "41/20"},
+   "EPL2627-M126": {"home": "3/1", "draw": "13/5", "away": "20/21"},
+   "EPL2627-M127": {"home": "11/25", "draw": "4/1", "away": "13/2"},
+   "EPL2627-M128": {"home": "11/17", "draw": "7/2", "away": "23/5"},
+   "EPL2627-M129": {"home": "5/4", "draw": "3/1", "away": "2/1"},
+   "EPL2627-M130": {"home": "3/4", "draw": "3/1", "away": "4/1"}
+  }
+ },
+ "midweek_matches": {
+  "source": "Window = 4 calendar days before each MW13 kickoff (27 Nov - 2 Dec 2026). UEFA MD5 fell 24-26 Nov (per the MW12 context, Wikipedia league-phase pages) - outside the window; next UEFA league-phase matchday is the week of 7 Dec; EFL Cup QF is the week of 14 Dec. The only matches in the window are PL MW12 (PL-to-PL, excluded by the v2 basis definition).",
+  "fetched_utc": "2026-11-30T06:30:00+00:00",
+  "matches": []
+ }
+}

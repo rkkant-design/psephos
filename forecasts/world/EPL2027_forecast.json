@@ -2,40 +2,40 @@
  "domain": "Football",
  "entity_probs": {
   "market": {
-   "Arsenal": 0.7534,
-   "Brighton": 0.0591,
-   "Chelsea": 0.008,
-   "Liverpool": 0.1116,
-   "Man City": 0.0478
+   "Arsenal": 0.7473,
+   "Brighton": 0.0383,
+   "Chelsea": 0.0031,
+   "Liverpool": 0.1328,
+   "Man City": 0.0586
   },
   "model": {
-   "Arsenal": 0.8259,
-   "Aston Villa": 0.0001,
-   "Bournemouth": 0.0048,
-   "Brentford": 0.0001,
-   "Brighton": 0.0737,
-   "Chelsea": 0.0004,
+   "Arsenal": 0.8097,
+   "Aston Villa": 0.0003,
+   "Bournemouth": 0.018,
+   "Brentford": 0.0121,
+   "Brighton": 0.0455,
+   "Chelsea": 0.0005,
    "Coventry": 0.0,
    "Crystal Palace": 0.0,
-   "Everton": 0.0015,
+   "Everton": 0.0004,
    "Fulham": 0.0,
-   "Hull City": 0.0,
+   "Hull City": 0.001,
    "Ipswich": 0.0,
-   "Leeds": 0.0017,
-   "Liverpool": 0.0355,
-   "Man City": 0.0559,
+   "Leeds": 0.011,
+   "Liverpool": 0.0359,
+   "Man City": 0.0634,
    "Man United": 0.0,
-   "Newcastle": 0.0,
+   "Newcastle": 0.0006,
    "Nottm Forest": 0.0,
    "Sunderland": 0.0,
-   "Tottenham": 0.0004
+   "Tottenham": 0.0016
   }
  },
  "forecast_id": "EPL2027",
- "freeze_date": "2026-11-23",
+ "freeze_date": "2026-11-30",
  "gate_rule": "2-of-3: CALL when >=2 instruments clear 0.95 the same way and none contradicts by >0.20 the other way; p_gate = median",
  "instruments": {
-  "market_source": "Bookmaker outright odds, oddschecker.com PL page best price, fetched 2026-11-23 (built-in browser), dated after MW11 (22 Nov); fractional Arsenal 1/3, Brighton 16/1, Liverpool 8/1, Man City 20/1, Chelsea 125/1",
+  "market_source": "Bookmaker outright odds, oddschecker.com PL page best price, fetched 2026-11-30 (built-in browser), dated after MW12 (29 Nov); fractional Arsenal 1/3, Liverpool 13/2, Man City 16/1, Brighton 25/1 (PL coupon outrights panel), Chelsea 325/1 (winner grid)",
   "model_note": "strength = games-played-shrunk PPG (k=12 prior games to league mean 1.37), fixed draw rate 0.24, 31 remaining games simulated independently, title by points then GD noise",
   "research_sha256": "21ae0d22a7565de8152d4aa91d093bf4e13708e09c1da3b5f78348b470438dd9"
  },
@@ -47,41 +47,41 @@
  ],
  "questions": [
   {
-   "p_gate": 0.0559,
-   "p_market": 0.0478,
-   "p_model": 0.0559,
+   "p_gate": 0.0634,
+   "p_market": 0.0586,
+   "p_model": 0.0634,
    "p_research": 0.17,
    "q": "Man City win the title",
    "verdict": "WATCH"
   },
   {
-   "p_gate": 0.7534,
-   "p_market": 0.7534,
-   "p_model": 0.8259,
+   "p_gate": 0.7473,
+   "p_market": 0.7473,
+   "p_model": 0.8097,
    "p_research": 0.6,
    "q": "Arsenal win the title",
    "verdict": "WATCH"
   },
   {
-   "p_gate": 0.8012,
-   "p_market": 0.8012,
-   "p_model": 0.8818,
+   "p_gate": 0.8059,
+   "p_market": 0.8059,
+   "p_model": 0.8731,
    "p_research": 0.77,
    "q": "Winner in {Man City, Arsenal}",
    "verdict": "WATCH"
   },
   {
    "p_gate": 0.1,
-   "p_market": 0.1116,
-   "p_model": 0.0355,
+   "p_market": 0.1328,
+   "p_model": 0.0359,
    "p_research": 0.1,
    "q": "Liverpool win the title",
    "verdict": "WATCH"
   },
   {
-   "p_gate": 0.9799,
-   "p_market": 0.9799,
-   "p_model": 0.9914,
+   "p_gate": 0.955,
+   "p_market": 0.9801,
+   "p_model": 0.955,
    "p_research": 0.95,
    "q": "Winner from current top 5",
    "verdict": "CALL-YES"
@@ -98,7 +98,7 @@
   "source": "Final official 2026-27 Premier League table (premierleague.com/tables) after the last matchday (~2027-05)"
  },
  "resolve_date": "2027-05",
- "run_at_utc": "2026-11-23T06:17:31+00:00",
+ "run_at_utc": "2026-11-30T07:52:45+00:00",
  "title": "Premier League Winner 2026-27",
  "tripwires": [
   {
