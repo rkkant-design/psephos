@@ -1,6 +1,6 @@
 {
  "source": "https://fixturedownload.com/feed/json/epl-2026",
- "fetched_utc": "2026-12-01T06:30:24+00:00",
+ "fetched_utc": "2026-12-03T05:47:18+00:00",
  "fixtures": [
   {
    "MatchNumber": 1,
@@ -1450,9 +1450,9 @@
    "HomeTeam": "Coventry",
    "AwayTeam": "Ipswich",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 2,
+   "AwayTeamScore": 0,
+   "Winner": "Coventry"
   },
   {
    "MatchNumber": 124,
