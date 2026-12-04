@@ -1,6 +1,6 @@
 {
  "source": "https://fixturedownload.com/feed/json/epl-2026",
- "fetched_utc": "2026-12-03T05:47:18+00:00",
+ "fetched_utc": "2026-12-04T06:29:08+00:00",
  "fixtures": [
   {
    "MatchNumber": 1,
@@ -1462,9 +1462,9 @@
    "HomeTeam": "Chelsea",
    "AwayTeam": "Crystal Palace",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 2,
+   "AwayTeamScore": 1,
+   "Winner": "Chelsea"
   },
   {
    "MatchNumber": 126,
@@ -1474,9 +1474,9 @@
    "HomeTeam": "Hull",
    "AwayTeam": "Nott'm Forest",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 1,
+   "AwayTeamScore": 1,
+   "Winner": "Draw"
   },
   {
    "MatchNumber": 127,
@@ -1486,9 +1486,9 @@
    "HomeTeam": "Liverpool",
    "AwayTeam": "Sunderland",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 2,
+   "AwayTeamScore": 1,
+   "Winner": "Liverpool"
   },
   {
    "MatchNumber": 128,
@@ -1498,9 +1498,9 @@
    "HomeTeam": "Man City",
    "AwayTeam": "Leeds",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 2,
+   "AwayTeamScore": 0,
+   "Winner": "Man City"
   },
   {
    "MatchNumber": 121,
@@ -1510,9 +1510,9 @@
    "HomeTeam": "Bournemouth",
    "AwayTeam": "Brighton",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 0,
+   "AwayTeamScore": 0,
+   "Winner": "Draw"
   },
   {
    "MatchNumber": 122,
@@ -1522,9 +1522,9 @@
    "HomeTeam": "Aston Villa",
    "AwayTeam": "Everton",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 2,
+   "AwayTeamScore": 1,
+   "Winner": "Aston Villa"
   },
   {
    "MatchNumber": 123,
@@ -1534,9 +1534,9 @@
    "HomeTeam": "Brentford",
    "AwayTeam": "Arsenal",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 1,
+   "AwayTeamScore": 1,
+   "Winner": "Draw"
   },
   {
    "MatchNumber": 129,
@@ -1546,9 +1546,9 @@
    "HomeTeam": "Newcastle",
    "AwayTeam": "Man Utd",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 2,
+   "AwayTeamScore": 1,
+   "Winner": "Newcastle"
   },
   {
    "MatchNumber": 130,
