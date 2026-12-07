@@ -218,7 +218,7 @@
 "match_events": 180,
 "match_events_note": "60 resolved football matches x 3 outcomes (H/D/A), binary events for calibration only",
 "total": 388,
-"cutoff": "2026-12-07",
+"cutoff": "2026-12-05",
 "revisions": "the scored probability per question is the latest run that PREDATES its resolution (a live forecast's last pre-event lock); a re-run timestamped on or after the result is never scored. Blind/backtest runs all postdate resolution and score their latest run.",
 "voids": "VOID resolutions (e.g. a curtailed season with no official champion) are excluded and logged; WATCH rows ARE scored",
 "scoring_policy": "per question the OUTCOME comes from the latest resolved row, but the scored PROBABILITIES come from the latest run that predates the resolution date (a live forecast's last pre-event lock); a re-run timestamped on/after the result can never become the scored row. Blind/backtest runs all postdate resolution, so they score their latest run as before. scores.csv carries lead_days + cohort per row.",
@@ -285,6 +285,18 @@
 "date": "2026-12-07",
 "entries": [
 {
+"title": "weekly run: PB2027 re-run on a second AAP->BJP defection wave; EPL2027 re-run with fresh price-blind research; MW12/13 scored, MW15 pre-registered (MW14 missed)",
+"items": [
+"Polls admitted: none (Wikipedia wikitext read verbatim). UP newest vote-share still Matrize 29-Sep; PB still SCORE 15-Nov; UK still Times Now Navbharat 13-Sep (DeKoder 22-Nov seat-only, already logged). Tripwires fired: one \u2014 PB ...",
+"Insider flow: +4 PB events \u2014 sitting AAP MLAs Jagroop Singh Gill (Bathinda Urban) and Kulwant Singh Bazigar (Shutrana) resigned seats and joined BJP 2-Dec; Jasbir Singh Sandhu (Amritsar West) joined BJP 4-Dec (PTI via ThePrint, Outlook, ...",
+"EPL: epl_resolve filled 16 rows \u2014 MW12's last six (favourites 1/6) and all of MW13 (favourites 6/10; skill model 0.543 vs market 0.551, first matchweek to the model). MW14 (5-6 Dec) was never pre-registered: it kicked off and finished ...",
+"World: EPL2027 \u2014 fresh PRICE-BLIND M_research by a separate agent, committed BEFORE any oddschecker fetch (sha e2dcb90a...; all citations verified; prior dossier archived EPL2027_2026-11-23.json): City 0.17 -> 0.18, Arsenal 0.60 -> 0.59, ...",
+"Asks: 0 due (1 row, already unresolvable). Republish: yes \u2014 artifact (app_data.json only; index.html byte-identical to the live copy) + GitHub Pages. Integrity: verify_ledger OK (1726 published rows, 0 failed); golden 6/6; anchors \u2014 4 ...",
+"Flagged for user, not acted on: (1) Match-skill RECOMMENDATION above (blend/switch pick source). (2) Weekly cadence skips a matchweek whenever two fall inside seven days (MW14 lost; MW17-19 over Christmas are at risk) \u2014 a mid-week ..."
+],
+"kind": "run"
+},
+{
 "title": "Re-registered Punjab Assembly 2027",
 "items": [
 "8 probabilities re-hashed; no verdict changed"
@@ -299,20 +311,6 @@
 "kind": "ledger"
 },
 {
-"title": "Scored Premier League matchweek 12",
-"items": [
-"6 fixtures resolved: favourites 1/6, mean 3-way Brier 0.808 (0.667 = guessing)"
-],
-"kind": "ledger"
-},
-{
-"title": "Scored Premier League matchweek 13",
-"items": [
-"10 fixtures resolved: favourites 6/10, mean 3-way Brier 0.543 (0.667 = guessing)"
-],
-"kind": "ledger"
-},
-{
 "title": "Pre-registered Premier League matchweek 15",
 "items": [
 "10 fixtures, probabilities locked before kickoff (sha da331f01...)"
@@ -323,6 +321,42 @@
 "title": "Research instrument priced Premier League Winner 2026-27",
 "items": [
 "5 questions, dossier hash-stamped (sha e2dcb90a...); written blind to market prices"
+],
+"kind": "ledger"
+}
+]
+},
+{
+"date": "2026-12-05",
+"entries": [
+{
+"title": "Scored Premier League matchweek 13",
+"items": [
+"1 fixtures resolved: favourites 0/1, mean 3-way Brier 0.859 (0.667 = guessing)"
+],
+"kind": "ledger"
+}
+]
+},
+{
+"date": "2026-12-04",
+"entries": [
+{
+"title": "Scored Premier League matchweek 13",
+"items": [
+"8 fixtures resolved: favourites 5/8, mean 3-way Brier 0.515 (0.667 = guessing)"
+],
+"kind": "ledger"
+}
+]
+},
+{
+"date": "2026-12-03",
+"entries": [
+{
+"title": "Scored Premier League matchweek 13",
+"items": [
+"1 fixtures resolved: favourites 1/1, mean 3-way Brier 0.448 (0.667 = guessing)"
 ],
 "kind": "ledger"
 }
@@ -346,6 +380,13 @@
 "title": "Re-registered Premier League Winner 2026-27",
 "items": [
 "5 probabilities re-hashed; no verdict changed"
+],
+"kind": "ledger"
+},
+{
+"title": "Scored Premier League matchweek 12",
+"items": [
+"6 fixtures resolved: favourites 1/6, mean 3-way Brier 0.808 (0.667 = guessing)"
 ],
 "kind": "ledger"
 },
@@ -3585,6 +3626,17 @@
 ]
 }
 ],
+"verify": {
+"manifest": "manifest_20261207T064951.json",
+"anchored_utc": "2026-12-07T06:49:51+00:00",
+"proof": "manifest_20261207T064951.json.ots",
+"anchor_status": "pending",
+"authored": "2026-12-07",
+"first_published": "2026-10-23",
+"sha": "42bc1dfcde9220c5b4016c9743d3f74c20f2e8b3f2c4b6d12218de8715eae583",
+"event_label": "Punjab poll, expected early 2027",
+"pre_event": true
+},
 "forecast_csv": "forecasts/PB2027.csv"
 },
 {
