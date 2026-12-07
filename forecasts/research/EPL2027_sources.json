@@ -1,15 +1,20 @@
 {
  "forecast_id": "EPL2027",
- "checked_at_utc": "2026-11-23T06:17:19+00:00",
+ "checked_at_utc": "2026-12-07T06:44:02+00:00",
  "min_reachable": 2,
  "questions": [
   {
    "q": "Man City win the title",
-   "reachable": 2,
+   "reachable": 3,
    "grounded": true,
    "sources": [
     {
      "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Manchester_City_F.C._season",
+     "class": "ok",
+     "status": 200
+    },
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50077292/manchester-city-guilty-charges-explained-premier-league-punishments-appeals-legal-process",
      "class": "ok",
      "status": 200
     },
@@ -22,7 +27,7 @@
   },
   {
    "q": "Arsenal win the title",
-   "reachable": 3,
+   "reachable": 4,
    "grounded": true,
    "sources": [
     {
@@ -31,7 +36,12 @@
      "status": 200
     },
     {
-     "url": "https://www.vavel.com/en/football/2026/11/21/arsenal/1280126-injuries-fpl-and-contracts-what-arteta-had-to-say-ahead-of-arsenal-s-trip-to-newcastle.html",
+     "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Arsenal_F.C._season",
+     "class": "ok",
+     "status": 200
+    },
+    {
+     "url": "https://britbrief.co.uk/sports/football/arsenal-injury-update-odegaard-saka-zubimendi-latest.html",
      "class": "ok",
      "status": 200
     },
@@ -44,11 +54,16 @@
   },
   {
    "q": "Winner in {Man City, Arsenal}",
-   "reachable": 2,
+   "reachable": 3,
    "grounded": true,
    "sources": [
     {
      "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+     "class": "ok",
+     "status": 200
+    },
+    {
+     "url": "https://www.thedailystar.net/sports/football/news/the-premier-league-title-race-losing-its-competitive-edge-4353941",
      "class": "ok",
      "status": 200
     },
@@ -61,11 +76,16 @@
   },
   {
    "q": "Liverpool win the title",
-   "reachable": 2,
+   "reachable": 3,
    "grounded": true,
    "sources": [
     {
-     "url": "https://www.espn.com/soccer/report/_/gameId/401879243",
+     "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Liverpool_F.C._season",
+     "class": "ok",
+     "status": 200
+    },
+    {
+     "url": "https://www.goal.com/en/news/chelsea-record-biggest-win-over-liverpool-in-21-years-with-3-0-premier-league-victory/bltbd120bba17ef6c27",
      "class": "ok",
      "status": 200
     },
@@ -78,7 +98,7 @@
   },
   {
    "q": "Winner from current top 5",
-   "reachable": 2,
+   "reachable": 3,
    "grounded": true,
    "sources": [
     {
@@ -87,7 +107,12 @@
      "status": 200
     },
     {
-     "url": "https://www.livescore.com/en/news/football/premier-league/brighton-rise-to-second-but-gross-insists-seagulls-arent-in-the-premier-league-title-race-football-muse/",
+     "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Brighton_%26_Hove_Albion_F.C._season",
+     "class": "ok",
+     "status": 200
+    },
+    {
+     "url": "https://www.goal.com/en/news/chelsea-record-biggest-win-over-liverpool-in-21-years-with-3-0-premier-league-victory/bltbd120bba17ef6c27",
      "class": "ok",
      "status": 200
     }

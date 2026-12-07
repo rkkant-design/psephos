@@ -3,63 +3,76 @@
   "a": 1.0,
   "b": 0.0
  },
- "committed_at_utc": "2026-11-23T06:17:26+00:00",
+ "committed_at_utc": "2026-12-07T06:44:04+00:00",
  "domain": "sport/football",
- "dossier_sha256": "21ae0d22a7565de8152d4aa91d093bf4e13708e09c1da3b5f78348b470438dd9",
+ "dossier_sha256": "e2dcb90a6b30496191e3d4411d3451fe015493cf132969859cc7d1eec5f6542c",
  "forecast_id": "EPL2027",
- "freeze_date": "2026-11-23",
- "independence_attestation": "No betting odds, prediction-market prices or forecast-aggregator numbers were fetched or consulted for this dossier. One analytics-model title probability that surfaced incidentally in a search snippet was deliberately ignored and informed no number. All probabilities derive solely from official/Wikipedia standings and results, dated form/injury/fixture news, Champions League schedule load, and the Premier League's own historical base-rate article; reference classes were set before adjusting on evidence.",
+ "freeze_date": "2026-12-07",
+ "independence_attestation": "No betting odds, prediction-market prices or forecast-aggregator numbers were fetched or consulted for this dossier. Incidental exposure, disclosed: while reading the question/entity definitions in forecasts/world/EPL2027.json (the `market` block was excluded and never read), the file's `quality_flags` text printed two stale October figures - a prediction-market price on a Man City points deduction and an analytics-model title percentage after MD5. Both were deliberately ignored and informed no number here; the sanction-risk estimate below was built only from dated news reporting on the hearing/appeal timetable. One fetched news page carried betting advertising behind an age gate; no odds were read. All probabilities derive solely from Wikipedia standings/results (updated to 6 Dec 2026), dated form/injury/fixture/disciplinary news, Champions League load, and the Premier League's own historical base-rate article; reference classes were set before adjusting on evidence.",
  "questions": [
   {
    "base_rate_used": {
-    "reference_class": "elite PL club sitting 2nd-3rd, ~6 pts behind the leader after ~12 games",
-    "source": "Premier League historical base-rate article 4475268 (7 champions came from 6+ pts behind after 12 games, several of them Man City)",
-    "value": 0.18
+    "reference_class": "elite PL club sitting 2nd, ~4 pts behind the leader after ~14 games (24 to play)",
+    "source": "Premier League historical article 4475268: 7 champions came from 6+ pts behind after 12 games (2 of them Man City), so a 4-pt deficit for the 2nd-placed side is routinely overturned; anchor set at roughly one-in-four-to-five for the nearest chaser, before any club-specific evidence",
+    "value": 0.22
    },
    "evidence": [
-    "After MW11 (table as of 22 Nov 2026): Man City 22 pts, 3rd, GD +8, 6 pts behind Arsenal but level on points with 2nd-placed Brighton",
-    "Three league defeats already incl. 3-1 at Nott'm Forest (7 Nov) and a 1-1 draw with Fulham (21 Nov) - visible inconsistency",
-    "Haaland in strong scoring form (~12 league goals); Champions League load (Napoli 24 Nov); face Arsenal away 29 Nov"
+    "Table updated to 6 Dec 2026 (MW14 complete, all clubs P14): Man City 2nd, 27 pts (W8 D3 L3, GD +10), 4 behind Arsenal (31) - the gap was 6 at the 23 Nov dossier",
+    "Recent league results: 1-1 Fulham (21 Nov), 2-2 at Arsenal (29 Nov), 2-0 Leeds (2 Dec), 1-1 at Brentford (5 Dec); press count of one win in seven league games before the Leeds win, with defeats to Aston Villa, Brighton and Nott'm Forest - a side under new manager Enzo Maresca (Guardiola resigned in summer 2026) that is not stringing wins together",
+    "Sanction overhang: on 25 Sep 2026 an independent commission found City guilty of 114 of 115 Premier League financial charges; sanction is to be set at a separate hearing with no confirmed date, an appeal is pending, and reporting conflicts on whether a decision lands before or after the new year. As of 6 Dec the Wikipedia table shows no deduction. The resolution rule says the sanctioned table is the real table, so an in-season points deduction would very likely end City's title bid",
+    "Fixtures: Chelsea (H) 12 Dec, Hull (H) 19 Dec, Newcastle (A) 26 Dec, Everton (A) 29 Dec; Arsenal at home on 31 Jan 2027 is a direct swing game; Champions League league phase ongoing (10 pts from 5)"
    ],
    "key_sources": [
     {
-     "date": "2026-11-22",
+     "date": "2026-12-06",
      "title": "2026-27 Manchester City F.C. season",
      "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Manchester_City_F.C._season"
     },
     {
+     "date": "2026-10-01",
+     "title": "Manchester City guilty charges explained: Premier League's options, how appeal works, more",
+     "url": "https://www.espn.com/soccer/story/_/id/50077292/manchester-city-guilty-charges-explained-premier-league-punishments-appeals-legal-process"
+    },
+    {
      "date": "2025-11-26",
      "title": "How many teams have won the title from six points behind after 12 matches",
      "url": "https://www.premierleague.com/en/news/4475268/how-many-teams-have-won-premier-league-title-from-six-points-behind-leaders-after-12-matches"
     }
    ],
-   "p_raw": 0.17,
-   "p_research": 0.17,
+   "p_raw": 0.18,
+   "p_research": 0.18,
    "q": "Man City win the title",
-   "reasoning_summary": "Base rate 0.18 (elite club ~6 pts back after 12 games; 7 such champions exist historically, several of them City). Upward adjustment for squad quality and the best comeback pedigree in PL history (+); downward adjustment for three league defeats already and visible early-season inconsistency (losing at Forest, drawing Fulham) plus UCL congestion (-). Net lands at 0.17, a touch below the base rate - the inconsistency outweighs the pedigree with 27 games still to play.",
-   "strongest_opposing_case": "City have the best comeback pedigree in PL history and 6 pts over 27 games is eminently recoverable; the Nov 29 Arsenal-away fixture is a swing game that could halve the gap - argues for 0.22-0.25."
+   "reasoning_summary": "Base rate 0.22 (nearest chaser, 4 pts back after 14). Football adjustments roughly cancel: gap cut from 6 to 4 and a home game against Arsenal still to come (+), but inconsistent results under a new manager and three defeats already (-), leaving ~0.23-0.24 conditional on no sanction. Then a discount for the unresolved 114-charge verdict: I put roughly a one-in-four chance on a points deduction being applied before the final table is confirmed this season (no hearing date, appeal pending, sources split on timing), and such a deduction would almost certainly be title-ending. 0.24 x ~0.76 gives 0.18. Evidence on sanction timing is thin, so the number stays close to the anchor.",
+   "strongest_opposing_case": "City clawed two points back in a fortnight while playing poorly, Haaland is scoring, they host Arsenal on 31 Jan, and the leader has drawn four in a row - on pure football a 4-point gap with 24 games left could justify 0.25+. Against that, and in the other direction, the sanction could arrive mid-season and remove them entirely, which argues for something nearer 0.12. The two pulls roughly offset."
   },
   {
    "base_rate_used": {
-    "reference_class": "PL leader by >=6 pts after ~12 games",
-    "source": "Premier League article 4475268 (raw 6/6 = 1.00 for 6+ pt leaders after 12 games, regressed heavily for the tiny n=6 sample and for this being after 11 not 12 games)",
-    "value": 0.65
+    "reference_class": "PL leader with a 4-pt cushion after ~14 games (24 to play)",
+    "source": "Premier League article 4475268: leaders by 6+ pts after 12 games are 6/6, but 7 champions came from 6+ behind at the same stage; a 4-pt lead sits below the 6-pt class, so the anchor is set a little above a coin flip (the long-run share of early-winter leaders who go on to win is about half)",
+    "value": 0.55
    },
    "evidence": [
-    "Arsenal 28 pts after 11, lead by 6; only two dropped-points games all season (2-2 at Newcastle 21 Nov; a Sept loss at Brighton); best defence",
-    "Injuries: Saka (quad, ~4 weeks), Zubimendi (hamstring), Raya (shoulder doubt), Konsa; Saliba returning",
-    "Deep unbeaten UCL run = congestion; punishing Nov-Dec run: Dortmund (24 Nov), Man City home (29 Nov), Spurs, Real Madrid (9 Dec)"
+    "Table updated to 6 Dec 2026: Arsenal 1st, 31 pts from 14 (W9 D4 L1, GF 21 GA 11, GD +10), 4 clear of Man City, 6 clear of Liverpool, 7 clear of Brighton; Arsenal are the defending champions (2025-26)",
+    "Form has stalled: four straight league draws - 2-2 at Newcastle (21 Nov), 2-2 v Man City (29 Nov), 1-1 at Brentford (2 Dec), 1-1 at Tottenham (6 Dec) - so the lead shrank from 6 to 4 since the last dossier; still only one league defeat all season",
+    "Injuries (reported 7 Dec): Saka (hamstring) not expected before the 27 Dec-New Year window; Zubimendi (hamstring) possibly back within a week or two; Odegaard has been playing through illness; Saliba back",
+    "Run-in to New Year is soft on paper: Bournemouth (H) 13 Dec, Man United (H, 19th) 20 Dec, Crystal Palace (A, 20th) 27 Dec, Fulham (A, 16th) 30 Dec, Ipswich (H, 17th) 2 Jan, Brentford (H) 5 Jan; Champions League continues (11 pts from 5, unbeaten) with Real Madrid at home on 9 Dec",
+    "Chasers are flawed: City inconsistent and carrying an unresolved sanction for 114 proven charges (any in-season deduction helps Arsenal directly); Liverpool lost 3-0 at Chelsea on 5 Dec; press notes a second-placed side on 27 or fewer points after 14 games is historically rare"
    ],
    "key_sources": [
     {
-     "date": "2026-11-22",
+     "date": "2026-12-06",
      "title": "2026-27 Premier League",
      "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League"
     },
     {
-     "date": "2026-11-21",
-     "title": "Arteta injuries update ahead of Newcastle",
-     "url": "https://www.vavel.com/en/football/2026/11/21/arsenal/1280126-injuries-fpl-and-contracts-what-arteta-had-to-say-ahead-of-arsenal-s-trip-to-newcastle.html"
+     "date": "2026-12-06",
+     "title": "2026-27 Arsenal F.C. season",
+     "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Arsenal_F.C._season"
+    },
+    {
+     "date": "2026-12-07",
+     "title": "Arsenal injury update: Odegaard, Saka, Zubimendi latest and return dates",
+     "url": "https://britbrief.co.uk/sports/football/arsenal-injury-update-odegaard-saka-zubimendi-latest.html"
     },
     {
      "date": "2025-11-26",
@@ -67,30 +80,36 @@
      "url": "https://www.premierleague.com/en/news/4475268/how-many-teams-have-won-premier-league-title-from-six-points-behind-leaders-after-12-matches"
     }
    ],
-   "p_raw": 0.6,
-   "p_research": 0.6,
+   "p_raw": 0.59,
+   "p_research": 0.59,
    "q": "Arsenal win the title",
-   "reasoning_summary": "Base rate 0.65 (6+ pt leaders after 12 games are 6/6 historically, but n=6 is tiny and this is after 11 not 12 games, so the raw 100% is regressed heavily). Downward adjustments: two capable chasers tied on 22 rather than one; a cluster of injuries (Saka, Zubimendi, Raya) during the hardest fixture stretch (City, Spurs, Real Madrid) plus UCL load. One mild upward pull from the league-best defence and only two dropped-points games all season. Net 0.60 - still the clear favourite but well short of a lock.",
-   "strongest_opposing_case": "27 games (71% of the season) remain; two capable chasers are tied on 22, not one; key injuries during the hardest fixture stretch could erase the cushion - pulls toward ~0.55."
+   "reasoning_summary": "Base rate 0.55 (4-pt leader after 14). Up: defending champions with the second-fewest goals conceded in the league and one defeat in 14 (+); a notably soft six-game run to early January (+); the nearest chaser is inconsistent and carries roughly a one-in-four risk of an in-season points deduction, which transfers probability mostly to Arsenal (+). Down: four consecutive draws, lead cut from 6 to 4, Saka out until around New Year and low goal output (-); UCL load (-). Net 0.59, a point below the 23 Nov figure (0.60): the lost lead is largely offset by rivals also dropping points and two more matchweeks elapsing.",
+   "strongest_opposing_case": "Four draws in a row is not noise for a side whose title rested on control - scoring has dried up without Saka (21 goals in 14 is the joint-lowest of the top four), 24 games (63% of the season) remain, they still have to go to the Etihad, and a deep Champions League run adds load. A 4-point lead at this stage has been overturned many times; this could reasonably be 0.50."
   },
   {
    "base_rate_used": {
-    "reference_class": "combined share of the current leader + strongest-pedigree chaser (mutually exclusive outcomes)",
-    "source": "sum of the Arsenal and Man City components",
-    "value": 0.75
+    "reference_class": "combined title share of the top two clubs in the table after ~14 games (mutually exclusive outcomes)",
+    "source": "sum of the Arsenal (0.55) and Man City (0.22) anchors above, themselves drawn from Premier League article 4475268",
+    "value": 0.77
    },
    "evidence": [
-    "Arsenal (0.60) and Man City (0.17) are the two highest-probability clubs; their sum is 0.77",
-    "The two remaining credible contenders (Brighton on GD, Liverpool on pedigree) cap this below ~0.80"
+    "Table updated to 6 Dec 2026: Arsenal 31 and Man City 27 are first and second; third-placed Liverpool are 6 off the top, Brighton 7, Leeds 8",
+    "Both have been dropping points (Arsenal four straight draws; City one win in seven before beating Leeds), yet nobody behind them has capitalised - Liverpool lost 3-0 at Chelsea on 5 Dec and Brighton took two points from their last four league games",
+    "City's sanction risk is largely internal to this pair: if City are docked points, most of the released probability goes to Arsenal rather than to the field"
    ],
    "key_sources": [
     {
-     "date": "2026-11-22",
+     "date": "2026-12-06",
      "title": "2026-27 Premier League",
      "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League"
     },
     {
-     "date": "2026-11-22",
+     "date": "2026-12-06",
+     "title": "Is the Premier League title race losing its competitive edge?",
+     "url": "https://www.thedailystar.net/sports/football/news/the-premier-league-title-race-losing-its-competitive-edge-4353941"
+    },
+    {
+     "date": "2026-12-06",
      "title": "2026-27 Manchester City F.C. season",
      "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Manchester_City_F.C._season"
     }
@@ -98,67 +117,81 @@
    "p_raw": 0.77,
    "p_research": 0.77,
    "q": "Winner in {Man City, Arsenal}",
-   "reasoning_summary": "This is the disjunction of two mutually exclusive outcomes, so the probability is the sum of the Arsenal (0.60) and Man City (0.17) components = 0.77. It is coherent by construction (>= each individual component). The remaining ~0.23 is held by Brighton (best GD in the league), a recovering Liverpool, and the long-shot field, which keeps this comfortably below certainty despite the two named clubs being the strongest in the race.",
-   "strongest_opposing_case": "Brighton (best GD in the league) and a recovering Liverpool jointly hold meaningful probability, so this should not approach certainty."
+   "reasoning_summary": "Disjunction of two mutually exclusive outcomes, so the sum of the components: Arsenal 0.59 + Man City 0.18 = 0.77, equal to the anchor and unchanged from 23 Nov. The composition shifted slightly (City up a point, Arsenal down a point) but the pair's joint position is the same: first and second with a 6-point buffer from Arsenal to third. The remaining 0.23 is spread across Liverpool, Brighton, Chelsea and a wide chasing pack.",
+   "strongest_opposing_case": "Neither of the two is playing like a champion right now - 31 points from 14 is a modest leading total and second place on 27 is historically low - which is exactly the profile of a season where a third club (Liverpool, Brighton, or a Chelsea side that just won two in a row) gets back in. If City are also removed by a deduction, the pair is really just Arsenal."
   },
   {
    "base_rate_used": {
-    "reference_class": "elite PL club ~7 pts behind, 4th after ~12 games",
-    "source": "Premier League article 4475268 comeback precedents (recent champions have come from behind)",
-    "value": 0.12
+    "reference_class": "elite PL club in 3rd, ~6 pts behind the leader after ~14 games",
+    "source": "Premier League article 4475268: 7 champions were 6+ pts behind after 12 games, but those were overwhelmingly dominant Man Utd/Man City sides; with two clubs to overhaul rather than one the anchor is set near one in ten",
+    "value": 0.1
    },
    "evidence": [
-    "Liverpool 21 pts, 4th, 7 behind Arsenal (a larger gap than City's 6)",
-    "Form recovering: beat Crystal Palace 3-1 (8 Nov); Isak scoring (~7 league goals); but lost 1-0 head-to-head to Arsenal (1 Nov)"
+    "Table updated to 6 Dec 2026: Liverpool 3rd, 25 pts from 14 (W7 D4 L3, GD +6), 6 behind Arsenal and 2 behind Man City - the gap to the top has narrowed by one since 23 Nov only because Arsenal keep drawing",
+    "Lost 3-0 at Chelsea on 5 Dec (heaviest defeat to Chelsea in 21 years, Barcola sent off on 60 min), ending a four-match unbeaten league run that included a 4-0 win over Man United on 22 Nov",
+    "New head coach this season (Andoni Iraola, appointed June 2026 after Slot was sacked); lost the head-to-head to Arsenal 1-0 on 1 Nov (per the 23 Nov dossier); strong in Europe (12 pts from 5 in the Champions League league phase), which adds load",
+    "Discipline: reported 11th Premier League red card since 2023-24"
    ],
    "key_sources": [
     {
-     "date": "2026-11-08",
-     "title": "Crystal Palace 1-3 Liverpool match report",
-     "url": "https://www.espn.com/soccer/report/_/gameId/401879243"
+     "date": "2026-12-05",
+     "title": "2026-27 Liverpool F.C. season",
+     "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Liverpool_F.C._season"
     },
     {
-     "date": "2026-11-22",
+     "date": "2026-12-06",
+     "title": "Chelsea record biggest win over Liverpool in 21 years with 3-0 Premier League victory",
+     "url": "https://www.goal.com/en/news/chelsea-record-biggest-win-over-liverpool-in-21-years-with-3-0-premier-league-victory/bltbd120bba17ef6c27"
+    },
+    {
+     "date": "2026-12-06",
      "title": "2026-27 Premier League",
      "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League"
     }
    ],
-   "p_raw": 0.1,
-   "p_research": 0.1,
+   "p_raw": 0.09,
+   "p_research": 0.09,
    "q": "Liverpool win the title",
-   "reasoning_summary": "Base rate 0.12 (elite club ~7 pts back, 4th after 12 games; recent champions have occasionally come from behind). Downward adjustment because Liverpool's 7-point gap is the largest of the three main chasers and they already lost the head-to-head to Arsenal (-); a mild upward pull from recovering form (3-1 at Palace) and Isak's scoring (+). Net 0.10, marginally below the base rate given the gap is wider than City's.",
-   "strongest_opposing_case": "Defending-champion-calibre squads routinely close 7-point gaps; if the recovery is real Liverpool could be nearer 0.15."
+   "reasoning_summary": "Base rate 0.10 (3rd place, 6 back after 14, two clubs to pass). Slight upward pull from City's sanction risk, which would promote Liverpool to nearest challenger (+), and from the gap shrinking by a point (+); downward pull from a 3-0 defeat that exposed the same inconsistency flagged in the press, a first-season manager, and three defeats in 14 already (-). Net 0.09, just below the anchor and a point below 23 Nov.",
+   "strongest_opposing_case": "Liverpool are only six points off a leader who has not won in four, have a top-three squad, and would be second-favourites outright if City are sanctioned; the Chelsea result was with ten men for half an hour. That argues for 0.12-0.13."
   },
   {
    "base_rate_used": {
-    "reference_class": "champion emerges from the clubs at/near the top of the table after ~12 games",
-    "source": "historical dominance of top-of-table clubs; the PL title is always won from the leading pack",
-    "value": 0.92
+    "reference_class": "champion comes from a named set containing the top four in the table after ~14 games plus one further established club",
+    "source": "Premier League article 4475268 (every documented comeback champion was already an established contender near the top; the furthest back was Man City 2020-21 from 9th, 8 pts behind after 12)",
+    "value": 0.93
    },
    "evidence": [
-    "Component sum for the frozen set {Arsenal, Brighton, Man City, Liverpool, Chelsea}: Arsenal 0.60 + Man City 0.17 + Liverpool 0.10 + Brighton 0.06 + Chelsea 0.02 = 0.95",
-    "Brighton kept modest (best GD but no title pedigree, just lost 2-0 at home to Hull, players downplaying a title bid); Chelsea minimal (8th, 12 pts back)"
+    "The frozen entity set is {Man City, Arsenal, Brighton, Chelsea, Liverpool}. On the table updated to 6 Dec 2026 those clubs sit 2nd (27), 1st (31), 4th (24), 7th (22) and 3rd (25) - the set contains the entire current top four",
+    "Component sum: Arsenal 0.59 + Man City 0.18 + Liverpool 0.09 + Brighton 0.05 + Chelsea 0.04 = 0.95",
+    "Brighton: best GD in the league (+16, only 10 conceded) but two points from the last four league games (incl. 0-2 at Hull on 22 Nov), no title pedigree, Conference League load. Chelsea (Xabi Alonso): nine points back in 7th with six defeats already, but back-to-back wins incl. 3-0 over Liverpool",
+    "Outside the set: Leeds (5th, 23), Brentford (22), Bournemouth (22), Hull (21), Tottenham (20) - within 8-11 pts of the top but none with a title-calibre squad"
    ],
    "key_sources": [
     {
-     "date": "2026-11-22",
+     "date": "2026-12-06",
      "title": "2026-27 Premier League",
      "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League"
     },
     {
-     "date": "2026-11-16",
-     "title": "Brighton rise to second but Gross insists Seagulls aren't in the title race",
-     "url": "https://www.livescore.com/en/news/football/premier-league/brighton-rise-to-second-but-gross-insists-seagulls-arent-in-the-premier-league-title-race-football-muse/"
+     "date": "2026-12-05",
+     "title": "2026-27 Brighton & Hove Albion F.C. season",
+     "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Brighton_%26_Hove_Albion_F.C._season"
+    },
+    {
+     "date": "2026-12-06",
+     "title": "Chelsea record biggest win over Liverpool in 21 years with 3-0 Premier League victory",
+     "url": "https://www.goal.com/en/news/chelsea-record-biggest-win-over-liverpool-in-21-years-with-3-0-premier-league-victory/bltbd120bba17ef6c27"
     }
    ],
    "p_raw": 0.95,
    "p_research": 0.95,
    "q": "Winner from current top 5",
-   "reasoning_summary": "Base rate 0.92 (the champion almost always emerges from the leading pack after 12 games). Built up from the component probabilities of the five frozen clubs: Arsenal 0.60 + Man City 0.17 + Liverpool 0.10 + Brighton 0.06 + Chelsea 0.02 = 0.95, which lands just above the base rate. The ~0.05 remainder is deliberately left for a dark horse outside the set (Bournemouth, Leeds, Everton, Spurs, Villa, Newcastle) given 27 games remain; the figure satisfies coherence (>= Arsenal+City+Liverpool = 0.87).",
-   "strongest_opposing_case": "27 games remain; a side outside the frozen set (Bournemouth, Leeds, Everton, Spurs, Villa, Newcastle) could surge - justifies leaving ~5% for the field."
+   "reasoning_summary": "Base rate 0.93 (title comes from the established clubs at the top after 14 games). Built from components for the five frozen clubs: 0.59 + 0.18 + 0.09 + 0.05 + 0.04 = 0.95. Chelsea nudged up from 0.02 on form, Brighton trimmed from 0.06 after a poor fortnight. The 0.05 left for the field reflects a compressed table (Leeds, Brentford, Bournemouth within 8-9 pts) set against those clubs' lack of title-level depth over 24 more games. Coherent with the other rows (>= Arsenal + City + Liverpool = 0.86).",
+   "strongest_opposing_case": "The top of the table is unusually compressed and low-scoring: fifth to eighth are within nine points of a leader who has drawn four straight, and if City are docked points one of the five is effectively removed. Leeds or Brentford (unbeaten in 12 of 14) need only an Arsenal wobble to be in a race - the field could be worth 0.07-0.08."
   }
  ],
- "researcher": "claude (general-purpose sub-agent), autopilot M_research pass 2026-11-23 (price-blind)",
+ "researcher": "claude (general-purpose sub-agent), autopilot M_research pass 2026-12-07 (price-blind)",
  "resolution_source": "Final official 2026-27 Premier League table (premierleague.com/tables) after the last matchday (~2027-05)",
  "resolve_date": "2027-05"
 }

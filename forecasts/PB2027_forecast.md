@@ -1,6 +1,6 @@
 # Forecast: Punjab Assembly 2027
 
-**Freeze:** 2026-11-24 · **Run:** 2026-11-24T09:32:11+00:00 · **SHA256:** `64663e85a49272cd…` (full hash in ledger.csv)
+**Freeze:** 2026-12-07 · **Run:** 2026-12-07T06:40:13+00:00 · **SHA256:** `42bc1dfcde9220c5…` (full hash in ledger.csv)
 
 Params: α=0.467 σ_c=12.31 τ=0.5 σ_state M2=6.3 M3=6.0 (UNRATED agencies)
 
@@ -46,4 +46,4 @@ Params: α=0.467 σ_c=12.31 τ=0.5 σ_state M2=6.3 M3=6.0 (UNRATED agencies)
 - **WPD trajectory in later polls (toward 20%+ = TN2026 fracture pattern; fade below 5% = flag review)** → fracture would invalidate all two-way simulations; fade would lift the flag and make the gate decidable
 - **SAD-BJP seat-sharing finalized, or any SAD-BSP / SAD-WPD tie-up** → SAD-BJP FIRED 24-Nov-2026 -> re-blocked to one NDA bloc (SAD + tau*BJP), freeze 2026-11-24; re-run again on finalized seat-sharing or any further alliance move
 - **A rated agency (CVoter/CSDS/Axis) publishes a vote-share poll** → M3 upgrades to rated sigma
-- **Ticket-season defection flows, net direction** → insider-flow signal; sustained one-way flow triggers re-run
+- **Ticket-season defection flows, net direction** → insider-flow signal; sustained one-way flow triggers re-run | FIRED 10-Nov-2026 (3 sitting AAP MLAs -> BJP, 2-Nov) and again 7-Dec-2026 (3 more sitting AAP MLAs -> BJP: Gill + Bazigar 2-Dec, Sandhu 4-Dec; insider signal BJP strong 0.944, net 34/gross 36) -> re-run, no bloc change

@@ -1,0 +1,142 @@
+{
+ "matchweek": 15,
+ "built_utc": "2026-12-07T07:00:00+00:00",
+ "market": {
+  "source": "oddschecker.com PL coupon best-price 1X2 (all 10 fixtures)",
+  "source_url": "https://www.oddschecker.com/football/english/premier-league",
+  "fetched_utc": "2026-12-07T07:00:00+00:00",
+  "odds_date": "2026-12-07",
+  "odds_format": "fractional",
+  "note": "Best available price per outcome from the oddschecker PL Match Result coupon, fetched in the built-in browser 2026-12-07, 5-7 days before kickoff. All 10 MW15 fixtures present (single source).",
+  "odds": {
+   "EPL2627-M148": {
+    "home": "81/100",
+    "draw": "14/5",
+    "away": "10/3"
+   },
+   "EPL2627-M145": {
+    "home": "19/10",
+    "draw": "13/5",
+    "away": "7/5"
+   },
+   "EPL2627-M147": {
+    "home": "5/2",
+    "draw": "27/10",
+    "away": "11/10"
+   },
+   "EPL2627-M149": {
+    "home": "8/15",
+    "draw": "15/4",
+    "away": "23/5"
+   },
+   "EPL2627-M150": {
+    "home": "21/10",
+    "draw": "9/4",
+    "away": "7/5"
+   },
+   "EPL2627-M142": {
+    "home": "4/6",
+    "draw": "3/1",
+    "away": "4/1"
+   },
+   "EPL2627-M141": {
+    "home": "3/5",
+    "draw": "13/4",
+    "away": "24/5"
+   },
+   "EPL2627-M143": {
+    "home": "14/5",
+    "draw": "14/5",
+    "away": "19/20"
+   },
+   "EPL2627-M144": {
+    "home": "23/10",
+    "draw": "14/5",
+    "away": "23/20"
+   },
+   "EPL2627-M146": {
+    "home": "7/2",
+    "draw": "14/5",
+    "away": "4/5"
+   }
+  }
+ },
+ "midweek_matches": {
+  "source": "UEFA league-phase fixtures 8-10 Dec 2026 involving PL clubs, verbatim dates from Wikipedia 2026-27 UCL/UEL/UECL league-phase pages (raw wikitext, fetched 2026-12-07): UCL MD6 8-9 Dec, UEL MD6 10 Dec, UECL MD5 10 Dec. EFL Cup QF is 15-17 Dec (outside the 8-13 Dec window).",
+  "fetched_utc": "2026-12-07T07:00:00+00:00",
+  "matches": [
+   {
+    "date": "2026-12-08",
+    "competition": "UCL MD6",
+    "teams": [
+     "Aston Villa"
+    ],
+    "note": "Aston Villa v Paris Saint-Germain"
+   },
+   {
+    "date": "2026-12-08",
+    "competition": "UCL MD6",
+    "teams": [
+     "Man City"
+    ],
+    "note": "Barcelona v Man City"
+   },
+   {
+    "date": "2026-12-08",
+    "competition": "UCL MD6",
+    "teams": [
+     "Man Utd"
+    ],
+    "note": "Man Utd v RB Leipzig"
+   },
+   {
+    "date": "2026-12-09",
+    "competition": "UCL MD6",
+    "teams": [
+     "Arsenal"
+    ],
+    "note": "Arsenal v Real Madrid"
+   },
+   {
+    "date": "2026-12-09",
+    "competition": "UCL MD6",
+    "teams": [
+     "Liverpool"
+    ],
+    "note": "Liverpool v Porto"
+   },
+   {
+    "date": "2026-12-10",
+    "competition": "UEL MD6",
+    "teams": [
+     "Crystal Palace"
+    ],
+    "note": "Jagiellonia Bialystok v Crystal Palace"
+   },
+   {
+    "date": "2026-12-10",
+    "competition": "UEL MD6",
+    "teams": [
+     "Sunderland"
+    ],
+    "note": "AC Milan v Sunderland"
+   },
+   {
+    "date": "2026-12-10",
+    "competition": "UEL MD6",
+    "teams": [
+     "Bournemouth"
+    ],
+    "note": "Bournemouth v Viktoria Plzen"
+   },
+   {
+    "date": "2026-12-10",
+    "competition": "UECL MD5",
+    "teams": [
+     "Brighton"
+    ],
+    "note": "Brighton v Monaco"
+   }
+  ]
+ }
+}

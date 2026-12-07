@@ -1,6 +1,6 @@
 {
  "forecast_id": "PB2027",
- "freeze_date": "2026-11-24",
+ "freeze_date": "2026-12-07",
  "new_entrant_flag": {
   "entrant": "Akali Dal (Waris Punjab De) - Amritpal Singh",
   "evidence": "polling 8.1-14% and holding (SCORE 15-Nov-2026: 11%; Vote Vibe 12-Nov-2026: 8.1%; earlier SCORE 8.5, People's Pulse 14) with zero presence in PB2022 baseline and GE2024; satisfies the N=46 rule 'serious contender invisible to both baseline AE and prior GE'. TN2026/TVK precedent: all CALLs suppressed to WATCH-FLAG.",
@@ -93,7 +93,7 @@
   ],
   "source": "Election Commission of India official results (results.eci.gov.in), party-wise seat tally at first full declaration of all 117 seats"
  },
- "run_at_utc": "2026-11-24T09:32:11+00:00",
+ "run_at_utc": "2026-12-07T06:40:13+00:00",
  "seats_m2": {
   "AAP": {
    "med": 62,
@@ -177,7 +177,7 @@
    "watch": "A rated agency (CVoter/CSDS/Axis) publishes a vote-share poll"
   },
   {
-   "effect": "insider-flow signal; sustained one-way flow triggers re-run",
+   "effect": "insider-flow signal; sustained one-way flow triggers re-run | FIRED 10-Nov-2026 (3 sitting AAP MLAs -> BJP, 2-Nov) and again 7-Dec-2026 (3 more sitting AAP MLAs -> BJP: Gill + Bazigar 2-Dec, Sandhu 4-Dec; insider signal BJP strong 0.944, net 34/gross 36) -> re-run, no bloc change",
    "watch": "Ticket-season defection flows, net direction"
   }
  ]

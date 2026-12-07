@@ -1,7 +1,7 @@
 {
-"generated": "2026-11-30",
-"last_reviewed": "2026-11-30",
-"last_updated": "2026-11-30",
+"generated": "2026-12-07",
+"last_reviewed": "2026-12-07",
+"last_updated": "2026-12-07",
 "track": {
 "retrodiction_calls": 28,
 "retrodiction_correct": 28,
@@ -35,7 +35,7 @@
 }
 },
 "scoring": {
-"generated": "2026-11-30",
+"generated": "2026-12-07",
 "overall_binary": {
 "n": 208,
 "brier": 0.1372,
@@ -107,17 +107,17 @@
 "note": "M_research (LLM research-forecaster) scored on calibrated p_research; same questions may also appear under india/world via their own instruments - each instrument answers for itself"
 },
 "matches": {
-"n": 44,
-"brier": 0.6723,
-"log": -1.1076,
+"n": 60,
+"brier": 0.6643,
+"log": -1.097,
 "note": "three-way Brier, scale 0-2 (uniform ref 0.667); never pooled with binary"
 },
 "matches_skill_model_vs_market": {
-"n_matches": 33,
-"n_matchweeks": 4,
-"brier_model": 0.6366,
-"brier_market": 0.6101,
-"edge": -0.0265,
+"n_matches": 49,
+"n_matchweeks": 5,
+"brier_model": 0.6385,
+"brier_market": 0.62,
+"edge": -0.0185,
 "matchweeks": [
 {
 "matchweek": 9,
@@ -145,14 +145,23 @@
 },
 {
 "matchweek": 12,
-"n": 4,
-"brier_model": 0.655,
-"brier_market": 0.6385,
-"edge": -0.0165,
+"n": 10,
+"brier_model": 0.7469,
+"brier_market": 0.7294,
+"edge": -0.0176,
 "winner": "market"
+},
+{
+"matchweek": 13,
+"n": 10,
+"brier_model": 0.5427,
+"brier_market": 0.5506,
+"edge": 0.0079,
+"winner": "model"
 }
 ],
-"note": "3-way Brier (0-2 scale) on identical matches; edge > 0 means the model beats the de-vigged market"
+"note": "3-way Brier (0-2 scale) on identical matches; edge > 0 means the model beats the de-vigged market",
+"recommendation": "market has beaten the model in most matchweeks over >= 5 weeks - consider blending model and market for the published pick (USER decision; pick source unchanged until then)"
 },
 "calibration": [
 {
@@ -163,27 +172,27 @@
 },
 {
 "bin": "5-20%",
-"n": 38,
-"claimed": 0.141,
-"realized": 0.289
+"n": 44,
+"claimed": 0.143,
+"realized": 0.273
 },
 {
 "bin": "20-40%",
-"n": 92,
+"n": 119,
 "claimed": 0.271,
-"realized": 0.337
+"realized": 0.328
 },
 {
 "bin": "40-60%",
-"n": 53,
-"claimed": 0.488,
-"realized": 0.453
+"n": 64,
+"claimed": 0.485,
+"realized": 0.438
 },
 {
 "bin": "60-80%",
-"n": 28,
-"claimed": 0.714,
-"realized": 0.643
+"n": 32,
+"claimed": 0.705,
+"realized": 0.656
 },
 {
 "bin": "80-95%",
@@ -206,10 +215,10 @@
 "us_races": 138,
 "research": 3
 },
-"match_events": 132,
-"match_events_note": "44 resolved football matches x 3 outcomes (H/D/A), binary events for calibration only",
-"total": 340,
-"cutoff": "2026-11-29",
+"match_events": 180,
+"match_events_note": "60 resolved football matches x 3 outcomes (H/D/A), binary events for calibration only",
+"total": 388,
+"cutoff": "2026-12-07",
 "revisions": "the scored probability per question is the latest run that PREDATES its resolution (a live forecast's last pre-event lock); a re-run timestamped on or after the result is never scored. Blind/backtest runs all postdate resolution and score their latest run.",
 "voids": "VOID resolutions (e.g. a curtailed season with no official champion) are excluded and logged; WATCH rows ARE scored",
 "scoring_policy": "per question the OUTCOME comes from the latest resolved row, but the scored PROBABILITIES come from the latest run that predates the resolution date (a live forecast's last pre-event lock); a re-run timestamped on/after the result can never become the scored row. Blind/backtest runs all postdate resolution, so they score their latest run as before. scores.csv carries lead_days + cohort per row.",
@@ -272,6 +281,53 @@
 }
 },
 "changelog": [
+{
+"date": "2026-12-07",
+"entries": [
+{
+"title": "Re-registered Punjab Assembly 2027",
+"items": [
+"8 probabilities re-hashed; no verdict changed"
+],
+"kind": "ledger"
+},
+{
+"title": "Re-registered Premier League Winner 2026-27",
+"items": [
+"5 probabilities re-hashed; no verdict changed"
+],
+"kind": "ledger"
+},
+{
+"title": "Scored Premier League matchweek 12",
+"items": [
+"6 fixtures resolved: favourites 1/6, mean 3-way Brier 0.808 (0.667 = guessing)"
+],
+"kind": "ledger"
+},
+{
+"title": "Scored Premier League matchweek 13",
+"items": [
+"10 fixtures resolved: favourites 6/10, mean 3-way Brier 0.543 (0.667 = guessing)"
+],
+"kind": "ledger"
+},
+{
+"title": "Pre-registered Premier League matchweek 15",
+"items": [
+"10 fixtures, probabilities locked before kickoff (sha da331f01...)"
+],
+"kind": "ledger"
+},
+{
+"title": "Research instrument priced Premier League Winner 2026-27",
+"items": [
+"5 questions, dossier hash-stamped (sha e2dcb90a...); written blind to market prices"
+],
+"kind": "ledger"
+}
+]
+},
 {
 "date": "2026-11-30",
 "entries": [
@@ -2302,7 +2358,7 @@
 "state": "Premier League",
 "st": "",
 "year": 2027,
-"status": "live",
+"status": "resolved-forward",
 "domain": "Football",
 "kind": "matches",
 "title": "Premier League 2026-27 \u00b7 Matchweek 12",
@@ -2361,9 +2417,9 @@
 "pH": 0.37,
 "pD": 0.26,
 "pA": 0.38,
-"outcome": null,
-"brier": null,
-"fav_hit": null
+"outcome": "D",
+"brier": 0.832,
+"fav_hit": false
 },
 {
 "home": "Brighton",
@@ -2372,9 +2428,9 @@
 "pH": 0.64,
 "pD": 0.21,
 "pA": 0.15,
-"outcome": null,
-"brier": null,
-"fav_hit": null
+"outcome": "A",
+"brier": 1.18,
+"fav_hit": false
 },
 {
 "home": "Crystal Palace",
@@ -2383,9 +2439,9 @@
 "pH": 0.4,
 "pD": 0.25,
 "pA": 0.34,
-"outcome": null,
-"brier": null,
-"fav_hit": null
+"outcome": "A",
+"brier": 0.656,
+"fav_hit": false
 },
 {
 "home": "Fulham",
@@ -2394,9 +2450,9 @@
 "pH": 0.33,
 "pD": 0.25,
 "pA": 0.42,
-"outcome": null,
-"brier": null,
-"fav_hit": null
+"outcome": "A",
+"brier": 0.506,
+"fav_hit": true
 },
 {
 "home": "Sunderland",
@@ -2405,9 +2461,9 @@
 "pH": 0.42,
 "pD": 0.25,
 "pA": 0.32,
-"outcome": null,
-"brier": null,
-"fav_hit": null
+"outcome": "A",
+"brier": 0.705,
+"fav_hit": false
 },
 {
 "home": "Arsenal",
@@ -2416,15 +2472,15 @@
 "pH": 0.58,
 "pD": 0.23,
 "pA": 0.19,
-"outcome": null,
-"brier": null,
-"fav_hit": null
+"outcome": "D",
+"brier": 0.971,
+"fav_hit": false
 }
 ],
 "mw_summary": {
-"n": 4,
-"brier3": 0.655,
-"fav_hits": 1
+"n": 10,
+"brier3": 0.747,
+"fav_hits": 2
 },
 "flags": [
 "Single-instrument model forecasts (shrunk-PPG Poisson, stated priors): scored on Brier/log, never gate-CALLed.",
@@ -2442,7 +2498,7 @@
 "state": "Premier League",
 "st": "",
 "year": 2027,
-"status": "live",
+"status": "resolved-forward",
 "domain": "Football",
 "kind": "matches",
 "title": "Premier League 2026-27 \u00b7 Matchweek 13",
@@ -2457,9 +2513,9 @@
 "pH": 0.45,
 "pD": 0.25,
 "pA": 0.29,
-"outcome": null,
-"brier": null,
-"fav_hit": null
+"outcome": "H",
+"brier": 0.448,
+"fav_hit": true
 },
 {
 "home": "Chelsea",
@@ -2468,9 +2524,9 @@
 "pH": 0.61,
 "pD": 0.22,
 "pA": 0.17,
-"outcome": null,
-"brier": null,
-"fav_hit": null
+"outcome": "H",
+"brier": 0.232,
+"fav_hit": true
 },
 {
 "home": "Hull",
@@ -2479,9 +2535,9 @@
 "pH": 0.48,
 "pD": 0.25,
 "pA": 0.27,
-"outcome": null,
-"brier": null,
-"fav_hit": null
+"outcome": "D",
+"brier": 0.872,
+"fav_hit": false
 },
 {
 "home": "Liverpool",
@@ -2490,9 +2546,9 @@
 "pH": 0.67,
 "pD": 0.2,
 "pA": 0.13,
-"outcome": null,
-"brier": null,
-"fav_hit": null
+"outcome": "H",
+"brier": 0.168,
+"fav_hit": true
 },
 {
 "home": "Man City",
@@ -2501,9 +2557,9 @@
 "pH": 0.66,
 "pD": 0.21,
 "pA": 0.14,
-"outcome": null,
-"brier": null,
-"fav_hit": null
+"outcome": "H",
+"brier": 0.177,
+"fav_hit": true
 },
 {
 "home": "Bournemouth",
@@ -2512,9 +2568,9 @@
 "pH": 0.41,
 "pD": 0.25,
 "pA": 0.33,
-"outcome": null,
-"brier": null,
-"fav_hit": null
+"outcome": "D",
+"brier": 0.837,
+"fav_hit": false
 },
 {
 "home": "Aston Villa",
@@ -2523,9 +2579,9 @@
 "pH": 0.49,
 "pD": 0.25,
 "pA": 0.26,
-"outcome": null,
-"brier": null,
-"fav_hit": null
+"outcome": "H",
+"brier": 0.384,
+"fav_hit": true
 },
 {
 "home": "Brentford",
@@ -2534,9 +2590,9 @@
 "pH": 0.18,
 "pD": 0.23,
 "pA": 0.59,
-"outcome": null,
-"brier": null,
-"fav_hit": null
+"outcome": "D",
+"brier": 0.985,
+"fav_hit": false
 },
 {
 "home": "Newcastle",
@@ -2545,14 +2601,154 @@
 "pH": 0.44,
 "pD": 0.25,
 "pA": 0.3,
-"outcome": null,
-"brier": null,
-"fav_hit": null
+"outcome": "H",
+"brier": 0.466,
+"fav_hit": true
 },
 {
 "home": "Spurs",
 "away": "Fulham",
 "date": "2026-12-03",
+"pH": 0.46,
+"pD": 0.25,
+"pA": 0.29,
+"outcome": "D",
+"brier": 0.859,
+"fav_hit": false
+}
+],
+"mw_summary": {
+"n": 10,
+"brier3": 0.543,
+"fav_hits": 6
+},
+"flags": [
+"Single-instrument model forecasts (shrunk-PPG Poisson, stated priors): scored on Brier/log, never gate-CALLed.",
+"Three-way Brier scale 0-2; uniform guess scores 0.667."
+],
+"tripwires": [],
+"resolution": {
+"source": "fixturedownload.com epl-2026 feed final score; league result after 90min+stoppage; abandoned match resolves on the completed restaging; awarded/forfeited results count as the official score",
+"rules": []
+},
+"sha": "54df5d7c640b2dcb32f8f1b609808238c7c4784a8fa4d71d2fdbf9ffdbc520c7"
+},
+{
+"id": "EPLMW15",
+"state": "Premier League",
+"st": "",
+"year": 2027,
+"status": "live",
+"domain": "Football",
+"kind": "matches",
+"title": "Premier League 2026-27 \u00b7 Matchweek 15",
+"freeze": "2026-12-07",
+"blocs": [],
+"questions": [],
+"matches": [
+{
+"home": "Fulham",
+"away": "Brentford",
+"date": "2026-12-12",
+"pH": 0.33,
+"pD": 0.25,
+"pA": 0.41,
+"outcome": null,
+"brier": null,
+"fav_hit": null
+},
+{
+"home": "Ipswich",
+"away": "Newcastle",
+"date": "2026-12-12",
+"pH": 0.31,
+"pD": 0.25,
+"pA": 0.44,
+"outcome": null,
+"brier": null,
+"fav_hit": null
+},
+{
+"home": "Liverpool",
+"away": "Leeds",
+"date": "2026-12-12",
+"pH": 0.54,
+"pD": 0.24,
+"pA": 0.22,
+"outcome": null,
+"brier": null,
+"fav_hit": null
+},
+{
+"home": "Man City",
+"away": "Chelsea",
+"date": "2026-12-12",
+"pH": 0.64,
+"pD": 0.21,
+"pA": 0.15,
+"outcome": null,
+"brier": null,
+"fav_hit": null
+},
+{
+"home": "Arsenal",
+"away": "Bournemouth",
+"date": "2026-12-13",
+"pH": 0.71,
+"pD": 0.19,
+"pA": 0.1,
+"outcome": null,
+"brier": null,
+"fav_hit": null
+},
+{
+"home": "Brighton",
+"away": "Everton",
+"date": "2026-12-13",
+"pH": 0.55,
+"pD": 0.24,
+"pA": 0.21,
+"outcome": null,
+"brier": null,
+"fav_hit": null
+},
+{
+"home": "Sunderland",
+"away": "Nott'm Forest",
+"date": "2026-12-13",
+"pH": 0.44,
+"pD": 0.25,
+"pA": 0.3,
+"outcome": null,
+"brier": null,
+"fav_hit": null
+},
+{
+"home": "Coventry",
+"away": "Aston Villa",
+"date": "2026-12-13",
+"pH": 0.3,
+"pD": 0.25,
+"pA": 0.45,
+"outcome": null,
+"brier": null,
+"fav_hit": null
+},
+{
+"home": "Crystal Palace",
+"away": "Man Utd",
+"date": "2026-12-13",
+"pH": 0.31,
+"pD": 0.25,
+"pA": 0.44,
+"outcome": null,
+"brier": null,
+"fav_hit": null
+},
+{
+"home": "Hull",
+"away": "Spurs",
+"date": "2026-12-14",
 "pH": 0.46,
 "pD": 0.25,
 "pA": 0.29,
@@ -2571,7 +2767,7 @@
 "source": "fixturedownload.com epl-2026 feed final score; league result after 90min+stoppage; abandoned match resolves on the completed restaging; awarded/forfeited results count as the official score",
 "rules": []
 },
-"sha": "54df5d7c640b2dcb32f8f1b609808238c7c4784a8fa4d71d2fdbf9ffdbc520c7"
+"sha": "da331f01d1df113556a103420f7c63c5526502bd0f8706ae32c8e0fb3f1e1b9e"
 },
 {
 "id": "EPL2027",
@@ -2581,7 +2777,7 @@
 "status": "live",
 "domain": "Football",
 "title": "Premier League Winner 2026-27",
-"freeze": "2026-11-30",
+"freeze": "2026-12-07",
 "blocs": [
 {
 "name": "Arsenal",
@@ -2594,22 +2790,8 @@
 "p_maj": null,
 "p_largest": null,
 "actual": null,
-"p_market": 0.7473,
-"p_model": 0.8097
-},
-{
-"name": "Liverpool",
-"base": null,
-"m2": null,
-"m3": null,
-"p5": null,
-"med": null,
-"p95": null,
-"p_maj": null,
-"p_largest": null,
-"actual": null,
-"p_market": 0.1328,
-"p_model": 0.0359
+"p_market": 0.7482,
+"p_model": 0.7009
 },
 {
 "name": "Man City",
@@ -2622,8 +2804,22 @@
 "p_maj": null,
 "p_largest": null,
 "actual": null,
-"p_market": 0.0586,
-"p_model": 0.0634
+"p_market": 0.0767,
+"p_model": 0.1509
+},
+{
+"name": "Liverpool",
+"base": null,
+"m2": null,
+"m3": null,
+"p5": null,
+"med": null,
+"p95": null,
+"p_maj": null,
+"p_largest": null,
+"actual": null,
+"p_market": 0.1108,
+"p_model": 0.0509
 },
 {
 "name": "Brighton",
@@ -2636,36 +2832,8 @@
 "p_maj": null,
 "p_largest": null,
 "actual": null,
-"p_market": 0.0383,
-"p_model": 0.0455
-},
-{
-"name": "Bournemouth",
-"base": null,
-"m2": null,
-"m3": null,
-"p5": null,
-"med": null,
-"p95": null,
-"p_maj": null,
-"p_largest": null,
-"actual": null,
-"p_market": null,
-"p_model": 0.018
-},
-{
-"name": "Brentford",
-"base": null,
-"m2": null,
-"m3": null,
-"p5": null,
-"med": null,
-"p95": null,
-"p_maj": null,
-"p_largest": null,
-"actual": null,
-"p_market": null,
-"p_model": 0.0121
+"p_market": 0.0344,
+"p_model": 0.0411
 },
 {
 "name": "Leeds",
@@ -2679,7 +2847,21 @@
 "p_largest": null,
 "actual": null,
 "p_market": null,
-"p_model": 0.011
+"p_model": 0.0175
+},
+{
+"name": "Brentford",
+"base": null,
+"m2": null,
+"m3": null,
+"p5": null,
+"med": null,
+"p95": null,
+"p_maj": null,
+"p_largest": null,
+"actual": null,
+"p_market": null,
+"p_model": 0.0137
 },
 {
 "name": "Chelsea",
@@ -2692,22 +2874,36 @@
 "p_maj": null,
 "p_largest": null,
 "actual": null,
-"p_market": 0.0031,
-"p_model": 0.0005
+"p_market": 0.0099,
+"p_model": 0.0079
+},
+{
+"name": "Bournemouth",
+"base": null,
+"m2": null,
+"m3": null,
+"p5": null,
+"med": null,
+"p95": null,
+"p_maj": null,
+"p_largest": null,
+"actual": null,
+"p_market": null,
+"p_model": 0.0091
 }
 ],
 "questions": [
 {
 "q": "Man City win the title",
-"p2": 0.06,
-"p3": 0.06,
+"p2": 0.15,
+"p3": 0.08,
 "verdict": "WATCH",
 "outcome": null,
 "correct": null
 },
 {
 "q": "Arsenal win the title",
-"p2": 0.81,
+"p2": 0.7,
 "p3": 0.75,
 "verdict": "WATCH",
 "outcome": null,
@@ -2715,16 +2911,16 @@
 },
 {
 "q": "Winner in {Man City, Arsenal}",
-"p2": 0.87,
-"p3": 0.81,
+"p2": 0.85,
+"p3": 0.82,
 "verdict": "WATCH",
 "outcome": null,
 "correct": null
 },
 {
 "q": "Liverpool win the title",
-"p2": 0.04,
-"p3": 0.13,
+"p2": 0.05,
+"p3": 0.11,
 "verdict": "WATCH",
 "outcome": null,
 "correct": null
@@ -2768,11 +2964,11 @@
 ],
 "source": "Final official 2026-27 Premier League table (premierleague.com/tables) after the last matchday (~2027-05)"
 },
-"sha": "e3977f708ac209ba2db98a5ca353883273148328735850b79f2d4248d8835091",
+"sha": "ad9f663ca6348f619d273e3d4fe22d662e0a463078f4b0a2ad5b7c6febc452ba",
 "instruments": {
-"market_source": "Bookmaker outright odds, oddschecker.com PL page best price, fetched 2026-11-30 (built-in browser), dated after MW12 (29 Nov); fractional Arsenal 1/3, Liverpool 13/2, Man City 16/1, Brighton 25/1 (PL coupon outrights panel), Chelsea 325/1 (winner grid)",
+"market_source": "Bookmaker outright odds, oddschecker.com PL page best price, fetched 2026-12-07 (built-in browser), dated after MW14 (6 Dec); fractional Arsenal 1/3, Liverpool 8/1, Man City 12/1, Brighton 28/1, Chelsea 100/1 (PL page outrights panel)",
 "model_note": "strength = games-played-shrunk PPG (k=12 prior games to league mean 1.37), fixed draw rate 0.24, 31 remaining games simulated independently, title by points then GD noise",
-"research_sha256": "21ae0d22a7565de8152d4aa91d093bf4e13708e09c1da3b5f78348b470438dd9"
+"research_sha256": "e2dcb90a6b30496191e3d4411d3451fe015493cf132969859cc7d1eec5f6542c"
 },
 "resolve_date": "2027-05"
 },
@@ -2783,7 +2979,7 @@
 "year": 2027,
 "status": "live",
 "title": "Punjab Assembly 2027",
-"freeze": "2026-11-24",
+"freeze": "2026-12-07",
 "blocs": [
 {
 "name": "AAP",
@@ -2962,7 +3158,7 @@
 "watch": "A rated agency (CVoter/CSDS/Axis) publishes a vote-share poll"
 },
 {
-"effect": "insider-flow signal; sustained one-way flow triggers re-run",
+"effect": "insider-flow signal; sustained one-way flow triggers re-run | FIRED 10-Nov-2026 (3 sitting AAP MLAs -> BJP, 2-Nov) and again 7-Dec-2026 (3 more sitting AAP MLAs -> BJP: Gill + Bazigar 2-Dec, Sandhu 4-Dec; insider signal BJP strong 0.944, net 34/gross 36) -> re-run, no bloc change",
 "watch": "Ticket-season defection flows, net direction"
 }
 ],
@@ -3331,19 +3527,64 @@
 "verdict": "WATCH"
 }
 ]
+},
+{
+"run_at": "2026-12-07",
+"freeze": "2026-12-07",
+"sha": "42bc1dfcde9220c5b4016c9743d3f74c20f2e8b3f2c4b6d12218de8715eae583",
+"resolution_source": "Election Commission of India official results (results.eci.gov.in), party-wise seat tally at first full declaration of all 117 seats",
+"questions": [
+{
+"q": "AAP wins majority",
+"p2": 0.5911,
+"p3": 0.4833,
+"verdict": "WATCH"
+},
+{
+"q": "AAP is largest",
+"p2": 0.8315,
+"p3": 0.754,
+"verdict": "WATCH"
+},
+{
+"q": "INC wins majority",
+"p2": 0.0347,
+"p3": 0.074,
+"verdict": "WATCH"
+},
+{
+"q": "INC is largest",
+"p2": 0.1132,
+"p3": 0.205,
+"verdict": "WATCH"
+},
+{
+"q": "NDA wins majority",
+"p2": 0.0103,
+"p3": 0.0048,
+"verdict": "WATCH-FLAG"
+},
+{
+"q": "NDA is largest",
+"p2": 0.0553,
+"p3": 0.041,
+"verdict": "WATCH"
+},
+{
+"q": "NDA (SAD+BJP) under 30 seats",
+"p2": 0.7124,
+"p3": 0.7658,
+"verdict": "WATCH"
+},
+{
+"q": "Winner (largest) in {AAP, INC}",
+"p2": 0.9447,
+"p3": 0.959,
+"verdict": "WATCH"
+}
+]
 }
 ],
-"verify": {
-"manifest": "manifest_20261130T075347.json",
-"anchored_utc": "2026-11-30T07:53:47+00:00",
-"proof": "manifest_20261130T075347.json.ots",
-"anchor_status": "pending",
-"authored": "2026-11-24",
-"first_published": "2026-10-23",
-"sha": "64663e85a49272cdcbfd9ccf0f75966c5835ac67ee0b60e9ee413491703abb21",
-"event_label": "Punjab poll, expected early 2027",
-"pre_event": true
-},
 "forecast_csv": "forecasts/PB2027.csv"
 },
 {

@@ -2,144 +2,144 @@
  "forecast_id": "EPL2027",
  "title": "Premier League Winner 2026-27",
  "domain": "Football",
- "freeze_date": "2026-11-30",
+ "freeze_date": "2026-12-07",
  "resolve_date": "2027-05",
  "adapter": "league_sim",
  "research": true,
  "market": {
-  "source": "Bookmaker outright odds, oddschecker.com PL page best price, fetched 2026-11-30 (built-in browser), dated after MW12 (29 Nov); fractional Arsenal 1/3, Liverpool 13/2, Man City 16/1, Brighton 25/1 (PL coupon outrights panel), Chelsea 325/1 (winner grid)",
+  "source": "Bookmaker outright odds, oddschecker.com PL page best price, fetched 2026-12-07 (built-in browser), dated after MW14 (6 Dec); fractional Arsenal 1/3, Liverpool 8/1, Man City 12/1, Brighton 28/1, Chelsea 100/1 (PL page outrights panel)",
   "odds": {
    "Arsenal": 1.3333,
-   "Man City": 17.0,
-   "Chelsea": 326.0,
-   "Brighton": 26.0,
-   "Liverpool": 7.5
+   "Man City": 13.0,
+   "Chelsea": 101.0,
+   "Brighton": 29.0,
+   "Liverpool": 9.0
   },
   "others_implied": 0.02
  },
  "model": {
-  "table_asof": "2026-11-29 (Wikipedia 2026-27 Premier League, 'Updated to match(es) played on 29 November 2026'; MW12 complete, all 20 teams P=12; top-5 cross-checked against oddschecker PL table 2026-11-30 - identical pts/GD)",
+  "table_asof": "2026-12-06 (Wikipedia 2026-27 Premier League, 'Updated to match(es) played on 6 December 2026'; MW14 complete, all 20 teams P=14; rows verbatim, Pts=3W+D and GF=GA totals checked; top-5 pts cross-checked against oddschecker PL table 2026-12-07 - identical)",
   "note": "strength = games-played-shrunk PPG (k=12 prior games to league mean 1.37), fixed draw rate 0.24, 31 remaining games simulated independently, title by points then GD noise",
   "teams": [
    {
     "team": "Arsenal",
-    "p": 12,
-    "pts": 29,
+    "p": 14,
+    "pts": 31,
     "gd": 10
    },
    {
     "team": "Man City",
-    "p": 12,
-    "pts": 23,
-    "gd": 8
-   },
-   {
-    "team": "Brighton",
-    "p": 12,
-    "pts": 22,
-    "gd": 16
+    "p": 14,
+    "pts": 27,
+    "gd": 10
    },
    {
     "team": "Liverpool",
-    "p": 12,
-    "pts": 22,
-    "gd": 8
+    "p": 14,
+    "pts": 25,
+    "gd": 6
    },
    {
-    "team": "Bournemouth",
-    "p": 12,
-    "pts": 21,
-    "gd": 5
-   },
-   {
-    "team": "Brentford",
-    "p": 12,
-    "pts": 20,
-    "gd": 13
+    "team": "Brighton",
+    "p": 14,
+    "pts": 24,
+    "gd": 16
    },
    {
     "team": "Leeds",
-    "p": 12,
-    "pts": 20,
-    "gd": 8
+    "p": 14,
+    "pts": 23,
+    "gd": 7
    },
    {
-    "team": "Tottenham",
-    "p": 12,
-    "pts": 18,
+    "team": "Brentford",
+    "p": 14,
+    "pts": 22,
+    "gd": 13
+   },
+   {
+    "team": "Chelsea",
+    "p": 14,
+    "pts": 22,
+    "gd": 3
+   },
+   {
+    "team": "Bournemouth",
+    "p": 14,
+    "pts": 22,
     "gd": 3
    },
    {
     "team": "Hull City",
-    "p": 12,
-    "pts": 17,
+    "p": 14,
+    "pts": 21,
+    "gd": 5
+   },
+   {
+    "team": "Tottenham",
+    "p": 14,
+    "pts": 20,
     "gd": 3
    },
    {
-    "team": "Everton",
-    "p": 12,
-    "pts": 17,
+    "team": "Aston Villa",
+    "p": 14,
+    "pts": 19,
     "gd": -2
-   },
-   {
-    "team": "Chelsea",
-    "p": 12,
-    "pts": 16,
-    "gd": -1
    },
    {
     "team": "Newcastle",
-    "p": 12,
-    "pts": 16,
+    "p": 14,
+    "pts": 19,
     "gd": -2
    },
    {
-    "team": "Aston Villa",
-    "p": 12,
-    "pts": 15,
+    "team": "Everton",
+    "p": 14,
+    "pts": 18,
     "gd": -3
-   },
-   {
-    "team": "Nottm Forest",
-    "p": 12,
-    "pts": 12,
-    "gd": -5
-   },
-   {
-    "team": "Ipswich",
-    "p": 12,
-    "pts": 12,
-    "gd": -7
    },
    {
     "team": "Coventry",
-    "p": 12,
-    "pts": 12,
+    "p": 14,
+    "pts": 15,
     "gd": -11
    },
    {
+    "team": "Nottm Forest",
+    "p": 14,
+    "pts": 14,
+    "gd": -5
+   },
+   {
     "team": "Fulham",
-    "p": 12,
-    "pts": 11,
+    "p": 14,
+    "pts": 13,
     "gd": -3
    },
    {
+    "team": "Ipswich",
+    "p": 14,
+    "pts": 12,
+    "gd": -10
+   },
+   {
     "team": "Sunderland",
-    "p": 12,
-    "pts": 9,
+    "p": 14,
+    "pts": 12,
     "gd": -11
    },
    {
     "team": "Man United",
-    "p": 12,
-    "pts": 8,
-    "gd": -13
+    "p": 14,
+    "pts": 11,
+    "gd": -12
    },
    {
     "team": "Crystal Palace",
-    "p": 12,
-    "pts": 7,
-    "gd": -16
+    "p": 14,
+    "pts": 8,
+    "gd": -17
    }
   ]
  },

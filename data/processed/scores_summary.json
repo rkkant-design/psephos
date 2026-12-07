@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-07",
  "overall_binary": {
   "n": 208,
   "brier": 0.1372,
@@ -71,17 +71,17 @@
   "note": "M_research (LLM research-forecaster) scored on calibrated p_research; same questions may also appear under india/world via their own instruments - each instrument answers for itself"
  },
  "matches": {
-  "n": 44,
-  "brier": 0.6723,
-  "log": -1.1076,
+  "n": 60,
+  "brier": 0.6643,
+  "log": -1.097,
   "note": "three-way Brier, scale 0-2 (uniform ref 0.667); never pooled with binary"
  },
  "matches_skill_model_vs_market": {
-  "n_matches": 33,
-  "n_matchweeks": 4,
-  "brier_model": 0.6366,
-  "brier_market": 0.6101,
-  "edge": -0.0265,
+  "n_matches": 49,
+  "n_matchweeks": 5,
+  "brier_model": 0.6385,
+  "brier_market": 0.62,
+  "edge": -0.0185,
   "matchweeks": [
    {
     "matchweek": 9,
@@ -109,14 +109,23 @@
    },
    {
     "matchweek": 12,
-    "n": 4,
-    "brier_model": 0.655,
-    "brier_market": 0.6385,
-    "edge": -0.0165,
+    "n": 10,
+    "brier_model": 0.7469,
+    "brier_market": 0.7294,
+    "edge": -0.0176,
     "winner": "market"
+   },
+   {
+    "matchweek": 13,
+    "n": 10,
+    "brier_model": 0.5427,
+    "brier_market": 0.5506,
+    "edge": 0.0079,
+    "winner": "model"
    }
   ],
-  "note": "3-way Brier (0-2 scale) on identical matches; edge > 0 means the model beats the de-vigged market"
+  "note": "3-way Brier (0-2 scale) on identical matches; edge > 0 means the model beats the de-vigged market",
+  "recommendation": "market has beaten the model in most matchweeks over >= 5 weeks - consider blending model and market for the published pick (USER decision; pick source unchanged until then)"
  },
  "calibration": [
   {
@@ -127,27 +136,27 @@
   },
   {
    "bin": "5-20%",
-   "n": 38,
-   "claimed": 0.141,
-   "realized": 0.289
+   "n": 44,
+   "claimed": 0.143,
+   "realized": 0.273
   },
   {
    "bin": "20-40%",
-   "n": 92,
+   "n": 119,
    "claimed": 0.271,
-   "realized": 0.337
+   "realized": 0.328
   },
   {
    "bin": "40-60%",
-   "n": 53,
-   "claimed": 0.488,
-   "realized": 0.453
+   "n": 64,
+   "claimed": 0.485,
+   "realized": 0.438
   },
   {
    "bin": "60-80%",
-   "n": 28,
-   "claimed": 0.714,
-   "realized": 0.643
+   "n": 32,
+   "claimed": 0.705,
+   "realized": 0.656
   },
   {
    "bin": "80-95%",
@@ -170,10 +179,10 @@
    "us_races": 138,
    "research": 3
   },
-  "match_events": 132,
-  "match_events_note": "44 resolved football matches x 3 outcomes (H/D/A), binary events for calibration only",
-  "total": 340,
-  "cutoff": "2026-11-29",
+  "match_events": 180,
+  "match_events_note": "60 resolved football matches x 3 outcomes (H/D/A), binary events for calibration only",
+  "total": 388,
+  "cutoff": "2026-12-07",
   "revisions": "the scored probability per question is the latest run that PREDATES its resolution (a live forecast's last pre-event lock); a re-run timestamped on or after the result is never scored. Blind/backtest runs all postdate resolution and score their latest run.",
   "voids": "VOID resolutions (e.g. a curtailed season with no official champion) are excluded and logged; WATCH rows ARE scored",
   "scoring_policy": "per question the OUTCOME comes from the latest resolved row, but the scored PROBABILITIES come from the latest run that predates the resolution date (a live forecast's last pre-event lock); a re-run timestamped on/after the result can never become the scored row. Blind/backtest runs all postdate resolution, so they score their latest run as before. scores.csv carries lead_days + cohort per row.",

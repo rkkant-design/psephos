@@ -3,7 +3,7 @@
   "title": "Punjab Assembly 2027",
   "state": "PB",
   "expected_date": "2027-02",
-  "freeze_date": "2026-11-24",
+  "freeze_date": "2026-12-07",
   "majority": 59,
   "n_seats": 117,
   "baseline_ae": "PB2022",
@@ -162,7 +162,7 @@
     },
     {
       "watch": "Ticket-season defection flows, net direction",
-      "effect": "insider-flow signal; sustained one-way flow triggers re-run"
+      "effect": "insider-flow signal; sustained one-way flow triggers re-run | FIRED 10-Nov-2026 (3 sitting AAP MLAs -> BJP, 2-Nov) and again 7-Dec-2026 (3 more sitting AAP MLAs -> BJP: Gill + Bazigar 2-Dec, Sandhu 4-Dec; insider signal BJP strong 0.944, net 34/gross 36) -> re-run, no bloc change"
     }
   ]
 }
