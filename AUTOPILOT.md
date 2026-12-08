@@ -104,8 +104,10 @@ CALLs.** `forecasts/matches_ledger.csv` obeys the same append-only law.
    three resolution columns on matches_ledger rows whose match now has a final
    score. If the feed is unreachable, log the failure and stop this section;
    never resolve from memory.
-2. **Build the matchweek context file (v2, from MW9):** before pre-registering,
-   write `forecasts/world/EPL_MWxx_context.json` for the next matchweek:
+2. **Build the matchweek context file(s) (v2, from MW9):** before pre-registering,
+   write `forecasts/world/EPL_MWxx_context.json` for EACH round that will be pre-registered
+   this run — every unplayed round kicking off within ~10 days (run `epl_matches.py` once to
+   see which rounds it lists), so a congested week's midweek round gets odds too:
    - **Market odds:** fetch DATED 1X2 bookmaker odds for every fixture
      (oddschecker PL coupon or equivalent; WebSearch/browser). Record source,
      source URL, fetch date and the raw fractional odds per fixture, keyed by
@@ -117,8 +119,11 @@ CALLs.** `forecasts/matches_ledger.csv` obeys the same append-only law.
      names: "Man City", "Nott'm Forest", "Spurs", ...).
    The template is `EPL_MW09_context.json`. A missing context file never blocks
    pre-registration (market/congestion columns stay empty, warning printed).
-3. **Pre-register the next matchweek:** `python PredictionEngine/src/engine/epl_matches.py`
-   — defaults to the earliest round with unplayed fixtures; recomputes the table
+3. **Pre-register the upcoming matchweek(s):** `python PredictionEngine/src/engine/epl_matches.py`
+   — pre-registers EVERY unplayed round kicking off within ~10 days (HORIZON_DAYS), not just
+   the earliest, so a congested week with a midweek round is fully covered (fixes the Dec-2026
+   MW14 gap: a midweek round played between weekly runs went unregistered); a round whose
+   context file is absent registers model-only. Recomputes the table
    from played results, forecasts each fixture (model v2: shrunk PPG toward each
    club's OWN prior — last season's final PPG, promoted sides 1.05; blend formula
    and all priors in the script header), de-vigs the context file's odds into

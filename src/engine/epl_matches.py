@@ -83,7 +83,7 @@ import json
 import math
 import sys
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import pandas as pd
@@ -102,6 +102,12 @@ C_GOALS_PER_PPG = 1.5
 HOME_ADV = 0.35
 MU_TOTAL = 2.75
 MAX_GOALS = 12
+HORIZON_DAYS = 10         # pre-register EVERY unplayed round kicking off within this
+                         # many days (not just the earliest), so a week with two rounds
+                         # - a weekend + a midweek round - is fully covered from one run.
+                         # Fixes the MW14 gap (Dec 2026): a midweek round played between
+                         # weekly runs was never registered. The post-kickoff refusal
+                         # still applies per round, so integrity is unchanged.
 RESOLUTION = ("fixturedownload.com epl-2026 feed final score; league result after "
               "90min+stoppage; abandoned match resolves on the completed restaging; "
               "awarded/forfeited results count as the official score")
@@ -271,31 +277,21 @@ def congestion_for(team, kickoff_utc, ctx):
     return "no", ""
 
 
+def _kickoff(m):
+    return datetime.strptime(m["DateUtc"], "%Y-%m-%d %H:%M:%SZ").replace(tzinfo=timezone.utc)
+
+
 def main(argv):
     no_fetch = "--no-fetch" in argv
     args = [a for a in argv if not a.startswith("--")]
     feed = load_feed(no_fetch)
     strength, pts, played, priors_used = table_from(feed)
 
-    if args:
-        mw = int(args[0])
-    else:
-        unplayed = [m["RoundNumber"] for m in feed if m["HomeTeamScore"] is None]
-        if not unplayed:
-            sys.exit("Season complete: no unplayed fixtures.")
-        mw = min(unplayed)
-
-    ctx = load_context(mw)
-    market_meta = (ctx or {}).get("market", {})
-    market_odds = market_meta.get("odds", {})
-    market_source = market_meta.get("source", "")
-    market_date = market_meta.get("odds_date", "")
-
     now = datetime.now(timezone.utc)
     run_at = now.isoformat(timespec="seconds")
     freeze = now.date().isoformat()
 
-    already = set()
+    led = None
     if LEDGER.exists():
         header = LEDGER.read_text(encoding="utf-8").splitlines()[0].split(",")
         if header != LEDGER_COLS:
@@ -303,7 +299,40 @@ def main(argv):
                      "New columns are appended trailing, once, by a migration that never "
                      "edits existing cells - do that first, never rewrite rows.")
         led = pd.read_csv(LEDGER)
-        already = set(led[led.matchweek == mw].match_id)
+
+    # Which rounds to pre-register. Explicit arg -> just that one. Otherwise EVERY
+    # unplayed round kicking off within HORIZON_DAYS (not only the earliest), so a
+    # congested week with two rounds is covered from one run (the MW14 fix); if none
+    # are that close (e.g. an international break) fall back to the earliest unplayed.
+    if args:
+        rounds = [int(args[0])]
+    else:
+        horizon = now + timedelta(days=HORIZON_DAYS)
+        rounds = sorted({m["RoundNumber"] for m in feed
+                         if m["HomeTeamScore"] is None and now < _kickoff(m) <= horizon})
+        if not rounds:
+            unplayed = [m["RoundNumber"] for m in feed if m["HomeTeamScore"] is None]
+            if not unplayed:
+                sys.exit("Season complete: no unplayed fixtures.")
+            rounds = [min(unplayed)]
+
+    total = 0
+    for mw in rounds:
+        total += register_matchweek(mw, feed, strength, pts, played, priors_used,
+                                    led, now, run_at, freeze)
+    if total == 0:
+        print("Nothing newly pre-registered (every in-window match is already "
+              "registered or past kickoff).")
+
+
+def register_matchweek(mw, feed, strength, pts, played, priors_used, led, now, run_at, freeze):
+    ctx = load_context(mw)
+    market_meta = (ctx or {}).get("market", {})
+    market_odds = market_meta.get("odds", {})
+    market_source = market_meta.get("source", "")
+    market_date = market_meta.get("odds_date", "")
+
+    already = set(led[led.matchweek == mw].match_id) if led is not None else set()
 
     matches, skipped = [], []
     for m in sorted((x for x in feed if x["RoundNumber"] == mw), key=lambda x: x["DateUtc"]):
@@ -346,7 +375,7 @@ def main(argv):
         print(f"MW{mw}: nothing to pre-register ({len(skipped)} skipped).")
         for mid, why in skipped:
             print(f"  skipped {mid}: {why}")
-        return
+        return 0
 
     payload_obj = {
         "forecast_id": f"EPL2627-MW{mw:02d}", "matchweek": mw,
@@ -392,6 +421,7 @@ def main(argv):
               f"{mkt}{'  cong:' + cong if cong else ''}")
     for mid, why in skipped:
         print(f"  skipped {mid}: {why}")
+    return len(rows)
 
 
 if __name__ == "__main__":
