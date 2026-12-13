@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-08",
+"generated": "2026-12-13",
 "last_reviewed": "2026-12-07",
-"last_updated": "2026-12-07",
+"last_updated": "2026-12-13",
 "track": {
 "retrodiction_calls": 28,
 "retrodiction_correct": 28,
@@ -35,7 +35,7 @@
 }
 },
 "scoring": {
-"generated": "2026-12-08",
+"generated": "2026-12-13",
 "overall_binary": {
 "n": 208,
 "brier": 0.1372,
@@ -107,17 +107,17 @@
 "note": "M_research (LLM research-forecaster) scored on calibrated p_research; same questions may also appear under india/world via their own instruments - each instrument answers for itself"
 },
 "matches": {
-"n": 60,
-"brier": 0.6643,
-"log": -1.097,
+"n": 64,
+"brier": 0.669,
+"log": -1.1016,
 "note": "three-way Brier, scale 0-2 (uniform ref 0.667); never pooled with binary"
 },
 "matches_skill_model_vs_market": {
-"n_matches": 49,
-"n_matchweeks": 5,
-"brier_model": 0.6385,
-"brier_market": 0.62,
-"edge": -0.0185,
+"n_matches": 53,
+"n_matchweeks": 6,
+"brier_model": 0.646,
+"brier_market": 0.6283,
+"edge": -0.0177,
 "matchweeks": [
 {
 "matchweek": 9,
@@ -158,6 +158,14 @@
 "brier_market": 0.5506,
 "edge": 0.0079,
 "winner": "model"
+},
+{
+"matchweek": 15,
+"n": 4,
+"brier_model": 0.7385,
+"brier_market": 0.7304,
+"edge": -0.0081,
+"winner": "market"
 }
 ],
 "note": "3-way Brier (0-2 scale) on identical matches; edge > 0 means the model beats the de-vigged market",
@@ -172,27 +180,27 @@
 },
 {
 "bin": "5-20%",
-"n": 44,
-"claimed": 0.143,
-"realized": 0.273
+"n": 45,
+"claimed": 0.144,
+"realized": 0.267
 },
 {
 "bin": "20-40%",
-"n": 119,
-"claimed": 0.271,
-"realized": 0.328
+"n": 126,
+"claimed": 0.27,
+"realized": 0.325
 },
 {
 "bin": "40-60%",
-"n": 64,
-"claimed": 0.485,
-"realized": 0.438
+"n": 67,
+"claimed": 0.484,
+"realized": 0.448
 },
 {
 "bin": "60-80%",
-"n": 32,
-"claimed": 0.705,
-"realized": 0.656
+"n": 33,
+"claimed": 0.703,
+"realized": 0.636
 },
 {
 "bin": "80-95%",
@@ -215,10 +223,10 @@
 "us_races": 138,
 "research": 3
 },
-"match_events": 180,
-"match_events_note": "60 resolved football matches x 3 outcomes (H/D/A), binary events for calibration only",
-"total": 388,
-"cutoff": "2026-12-05",
+"match_events": 192,
+"match_events_note": "64 resolved football matches x 3 outcomes (H/D/A), binary events for calibration only",
+"total": 400,
+"cutoff": "2026-12-13",
 "revisions": "the scored probability per question is the latest run that PREDATES its resolution (a live forecast's last pre-event lock); a re-run timestamped on or after the result is never scored. Blind/backtest runs all postdate resolution and score their latest run.",
 "voids": "VOID resolutions (e.g. a curtailed season with no official champion) are excluded and logged; WATCH rows ARE scored",
 "scoring_policy": "per question the OUTCOME comes from the latest resolved row, but the scored PROBABILITIES come from the latest run that predates the resolution date (a live forecast's last pre-event lock); a re-run timestamped on/after the result can never become the scored row. Blind/backtest runs all postdate resolution, so they score their latest run as before. scores.csv carries lead_days + cohort per row.",
@@ -281,6 +289,18 @@
 }
 },
 "changelog": [
+{
+"date": "2026-12-13",
+"entries": [
+{
+"title": "Scored Premier League matchweek 15",
+"items": [
+"4 fixtures resolved: favourites 2/4, mean 3-way Brier 0.739 (0.667 = guessing)"
+],
+"kind": "ledger"
+}
+]
+},
 {
 "date": "2026-12-07",
 "entries": [
@@ -2694,9 +2714,9 @@
 "pH": 0.33,
 "pD": 0.25,
 "pA": 0.41,
-"outcome": null,
-"brier": null,
-"fav_hit": null
+"outcome": "A",
+"brier": 0.518,
+"fav_hit": true
 },
 {
 "home": "Ipswich",
@@ -2705,9 +2725,9 @@
 "pH": 0.31,
 "pD": 0.25,
 "pA": 0.44,
-"outcome": null,
-"brier": null,
-"fav_hit": null
+"outcome": "A",
+"brier": 0.468,
+"fav_hit": true
 },
 {
 "home": "Liverpool",
@@ -2716,9 +2736,9 @@
 "pH": 0.54,
 "pD": 0.24,
 "pA": 0.22,
-"outcome": null,
-"brier": null,
-"fav_hit": null
+"outcome": "D",
+"brier": 0.921,
+"fav_hit": false
 },
 {
 "home": "Man City",
@@ -2727,9 +2747,9 @@
 "pH": 0.64,
 "pD": 0.21,
 "pA": 0.15,
-"outcome": null,
-"brier": null,
-"fav_hit": null
+"outcome": "D",
+"brier": 1.046,
+"fav_hit": false
 },
 {
 "home": "Arsenal",
@@ -2798,7 +2818,11 @@
 "fav_hit": null
 }
 ],
-"mw_summary": null,
+"mw_summary": {
+"n": 4,
+"brier3": 0.739,
+"fav_hits": 2
+},
 "flags": [
 "Single-instrument model forecasts (shrunk-PPG Poisson, stated priors): scored on Brier/log, never gate-CALLed.",
 "Three-way Brier scale 0-2; uniform guess scores 0.667."

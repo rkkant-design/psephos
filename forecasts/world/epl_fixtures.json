@@ -1,6 +1,6 @@
 {
  "source": "https://fixturedownload.com/feed/json/epl-2026",
- "fetched_utc": "2026-12-08T04:50:26+00:00",
+ "fetched_utc": "2026-12-13T20:31:04+00:00",
  "fixtures": [
   {
    "MatchNumber": 1,
@@ -1690,9 +1690,9 @@
    "HomeTeam": "Fulham",
    "AwayTeam": "Brentford",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 0,
+   "AwayTeamScore": 2,
+   "Winner": "Brentford"
   },
   {
    "MatchNumber": 147,
@@ -1702,9 +1702,9 @@
    "HomeTeam": "Ipswich",
    "AwayTeam": "Newcastle",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 0,
+   "AwayTeamScore": 3,
+   "Winner": "Newcastle"
   },
   {
    "MatchNumber": 148,
@@ -1714,9 +1714,9 @@
    "HomeTeam": "Liverpool",
    "AwayTeam": "Leeds",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 0,
+   "AwayTeamScore": 0,
+   "Winner": "Draw"
   },
   {
    "MatchNumber": 149,
@@ -1726,9 +1726,9 @@
    "HomeTeam": "Man City",
    "AwayTeam": "Chelsea",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 3,
+   "AwayTeamScore": 3,
+   "Winner": "Draw"
   },
   {
    "MatchNumber": 141,
