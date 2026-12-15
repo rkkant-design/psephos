@@ -3,7 +3,7 @@
   "title": "Uttar Pradesh Assembly 2027",
   "state": "UP",
   "expected_date": "2027-02/03",
-  "freeze_date": "2026-10-16",
+  "freeze_date": "2026-12-15",
   "majority": 202,
   "n_seats": 403,
   "baseline_ae": "UP2022",
@@ -29,7 +29,8 @@
     {"agency": "Matrize", "date": "2026-09-29", "NDA": 44.0, "INDIA": 38.0, "BSP": 0.8, "rated": false},
     {"agency": "Spick Media", "date": "2026-09-13", "NDA": 42.13, "INDIA": 39.73, "BSP": 10.96, "rated": false},
     {"agency": "Survey Sarva", "date": "2026-09-10", "NDA": 38.7, "INDIA": 40.8, "BSP": null, "rated": false},
-    {"agency": "Vote Vibe", "date": "2026-08-25", "NDA": 41.8, "INDIA": 38.7, "BSP": 5.2, "rated": false}
+    {"agency": "Vote Vibe", "date": "2026-08-25", "NDA": 41.8, "INDIA": 38.7, "BSP": 5.2, "rated": false},
+    {"agency": "Vote Vibe", "date": "2026-11-13", "NDA": 41.9, "INDIA": 39.1, "BSP": 6.4, "rated": false, "note": "UP Tracker 2; added to Wikipedia ~13-Dec (ref access-date); The Week 18-Nov carries same figures; undecided 7.8%; admitted 2026-12-15 run"}
   ],
   "poll_window_days": 90,
   "poll_corrections": {

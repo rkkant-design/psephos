@@ -1,0 +1,112 @@
+{
+ "matchweek": 16,
+ "built_utc": "2026-12-15T09:30:00+00:00",
+ "market": {
+  "source": "oddschecker.com PL coupon best-price 1X2 (all 10 fixtures)",
+  "source_url": "https://www.oddschecker.com/football/english/premier-league",
+  "fetched_utc": "2026-12-15T09:00:00+00:00",
+  "odds_date": "2026-12-15",
+  "odds_format": "fractional",
+  "note": "Best available price per outcome from the oddschecker PL Match Result coupon, read in the built-in browser 2026-12-15 (WebFetch 403), 4-6 days before kickoff. All 10 MW16 fixtures present (single source); kickoff times cross-checked against the feed.",
+  "odds": {
+   "EPL2627-M153": {
+    "home": "39/40",
+    "draw": "3/1",
+    "away": "11/4"
+   },
+   "EPL2627-M151": {
+    "home": "2/5",
+    "draw": "17/4",
+    "away": "79/10"
+   },
+   "EPL2627-M156": {
+    "home": "16/19",
+    "draw": "27/10",
+    "away": "7/2"
+   },
+   "EPL2627-M158": {
+    "home": "1/4",
+    "draw": "6/1",
+    "away": "21/2"
+   },
+   "EPL2627-M157": {
+    "home": "13/14",
+    "draw": "14/5",
+    "away": "29/10"
+   },
+   "EPL2627-M154": {
+    "home": "7/20",
+    "draw": "9/2",
+    "away": "8/1"
+   },
+   "EPL2627-M159": {
+    "home": "15/13",
+    "draw": "12/5",
+    "away": "5/2"
+   },
+   "EPL2627-M160": {
+    "home": "27/20",
+    "draw": "12/5",
+    "away": "21/10"
+   },
+   "EPL2627-M152": {
+    "home": "7/19",
+    "draw": "9/2",
+    "away": "7/1"
+   },
+   "EPL2627-M155": {
+    "home": "1/1",
+    "draw": "14/5",
+    "away": "13/5"
+   }
+  }
+ },
+ "midweek_matches": {
+  "source": "ESPN public scoreboard API queried per date 15-20 Dec 2026 (eng.league_cup, uefa.champions, uefa.europa, uefa.europa.conf), fetched 2026-12-15; EFL Cup QF ties match the SI QF-draw article (2026-10-28). No UCL or UEL fixtures in window (UCL MD6 9 Dec, UEL MD6 10 Dec).",
+  "fetched_utc": "2026-12-15T09:00:00+00:00",
+  "matches": [
+   {
+    "date": "2026-12-15",
+    "competition": "EFL Cup QF",
+    "teams": [
+     "Man City"
+    ],
+    "note": "Man City v Bradford"
+   },
+   {
+    "date": "2026-12-16",
+    "competition": "EFL Cup QF",
+    "teams": [
+     "Crystal Palace",
+     "Sunderland"
+    ],
+    "note": "Crystal Palace v Sunderland"
+   },
+   {
+    "date": "2026-12-16",
+    "competition": "EFL Cup QF",
+    "teams": [
+     "Liverpool",
+     "Bournemouth"
+    ],
+    "note": "Liverpool v Bournemouth"
+   },
+   {
+    "date": "2026-12-17",
+    "competition": "EFL Cup QF",
+    "teams": [
+     "Everton"
+    ],
+    "note": "Fleetwood v Everton"
+   },
+   {
+    "date": "2026-12-17",
+    "competition": "UECL MD6",
+    "teams": [
+     "Brighton"
+    ],
+    "note": "Panathinaikos v Brighton"
+   }
+  ]
+ }
+}

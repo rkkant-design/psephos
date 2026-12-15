@@ -1,0 +1,490 @@
+{
+ "congestion_basis": {
+  "fetched_utc": "2026-12-15T09:00:00+00:00",
+  "matches": [
+   {
+    "competition": "EFL Cup QF",
+    "date": "2026-12-15",
+    "note": "Man City v Bradford",
+    "teams": [
+     "Man City"
+    ]
+   },
+   {
+    "competition": "EFL Cup QF",
+    "date": "2026-12-16",
+    "note": "Crystal Palace v Sunderland",
+    "teams": [
+     "Crystal Palace",
+     "Sunderland"
+    ]
+   },
+   {
+    "competition": "EFL Cup QF",
+    "date": "2026-12-16",
+    "note": "Liverpool v Bournemouth",
+    "teams": [
+     "Liverpool",
+     "Bournemouth"
+    ]
+   },
+   {
+    "competition": "EFL Cup QF",
+    "date": "2026-12-17",
+    "note": "Fleetwood v Everton",
+    "teams": [
+     "Everton"
+    ]
+   },
+   {
+    "competition": "UECL MD6",
+    "date": "2026-12-17",
+    "note": "Panathinaikos v Brighton",
+    "teams": [
+     "Brighton"
+    ]
+   }
+  ],
+  "source": "ESPN public scoreboard API queried per date 15-20 Dec 2026 (eng.league_cup, uefa.champions, uefa.europa, uefa.europa.conf), fetched 2026-12-15; EFL Cup QF ties match the SI QF-draw article (2026-10-28). No UCL or UEL fixtures in window (UCL MD6 9 Dec, UEL MD6 10 Dec)."
+ },
+ "forecast_id": "EPL2627-MW16",
+ "freeze_date": "2026-12-15",
+ "market": {
+  "fetched_utc": "2026-12-15T09:00:00+00:00",
+  "odds_date": "2026-12-15",
+  "raw_odds": {
+   "EPL2627-M151": {
+    "away": "79/10",
+    "draw": "17/4",
+    "home": "2/5"
+   },
+   "EPL2627-M152": {
+    "away": "7/1",
+    "draw": "9/2",
+    "home": "7/19"
+   },
+   "EPL2627-M153": {
+    "away": "11/4",
+    "draw": "3/1",
+    "home": "39/40"
+   },
+   "EPL2627-M154": {
+    "away": "8/1",
+    "draw": "9/2",
+    "home": "7/20"
+   },
+   "EPL2627-M155": {
+    "away": "13/5",
+    "draw": "14/5",
+    "home": "1/1"
+   },
+   "EPL2627-M156": {
+    "away": "7/2",
+    "draw": "27/10",
+    "home": "16/19"
+   },
+   "EPL2627-M157": {
+    "away": "29/10",
+    "draw": "14/5",
+    "home": "13/14"
+   },
+   "EPL2627-M158": {
+    "away": "21/2",
+    "draw": "6/1",
+    "home": "1/4"
+   },
+   "EPL2627-M159": {
+    "away": "5/2",
+    "draw": "12/5",
+    "home": "15/13"
+   },
+   "EPL2627-M160": {
+    "away": "21/10",
+    "draw": "12/5",
+    "home": "27/20"
+   }
+  },
+  "source": "oddschecker.com PL coupon best-price 1X2 (all 10 fixtures)",
+  "source_url": "https://www.oddschecker.com/football/english/premier-league"
+ },
+ "matches": [
+  {
+   "away": "Newcastle",
+   "congestion_away": "no",
+   "congestion_home": "no",
+   "congestion_note": "",
+   "date_utc": "2026-12-19 12:30:00Z",
+   "home": "Brentford",
+   "lambda_away": 1.082,
+   "lambda_home": 1.668,
+   "market_date": "2026-12-15",
+   "market_overround": 0.023,
+   "market_pa": 0.2607,
+   "market_pd": 0.2444,
+   "market_ph": 0.4949,
+   "market_source": "oddschecker.com PL coupon best-price 1X2 (all 10 fixtures)",
+   "match_id": "EPL2627-M153",
+   "matchweek": 16,
+   "model_version": "v2",
+   "p_away": 0.2462,
+   "p_draw": 0.243,
+   "p_home": 0.5107
+  },
+  {
+   "away": "Coventry",
+   "congestion_away": "no",
+   "congestion_home": "yes",
+   "congestion_note": "home: EFL Cup QF 2026-12-16 (3d before)",
+   "date_utc": "2026-12-19 15:00:00Z",
+   "home": "Bournemouth",
+   "lambda_away": 0.856,
+   "lambda_home": 1.894,
+   "market_date": "2026-12-15",
+   "market_overround": 0.0171,
+   "market_pa": 0.1105,
+   "market_pd": 0.1873,
+   "market_ph": 0.7023,
+   "market_source": "oddschecker.com PL coupon best-price 1X2 (all 10 fixtures)",
+   "match_id": "EPL2627-M151",
+   "matchweek": 16,
+   "model_version": "v2",
+   "p_away": 0.1638,
+   "p_draw": 0.2179,
+   "p_home": 0.6183
+  },
+  {
+   "away": "Fulham",
+   "congestion_away": "no",
+   "congestion_home": "no",
+   "congestion_note": "",
+   "date_utc": "2026-12-19 15:00:00Z",
+   "home": "Leeds",
+   "lambda_away": 0.938,
+   "lambda_home": 1.812,
+   "market_date": "2026-12-15",
+   "market_overround": 0.0353,
+   "market_pa": 0.2146,
+   "market_pd": 0.261,
+   "market_ph": 0.5243,
+   "market_source": "oddschecker.com PL coupon best-price 1X2 (all 10 fixtures)",
+   "match_id": "EPL2627-M156",
+   "matchweek": 16,
+   "model_version": "v2",
+   "p_away": 0.1922,
+   "p_draw": 0.2285,
+   "p_home": 0.5793
+  },
+  {
+   "away": "Hull",
+   "congestion_away": "no",
+   "congestion_home": "yes",
+   "congestion_note": "home: EFL Cup QF 2026-12-15 (4d before)",
+   "date_utc": "2026-12-19 15:00:00Z",
+   "home": "Man City",
+   "lambda_away": 0.707,
+   "lambda_home": 2.043,
+   "market_date": "2026-12-15",
+   "market_overround": 0.0298,
+   "market_pa": 0.0844,
+   "market_pd": 0.1387,
+   "market_ph": 0.7768,
+   "market_source": "oddschecker.com PL coupon best-price 1X2 (all 10 fixtures)",
+   "match_id": "EPL2627-M158",
+   "matchweek": 16,
+   "model_version": "v2",
+   "p_away": 0.1183,
+   "p_draw": 0.1955,
+   "p_home": 0.6862
+  },
+  {
+   "away": "Spurs",
+   "congestion_away": "no",
+   "congestion_home": "yes",
+   "congestion_note": "home: EFL Cup QF 2026-12-16 (3d before)",
+   "date_utc": "2026-12-19 17:30:00Z",
+   "home": "Liverpool",
+   "lambda_away": 0.902,
+   "lambda_home": 1.848,
+   "market_date": "2026-12-15",
+   "market_overround": 0.0381,
+   "market_pa": 0.247,
+   "market_pd": 0.2535,
+   "market_ph": 0.4995,
+   "market_source": "oddschecker.com PL coupon best-price 1X2 (all 10 fixtures)",
+   "match_id": "EPL2627-M157",
+   "matchweek": 16,
+   "model_version": "v2",
+   "p_away": 0.1795,
+   "p_draw": 0.224,
+   "p_home": 0.5965
+  },
+  {
+   "away": "Ipswich",
+   "congestion_away": "no",
+   "congestion_home": "yes",
+   "congestion_note": "home: UECL MD6 2026-12-17 (3d before)",
+   "date_utc": "2026-12-20 14:00:00Z",
+   "home": "Brighton",
+   "lambda_away": 0.668,
+   "lambda_home": 2.082,
+   "market_date": "2026-12-15",
+   "market_overround": 0.0337,
+   "market_pa": 0.1075,
+   "market_pd": 0.1759,
+   "market_ph": 0.7166,
+   "market_source": "oddschecker.com PL coupon best-price 1X2 (all 10 fixtures)",
+   "match_id": "EPL2627-M154",
+   "matchweek": 16,
+   "model_version": "v2",
+   "p_away": 0.1076,
+   "p_draw": 0.189,
+   "p_home": 0.7033
+  },
+  {
+   "away": "Everton",
+   "congestion_away": "yes",
+   "congestion_home": "no",
+   "congestion_note": "away: EFL Cup QF 2026-12-17 (3d before)",
+   "date_utc": "2026-12-20 14:00:00Z",
+   "home": "Nott'm Forest",
+   "lambda_away": 1.327,
+   "lambda_home": 1.423,
+   "market_date": "2026-12-15",
+   "market_overround": 0.0441,
+   "market_pa": 0.2736,
+   "market_pd": 0.2817,
+   "market_ph": 0.4447,
+   "market_source": "oddschecker.com PL coupon best-price 1X2 (all 10 fixtures)",
+   "match_id": "EPL2627-M159",
+   "matchweek": 16,
+   "model_version": "v2",
+   "p_away": 0.3506,
+   "p_draw": 0.2551,
+   "p_home": 0.3943
+  },
+  {
+   "away": "Crystal Palace",
+   "congestion_away": "yes",
+   "congestion_home": "yes",
+   "congestion_note": "home: EFL Cup QF 2026-12-16 (4d before); away: EFL Cup QF 2026-12-16 (4d before)",
+   "date_utc": "2026-12-20 14:00:00Z",
+   "home": "Sunderland",
+   "lambda_away": 1.065,
+   "lambda_home": 1.685,
+   "market_date": "2026-12-15",
+   "market_overround": 0.0422,
+   "market_pa": 0.3095,
+   "market_pd": 0.2822,
+   "market_ph": 0.4083,
+   "market_source": "oddschecker.com PL coupon best-price 1X2 (all 10 fixtures)",
+   "match_id": "EPL2627-M160",
+   "matchweek": 16,
+   "model_version": "v2",
+   "p_away": 0.2399,
+   "p_draw": 0.2417,
+   "p_home": 0.5185
+  },
+  {
+   "away": "Man Utd",
+   "congestion_away": "no",
+   "congestion_home": "no",
+   "congestion_note": "",
+   "date_utc": "2026-12-20 16:30:00Z",
+   "home": "Arsenal",
+   "lambda_away": 0.438,
+   "lambda_home": 2.312,
+   "market_date": "2026-12-15",
+   "market_overround": 0.0376,
+   "market_pa": 0.1205,
+   "market_pd": 0.1752,
+   "market_ph": 0.7043,
+   "market_source": "oddschecker.com PL coupon best-price 1X2 (all 10 fixtures)",
+   "match_id": "EPL2627-M152",
+   "matchweek": 16,
+   "model_version": "v2",
+   "p_away": 0.0546,
+   "p_draw": 0.1471,
+   "p_home": 0.7983
+  },
+  {
+   "away": "Aston Villa",
+   "congestion_away": "no",
+   "congestion_home": "no",
+   "congestion_note": "",
+   "date_utc": "2026-12-21 20:00:00Z",
+   "home": "Chelsea",
+   "lambda_away": 1.286,
+   "lambda_home": 1.464,
+   "market_date": "2026-12-15",
+   "market_overround": 0.0409,
+   "market_pa": 0.2669,
+   "market_pd": 0.2528,
+   "market_ph": 0.4803,
+   "market_source": "oddschecker.com PL coupon best-price 1X2 (all 10 fixtures)",
+   "match_id": "EPL2627-M155",
+   "matchweek": 16,
+   "model_version": "v2",
+   "p_away": 0.3323,
+   "p_draw": 0.2543,
+   "p_home": 0.4134
+  }
+ ],
+ "matchweek": 16,
+ "model_version": "v2",
+ "priors": {
+  "c_goals_per_ppg": 1.5,
+  "home_adv_goals": 0.35,
+  "k": 12.0,
+  "league_ppg_fallback": 1.37,
+  "mu_total": 2.75,
+  "note": "v2: shrink to club's own prior (last season final PPG / promoted avg), independent Poisson, no Dixon-Coles draw correction; market column is benchmark instrument #2 (pick stays the model's); congestion recorded, not priced - measure first, model later",
+  "prior_source": "Wikipedia 2025-26 Premier League final table (fetched 2026-10-24); promoted sides 1.05 stated prior",
+  "promoted_prior": 1.05,
+  "team_priors_used": {
+   "Arsenal": 2.2368,
+   "Aston Villa": 1.7105,
+   "Bournemouth": 1.5,
+   "Brentford": 1.3947,
+   "Brighton": 1.3947,
+   "Chelsea": 1.3684,
+   "Coventry": 1.05,
+   "Crystal Palace": 1.1842,
+   "Everton": 1.2895,
+   "Fulham": 1.3684,
+   "Hull": 1.05,
+   "Ipswich": 1.05,
+   "Leeds": 1.2368,
+   "Liverpool": 1.5789,
+   "Man City": 2.0526,
+   "Man Utd": 1.8684,
+   "Newcastle": 1.2895,
+   "Nott'm Forest": 1.1579,
+   "Spurs": 1.0789,
+   "Sunderland": 1.4211
+  }
+ },
+ "resolution": "fixturedownload.com epl-2026 feed final score; league result after 90min+stoppage; abandoned match resolves on the completed restaging; awarded/forfeited results count as the official score",
+ "run_at_utc": "2026-12-15T08:16:33+00:00",
+ "table_basis": {
+  "Arsenal": {
+   "p": 15,
+   "ppg_shrunk": 2.2534,
+   "prior": 2.2368,
+   "pts": 34
+  },
+  "Aston Villa": {
+   "p": 15,
+   "ppg_shrunk": 1.575,
+   "prior": 1.7105,
+   "pts": 22
+  },
+  "Bournemouth": {
+   "p": 15,
+   "ppg_shrunk": 1.4815,
+   "prior": 1.5,
+   "pts": 22
+  },
+  "Brentford": {
+   "p": 15,
+   "ppg_shrunk": 1.5458,
+   "prior": 1.3947,
+   "pts": 25
+  },
+  "Brighton": {
+   "p": 15,
+   "ppg_shrunk": 1.6199,
+   "prior": 1.3947,
+   "pts": 27
+  },
+  "Chelsea": {
+   "p": 15,
+   "ppg_shrunk": 1.46,
+   "prior": 1.3684,
+   "pts": 23
+  },
+  "Coventry": {
+   "p": 15,
+   "ppg_shrunk": 1.0222,
+   "prior": 1.05,
+   "pts": 15
+  },
+  "Crystal Palace": {
+   "p": 15,
+   "ppg_shrunk": 0.9337,
+   "prior": 1.1842,
+   "pts": 11
+  },
+  "Everton": {
+   "p": 15,
+   "ppg_shrunk": 1.2398,
+   "prior": 1.2895,
+   "pts": 18
+  },
+  "Fulham": {
+   "p": 15,
+   "ppg_shrunk": 1.0897,
+   "prior": 1.3684,
+   "pts": 13
+  },
+  "Hull": {
+   "p": 14,
+   "ppg_shrunk": 1.2923,
+   "prior": 1.05,
+   "pts": 21
+  },
+  "Ipswich": {
+   "p": 15,
+   "ppg_shrunk": 0.9111,
+   "prior": 1.05,
+   "pts": 12
+  },
+  "Leeds": {
+   "p": 15,
+   "ppg_shrunk": 1.4386,
+   "prior": 1.2368,
+   "pts": 24
+  },
+  "Liverpool": {
+   "p": 15,
+   "ppg_shrunk": 1.6647,
+   "prior": 1.5789,
+   "pts": 26
+  },
+  "Man City": {
+   "p": 15,
+   "ppg_shrunk": 1.9493,
+   "prior": 2.0526,
+   "pts": 28
+  },
+  "Man Utd": {
+   "p": 15,
+   "ppg_shrunk": 1.2378,
+   "prior": 1.8684,
+   "pts": 11
+  },
+  "Newcastle": {
+   "p": 15,
+   "ppg_shrunk": 1.3879,
+   "prior": 1.2895,
+   "pts": 22
+  },
+  "Nott'm Forest": {
+   "p": 15,
+   "ppg_shrunk": 1.0702,
+   "prior": 1.1579,
+   "pts": 15
+  },
+  "Spurs": {
+   "p": 14,
+   "ppg_shrunk": 1.2672,
+   "prior": 1.0789,
+   "pts": 20
+  },
+  "Sunderland": {
+   "p": 15,
+   "ppg_shrunk": 1.1131,
+   "prior": 1.4211,
+   "pts": 13
+  }
+ }
+}

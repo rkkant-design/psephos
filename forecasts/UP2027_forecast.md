@@ -1,6 +1,6 @@
 # Forecast: Uttar Pradesh Assembly 2027
 
-**Freeze:** 2026-10-16 · **Run:** 2026-10-23T09:18:24+00:00 · **SHA256:** `469c5e1394d7fc4c…` (full hash in ledger.csv)
+**Freeze:** 2026-12-15 · **Run:** 2026-12-15T08:18:20+00:00 · **SHA256:** `1f6ea6c753f9f3c2…` (full hash in ledger.csv)
 
 Params: α=0.461 σ_c=10.64 τ=0.5 σ_state M2=6.3 M3=6.0 (UNRATED agencies)
 
@@ -8,31 +8,31 @@ Params: α=0.461 σ_c=10.64 τ=0.5 σ_state M2=6.3 M3=6.0 (UNRATED agencies)
 
 | bloc | baseline (reblocked) | GE | M2 | M3 (corrected polls) |
 |---|---|---|---|---|
-| NDA | 46.2 | 44.0 | 45.2 | 44.4 |
-| INDIA | 33.5 | 43.4 | 38.0 | 38.5 |
-| BSP | 13.0 | 9.5 | 11.4 | 5.7 |
+| NDA | 46.2 | 44.0 | 45.2 | 45.7 |
+| INDIA | 33.5 | 43.4 | 38.0 | 37.8 |
+| BSP | 13.0 | 9.5 | 11.4 | 3.6 |
 
 ## Seat simulations (10k runs)
 
 | bloc | M2 5–95% (med) | P_maj | P_largest | M3 5–95% (med) | P_maj | P_largest |
 |---|---|---|---|---|---|---|
-| NDA | 126–314 (219) | 0.61 | 0.64 | 127–306 (212) | 0.57 | 0.59 |
-| INDIA | 83–270 (176) | 0.34 | 0.36 | 94–273 (187) | 0.40 | 0.41 |
-| BSP | 0–23 (5) | 0.00 | 0.00 | 0–12 (2) | 0.00 | 0.00 |
+| NDA | 126–314 (219) | 0.61 | 0.64 | 138–318 (227) | 0.67 | 0.68 |
+| INDIA | 83–270 (176) | 0.34 | 0.36 | 82–263 (173) | 0.31 | 0.32 |
+| BSP | 0–23 (5) | 0.00 | 0.00 | 0–9 (2) | 0.00 | 0.00 |
 
 ## Gate verdicts (dual, min(M2,M3) ≥ 0.95)
 
 | question | P M2 | P M3 | gate | verdict |
 |---|---|---|---|---|
-| NDA wins majority | 0.612 | 0.575 | 0.575 | **WATCH** |
-| NDA is largest | 0.637 | 0.589 | 0.589 | **WATCH** |
-| INDIA wins majority | 0.340 | 0.400 | 0.340 | **WATCH** |
-| INDIA is largest | 0.363 | 0.411 | 0.363 | **WATCH** |
+| NDA wins majority | 0.612 | 0.667 | 0.612 | **WATCH** |
+| NDA is largest | 0.637 | 0.678 | 0.637 | **WATCH** |
+| INDIA wins majority | 0.340 | 0.314 | 0.314 | **WATCH** |
+| INDIA is largest | 0.363 | 0.322 | 0.322 | **WATCH** |
 | BSP wins majority | 0.000 | 0.000 | 0.000 | **CALL-NO** |
 | BSP is largest | 0.000 | 0.000 | 0.000 | **CALL-NO** |
-| BSP under 25 seats | 0.956 | 0.993 | 0.956 | **CALL-YES** |
-| NDA at least 150 seats | 0.882 | 0.872 | 0.872 | **WATCH** |
-| INDIA at least 150 seats | 0.667 | 0.735 | 0.667 | **WATCH** |
+| BSP under 25 seats | 0.956 | 0.997 | 0.956 | **CALL-YES** |
+| NDA at least 150 seats | 0.882 | 0.917 | 0.882 | **WATCH** |
+| INDIA at least 150 seats | 0.667 | 0.654 | 0.654 | **WATCH** |
 | Winner (largest) in {NDA, INDIA} | 1.000 | 1.000 | 1.000 | **CALL-YES** |
 
 ## Quality flags

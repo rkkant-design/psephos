@@ -3,118 +3,142 @@
   "a": 1.0,
   "b": 0.0
  },
- "committed_at_utc": "2026-10-23T09:41:35+00:00",
+ "committed_at_utc": "2026-12-15T08:19:20+00:00",
  "domain": "Cricket",
- "dossier_sha256": "25b8da7d3c753956024e1925799438363e1b35ca628b359740979d10012b8a46",
+ "dossier_sha256": "80486dc3db3a8053389e6dcd67672708997819dea75b9ee8bb4dbaa867f5920c",
  "forecast_id": "CWC2027",
- "freeze_date": "2026-10-23",
- "independence_attestation": "No betting odds, prediction-market prices or forecast-aggregator numbers were fetched or consulted during this research pass. Honesty caveat: the engine's config files (which contain market blocks) were read earlier in this session for integration work; the numbers below were built base-rate-first from the cited research sources and no market figure is cited, used, or averaged in.",
+ "freeze_date": "2026-12-15",
+ "independence_attestation": "No betting odds, prediction-market prices or forecast-aggregator numbers were fetched or consulted for this dossier. The engine's CWC2027 config/forecast file (which holds market blocks) was not opened in this pass; prior p_raw values were read only from the previous research dossier.",
  "questions": [
   {
    "base_rate_used": {
-    "reference_class": "Pre-tournament #1-ranked ODI side winning the World Cup: since rankings began, every winner from 1999 on started the event ranked top-2, and the #1 side has won roughly half of those editions; 13 months out the signal is weaker than at tournament start",
+    "reference_class": "Pre-tournament #1-ranked ODI side winning the World Cup: every winner since 1999 started top-2, and the #1 side has won roughly half of those editions; ~10 months out the ranking signal is weaker than at tournament start, and a 14-team event with knockouts caps any single team",
     "source": "ICC analysis: every World Cup since 1999 won by a side top-2 in the rankings at the start of the event",
-    "value": 0.35
+    "value": 0.33
    },
    "evidence": [
-    "India remain #1 in ICC ODI rankings after the May 2026 annual update, but the rating fell 119->118 and the lead over #2 New Zealand shrank from 8 to 5 points - the field is compressing",
-    "Tournament is in South Africa (+ Zimbabwe/Namibia), away conditions for India; 2023 showed host/condition familiarity is no guarantee (India lost the home final to Australia)",
-    "Squad transition risk is live: Kohli and Hardik Pandya were ruled out of the Afghanistan ODI series (injuries), and the 2027 side will be deep into a generational handover",
-    "A 14-team tournament with semifinals and a final imposes knockout variance: even a clearly best team historically converts at ~30-40%"
+    "2026-12-14: India #1 on 115, lead over #2 New Zealand now 8 points (was 5 at the May annual update, 118 vs 113) - the lead has widened because the chasing pack fell further than India did",
+    "2026-11-15: India won the 5-match ODI series in New Zealand 3-1, ending NZ's run of 11 straight home bilateral ODI series wins (The National)",
+    "2026-12-13: Sri Lanka beat India by six wickets in Visakhapatnam chasing 341 despite Kohli 136 and Rohit 116 - India conceded 340+ at home with Bumrah back in the squad",
+    "2026-12-04: India ODI squad for Sri Lanka - Gill captain, Rahul vice-captain, Bumrah and Jadeja return; Hardik Pandya not named and Axar Patel omitted (ICC). Rohit and Kohli still in the side, i.e. the ageing-core transition is not finished",
+    "Tournament is in South Africa/Zimbabwe/Namibia (Oct-Nov 2027): away conditions for India"
    ],
    "key_sources": [
     {
+     "date": "2026-12-14",
+     "title": "MyKhel: ICC Men's ODI team rankings (last updated 14 Dec 2026)",
+     "url": "https://www.mykhel.com/cricket/icc-odi-rankings/"
+    },
+    {
+     "date": "2026-11-15",
+     "title": "The National: India consolidate No 1 ODI ranking after New Zealand series win",
+     "url": "https://www.thenationalnews.com/sport/cricket/2026/11/15/india-consolidate-no1-odi-ranking-after-new-zealand-series-win/"
+    },
+    {
+     "date": "2026-12-13",
+     "title": "Khaleej Times: Mendis, Rathnayake star as Sri Lanka down India in ODI opener",
+     "url": "https://www.khaleejtimes.com/sports/cricket/mendis-rathnayake-star-as-sri-lanka-down-india-in-odi-opener-2"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "ICC: India announce white-ball squads for Sri Lanka series",
+     "url": "https://www.icc-cricket.com/news/india-announce-white-ball-squads-for-sri-lanka-series"
+    },
+    {
      "date": "2026-05-11",
-     "title": "ICC: India retain top position in ODI rankings after annual update (119->118, lead cut to 5)",
+     "title": "ICC: India retain top position in ODI rankings after annual update",
      "url": "https://www.icc-cricket.com/media-releases/india-retain-top-position-in-men-s-odi-team-rankings-after-annual-update"
-    },
-    {
-     "date": "2023",
-     "title": "ICC: Historic team rankings favour top-2 sides at World Cups (every winner since 1999 top-2 at start)",
-     "url": "https://icc-cricket.com/tournaments/cricketworldcup/news/historic-team-rankings-favour-india-and-pakistan-at-world-cup"
-    },
-    {
-     "date": "2026",
-     "title": "Dynamite News: ICC ODI rankings - India #1, South Africa overtakes Pakistan",
-     "url": "https://www.dynamitenews.com/sports/icc-odi-rankings-india-retains-number-1-spot-south-africa-overtakes-pakistan"
     }
    ],
-   "p_raw": 0.28,
-   "p_research": 0.28,
+   "p_raw": 0.29,
+   "p_research": 0.29,
    "q": "India win the World Cup",
-   "reasoning_summary": "Base ~0.35 for the #1-ranked side, discounted for: 13-month horizon (ranking may change), away conditions, visible squad transition (Kohli/Pandya injuries, ageing core), and a compressing ratings table (lead down to 5 over NZ). No single competitor is clearly India's equal today, which caps the discount. Final: 0.28.",
-   "strongest_opposing_case": "India's rating lead is 5 points and shrinking, the tournament is in South African conditions where the hosts (#3, rising) and pace-heavy sides are advantaged, the core that reached the 2023 final will be 2-4 years older or gone, and knockout cricket resolves on 1-2 bad days. 13 months out, 'current #1' may not even be #1 at the start of the event."
+   "reasoning_summary": "Base ~0.33 for a clear #1 at this horizon, then: -0.03 away conditions in South Africa; -0.02 transition/all-rounder uncertainty (Pandya absent, Rohit/Kohli age); +0.01 widened lead (8 pts) and series win in NZ; Sri Lanka loss is one match (~0). Result 0.29, a touch above the October 0.28 because the ratings gap grew.",
+   "strongest_opposing_case": "Ratings gaps of 8 points translate into modest single-match edges (~60/40); India must win roughly 2-3 knockout games in South African conditions against pace-heavy sides, with a batting core (Rohit, Kohli) that will be 39-40 at the event and an all-rounder slot (Pandya) still unresolved. India have lost at home to Sri Lanka this week. Even the clear #1 at the 2019 and 2023 events (India both times by form) did not win."
   },
   {
    "base_rate_used": {
-    "reference_class": "These four nations have won 9 of 13 World Cups (Australia 6, India 2, England 1) = 0.69 historically; the set also contains the current #1 (India), the host (#3 South Africa) and the most-decorated side (Australia)",
+    "reference_class": "These four nations have won 9 of 13 World Cups (Australia 6, India 2, England 1) = 0.69; cross-checked against a sum of current member estimates because the excluded sides (NZ #2, Pakistan #4) are strong now",
     "source": "Cricket World Cup winners list 1975-2023",
     "value": 0.69
    },
    "evidence": [
-    "Current composition: India #1 (118), South Africa #3 (rising, overtook Pakistan) AND host, Australia top-4 (~109 at the annual update), England mid-table (~#8) and weakest member of the set",
-    "The notable EXCLUDED side is #2 New Zealand (113) - perennial semifinalists, which materially caps the set's probability",
-    "Host record is mixed: 2011/2015/2019 hosts won, 2023 host lost the final - supportive but not decisive for South Africa"
+    "2026-12-14 ratings: India 115 (#1), South Africa 106 (#3), Australia 100 (#5, down from ~107-109 in May), England 95 (#7). Excluded: New Zealand 107 (#2), Pakistan 104 (#4), Sri Lanka 96, Afghanistan 94",
+    "2026-11-18: England beat Australia 2-1 in Australia (97-run win in Hobart decider, Duckett 133); Cam Green retired hurt with concussion; Australia play no further ODI until August 2027 (cricket.com.au)",
+    "Dec 2026: South Africa (host) swept Bangladesh 3-0 at home with a second-string side (Maharaj captain, Bavuma rested), Stubbs player of series; pace depth injury-hit (Coetzee, Maphaka out; Ngidi just back from hamstring) (BusinessDay 2026-11-30; Times of Oman 2026-12-08)",
+    "2026-11-15: New Zealand lost 3-1 at home to India - the main excluded threat is weaker than in May (113 -> 107)",
+    "2026-12-14: Pakistan sit #4 on 104 - the strongest excluded side after New Zealand"
    ],
    "key_sources": [
+    {
+     "date": "2026-12-14",
+     "title": "MyKhel: ICC Men's ODI team rankings (last updated 14 Dec 2026)",
+     "url": "https://www.mykhel.com/cricket/icc-odi-rankings/"
+    },
+    {
+     "date": "2026-11-18",
+     "title": "cricket.com.au: England seal ODI series in Hobart; Cam Green concussion",
+     "url": "https://www.cricket.com.au/news/4610733/australia-england-cam-green-injury-ben-duckett-century-odi-one-day-international-series-decider-match-report"
+    },
+    {
+     "date": "2026-11-30",
+     "title": "BusinessDay: Proteas to use ODI series against Bangladesh as World Cup litmus test",
+     "url": "https://www.businessday.co.za/sport/cricket/2026-11-30-proteas-to-use-odi-series-against-bangladesh-as-world-cup-litmus-test/"
+    },
+    {
+     "date": "2026-12-08",
+     "title": "Times of Oman: South Africa complete 3-0 ODI whitewash over Bangladesh",
+     "url": "https://timesofoman.com/article/180094-south-africa-complete-3-0-odi-whitewash-over-bangladesh-after-thrilling-three-wicket-win-in-cape-town"
+    },
     {
      "date": "2023",
      "title": "Chase Your Sport: Cricket World Cup winners list 1975-2023",
      "url": "https://www.chaseyoursport.com/cricket/cricket-world-cup-winners-list-from-1975-to-2023/8187"
-    },
-    {
-     "date": "2026-05-11",
-     "title": "ICC: India retain top position in ODI rankings (NZ second, Australia third)",
-     "url": "https://www.icc-cricket.com/media-releases/india-retain-top-position-in-men-s-odi-team-rankings-after-annual-update"
-    },
-    {
-     "date": "2026",
-     "title": "Dynamite News: South Africa overtakes Pakistan in ODI rankings",
-     "url": "https://www.dynamitenews.com/sports/icc-odi-rankings-india-retains-number-1-spot-south-africa-overtakes-pakistan"
     }
    ],
-   "p_raw": 0.63,
-   "p_research": 0.63,
+   "p_raw": 0.62,
+   "p_research": 0.62,
    "q": "Winner in {India, Australia, South Africa, England}",
-   "reasoning_summary": "Base 0.69 historical, cross-checked against summed member estimates (~0.63): India 0.28 + South Africa 0.16 (host, #3, rising) + Australia 0.14 (six titles, knockout pedigree) + England 0.05 (ranked ~8). The exclusion of #2 New Zealand is the binding constraint. Take the cross-check over the raw history. Final: 0.63.",
-   "strongest_opposing_case": "New Zealand are ranked #2 and are excluded; Pakistan (#4-ish) is excluded; the set's historical 0.69 was built mostly in eras when the excluded teams were weak. England being in the set adds almost nothing today (~#8, declining ODI side). Summing honest member probabilities - India ~0.28, SA ~0.16 host-boosted, Australia ~0.14, England ~0.05 - gives ~0.63, below the raw base rate."
+   "reasoning_summary": "Historical 0.69 overweights eras when the excluded teams were weaker; use member sum: India 0.29 + South Africa 0.17 (host, #3, 3-0 sweep, injury-hit pace) + Australia 0.10 (down to #5, lost home series to England, pedigree keeps it non-trivial) + England 0.06 (#7 but won in Australia) = 0.62. Australia's slide (-0.04) roughly offset by NZ's slide and SA/England upticks. Final 0.62 (October 0.63).",
+   "strongest_opposing_case": "Australia have slid to #5 and will arrive with nine months of no ODI cricket; England are #7. Effectively the set is India + host South Africa plus two declining sides, while #2 NZ and #4 Pakistan (rising, 104) are outside it, as are Sri Lanka and Afghanistan who have both produced recent upsets. If South Africa's pace injuries persist, the set could be closer to 0.55."
   },
   {
    "base_rate_used": {
-    "reference_class": "Every Cricket World Cup ever played (13/13) was won by a side that sat in the contemporary top tier (top 8 by rating or equivalent standing); no winner has ever come from outside it",
+    "reference_class": "Every Cricket World Cup (13/13) was won by a side in the contemporary top tier; no winner has come from outside it",
     "source": "Cricket World Cup winners list 1975-2023 vs contemporary rankings/standings",
     "value": 0.97
    },
    "evidence": [
-    "The frozen top-8 set (2026-10-22 ratings: India, New Zealand, South Africa, Pakistan, Australia, Sri Lanka, Afghanistan, England) contains every side with any modern World Cup pedigree except West Indies (titles in 1975/1979, currently ~#10 and in long-term decline)",
-    "Excluded sides that could play: Bangladesh (~81), West Indies (~79), Zimbabwe (co-host, ~64), Ireland, Scotland, Netherlands, Namibia - none has ever reached a World Cup final",
-    "The set is frozen at 2026-10-22 ratings per the resolution rules, so a team rising INTO form but outside the frozen list (e.g. a resurgent West Indies) would still count as a miss"
+    "2026-12-14 ratings: the frozen top-8 (India, New Zealand, South Africa, Pakistan, Australia, Sri Lanka, Afghanistan, England) still occupies the top 8 exactly, rated 94-115",
+    "Gap from #8 Afghanistan (94) to #9/#10 West Indies and Bangladesh (both 79) is 15 points - wider separation than any other adjacent pair in the table",
+    "Dec 2026: Bangladesh lost all three ODIs in South Africa; co-host Zimbabwe 63, co-host Namibia 34",
+    "No excluded team has ever reached a World Cup final"
    ],
    "key_sources": [
+    {
+     "date": "2026-12-14",
+     "title": "MyKhel: ICC Men's ODI team rankings (last updated 14 Dec 2026)",
+     "url": "https://www.mykhel.com/cricket/icc-odi-rankings/"
+    },
+    {
+     "date": "2026-12-08",
+     "title": "Times of Oman: South Africa complete 3-0 ODI whitewash over Bangladesh",
+     "url": "https://timesofoman.com/article/180094-south-africa-complete-3-0-odi-whitewash-over-bangladesh-after-thrilling-three-wicket-win-in-cape-town"
+    },
     {
      "date": "2023",
      "title": "Chase Your Sport: Cricket World Cup winners list 1975-2023",
      "url": "https://www.chaseyoursport.com/cricket/cricket-world-cup-winners-list-from-1975-to-2023/8187"
-    },
-    {
-     "date": "2026-05-11",
-     "title": "ICC ODI team rankings 2026 (annual update)",
-     "url": "https://www.icc-cricket.com/media-releases/india-retain-top-position-in-men-s-odi-team-rankings-after-annual-update"
-    },
-    {
-     "date": "2026",
-     "title": "Wikipedia: Cricket World Cup records",
-     "url": "https://en.wikipedia.org/wiki/Cricket_World_Cup_records"
     }
    ],
    "p_raw": 0.96,
    "p_research": 0.96,
    "q": "Winner from current ICC top 8",
-   "reasoning_summary": "Base ~0.97: no World Cup winner has ever come from outside the contemporary top 8, across 13 editions. The frozen set includes all eight current heavyweights; the excluded pool's best member has never reached a final. Discount slightly for the 13-month frozen-list drift risk and co-host Zimbabwe's conditions. Final: 0.96.",
-   "strongest_opposing_case": "The frozen-list rule is the real risk, not cricket quality: 13 months of rating drift could put a currently-excluded side (West Indies, Bangladesh) into genuine contention while the question still scores them as outsiders. Co-host Zimbabwe gets home conditions. T20-era volatility has produced shock runs (Afghanistan 2023-24) - though a shock RUN is not a shock TITLE, and the excluded teams would need seven wins including knockouts."
+   "reasoning_summary": "Base 0.97; the 15-point cliff below #8 and Bangladesh's 0-3 in South Africa reinforce it; small discount for frozen-list drift and co-host conditions. Final 0.96 (unchanged).",
+   "strongest_opposing_case": "The frozen list cannot adapt: a West Indies or Bangladesh surge over the next 10 months would still score as a miss, and co-host Zimbabwe gets home conditions. But an outsider still needs to win a semifinal and a final against top-8 sides."
   }
  ],
- "researcher": "claude-fable-5, in-session research pass (M_research v1)",
+ "researcher": "claude-opus-5-5 (autopilot sub-agent, price-blind)",
  "resolution_source": "ICC official result of the Cricket World Cup 2027 final (icc-cricket.com), expected 2027-11",
  "resolve_date": "2027-11"
 }

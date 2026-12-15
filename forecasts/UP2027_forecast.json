@@ -1,6 +1,6 @@
 {
  "forecast_id": "UP2027",
- "freeze_date": "2026-10-16",
+ "freeze_date": "2026-12-15",
  "new_entrant_flag": {},
  "params": {
   "alpha": 0.461,
@@ -19,30 +19,30 @@
  ],
  "questions": [
   {
-   "p_gate": 0.575,
+   "p_gate": 0.612,
    "p_m2": 0.612,
-   "p_m3": 0.575,
+   "p_m3": 0.6671,
    "question": "NDA wins majority",
    "verdict": "WATCH"
   },
   {
-   "p_gate": 0.589,
+   "p_gate": 0.6371,
    "p_m2": 0.6371,
-   "p_m3": 0.589,
+   "p_m3": 0.6785,
    "question": "NDA is largest",
    "verdict": "WATCH"
   },
   {
-   "p_gate": 0.34,
+   "p_gate": 0.314,
    "p_m2": 0.34,
-   "p_m3": 0.3996,
+   "p_m3": 0.314,
    "question": "INDIA wins majority",
    "verdict": "WATCH"
   },
   {
-   "p_gate": 0.3629,
+   "p_gate": 0.3215,
    "p_m2": 0.3629,
-   "p_m3": 0.411,
+   "p_m3": 0.3215,
    "question": "INDIA is largest",
    "verdict": "WATCH"
   },
@@ -63,21 +63,21 @@
   {
    "p_gate": 0.9556,
    "p_m2": 0.9556,
-   "p_m3": 0.9934,
+   "p_m3": 0.9972,
    "question": "BSP under 25 seats",
    "verdict": "CALL-YES"
   },
   {
-   "p_gate": 0.8721,
+   "p_gate": 0.8822,
    "p_m2": 0.8822,
-   "p_m3": 0.8721,
+   "p_m3": 0.9167,
    "question": "NDA at least 150 seats",
    "verdict": "WATCH"
   },
   {
-   "p_gate": 0.6668,
+   "p_gate": 0.6537,
    "p_m2": 0.6668,
-   "p_m3": 0.7346,
+   "p_m3": 0.6537,
    "question": "INDIA at least 150 seats",
    "verdict": "WATCH"
   },
@@ -101,7 +101,7 @@
   ],
   "source": "Election Commission of India official results (results.eci.gov.in), party-wise seat tally at first full declaration of all 403 seats"
  },
- "run_at_utc": "2026-10-23T09:18:24+00:00",
+ "run_at_utc": "2026-12-15T08:18:20+00:00",
  "seats_m2": {
   "BSP": {
    "med": 5,
@@ -129,23 +129,23 @@
   "BSP": {
    "med": 2,
    "p5": 0,
-   "p95": 12,
+   "p95": 9,
    "p_largest": 0.0,
    "p_majority": 0.0
   },
   "INDIA": {
-   "med": 187,
-   "p5": 94,
-   "p95": 273,
-   "p_largest": 0.411,
-   "p_majority": 0.3996
+   "med": 173,
+   "p5": 82,
+   "p95": 263,
+   "p_largest": 0.3215,
+   "p_majority": 0.314
   },
   "NDA": {
-   "med": 212,
-   "p5": 127,
-   "p95": 306,
-   "p_largest": 0.589,
-   "p_majority": 0.575
+   "med": 227,
+   "p5": 138,
+   "p95": 318,
+   "p_largest": 0.6785,
+   "p_majority": 0.6671
   }
  },
  "state_shares": {
@@ -165,9 +165,9 @@
    "NDA": 45.21
   },
   "m3_pred": {
-   "BSP": 5.65,
-   "INDIA": 38.51,
-   "NDA": 44.36
+   "BSP": 3.6,
+   "INDIA": 37.75,
+   "NDA": 45.65
   }
  },
  "title": "Uttar Pradesh Assembly 2027",

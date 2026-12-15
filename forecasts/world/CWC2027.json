@@ -2,7 +2,7 @@
   "forecast_id": "CWC2027",
   "title": "Cricket World Cup 2027",
   "domain": "Cricket",
-  "freeze_date": "2026-10-23",
+  "freeze_date": "2026-12-15",
   "resolve_date": "2027-11",
   "adapter": "ratings_tournament",
   "research": true,
@@ -12,9 +12,9 @@
     "manifold": {"India": 0.33, "Australia": 0.20, "South Africa": 0.14, "England": 0.13}
   },
   "model": {
-    "source": "ICC Men's ODI team ratings, table as of 2026-10-22 (Wikipedia)",
+    "source": "ICC Men's ODI team ratings, table as of 2026-12-14 (mykhel.com/cricket/icc-odi-rankings republication, 'Last updated - 14 December 2026', fetched 2026-12-15 by the price-blind research pass; icc-cricket.com table did not render; India 116/NZ 107 cross-checked vs The National 15-Nov). Prior table 2026-10-22 (Wikipedia): IND 115, NZ 109, SA 104, PAK 103, AUS 102, SL 95, AFG 94, ENG 93, BAN 81, WI 79, ZIM 64, IRE 53, SCO 45, NED 44",
     "note": "P(champion) proportional to exp(rating/tau), tau=8 rating points (stated prior, not fitted); hosts South Africa get +3 rating home bonus (stated prior)",
-    "ratings": {"India": 115, "New Zealand": 109, "South Africa": 104, "Pakistan": 103, "Australia": 102, "Sri Lanka": 95, "Afghanistan": 94, "England": 93, "Bangladesh": 81, "West Indies": 79, "Zimbabwe": 64, "Ireland": 53, "Scotland": 45, "Netherlands": 44},
+    "ratings": {"India": 115, "New Zealand": 107, "South Africa": 106, "Pakistan": 104, "Australia": 100, "Sri Lanka": 96, "England": 95, "Afghanistan": 94, "West Indies": 79, "Bangladesh": 79, "Zimbabwe": 63, "Scotland": 45, "Ireland": 44, "Netherlands": 44},
     "host_bonus": {"South Africa": 3, "Zimbabwe": 3}
   },
   "resolution": {

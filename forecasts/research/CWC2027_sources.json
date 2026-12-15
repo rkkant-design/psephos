@@ -1,0 +1,93 @@
+{
+ "forecast_id": "CWC2027",
+ "checked_at_utc": "2026-12-15T08:16:04+00:00",
+ "min_reachable": 2,
+ "questions": [
+  {
+   "q": "India win the World Cup",
+   "reachable": 5,
+   "grounded": true,
+   "sources": [
+    {
+     "url": "https://www.mykhel.com/cricket/icc-odi-rankings/",
+     "class": "ok",
+     "status": 200
+    },
+    {
+     "url": "https://www.thenationalnews.com/sport/cricket/2026/11/15/india-consolidate-no1-odi-ranking-after-new-zealand-series-win/",
+     "class": "ok",
+     "status": 200
+    },
+    {
+     "url": "https://www.khaleejtimes.com/sports/cricket/mendis-rathnayake-star-as-sri-lanka-down-india-in-odi-opener-2",
+     "class": "ok",
+     "status": 200
+    },
+    {
+     "url": "https://www.icc-cricket.com/news/india-announce-white-ball-squads-for-sri-lanka-series",
+     "class": "blocked",
+     "status": 403
+    },
+    {
+     "url": "https://www.icc-cricket.com/media-releases/india-retain-top-position-in-men-s-odi-team-rankings-after-annual-update",
+     "class": "blocked",
+     "status": 403
+    }
+   ]
+  },
+  {
+   "q": "Winner in {India, Australia, South Africa, England}",
+   "reachable": 5,
+   "grounded": true,
+   "sources": [
+    {
+     "url": "https://www.mykhel.com/cricket/icc-odi-rankings/",
+     "class": "ok",
+     "status": 200
+    },
+    {
+     "url": "https://www.cricket.com.au/news/4610733/australia-england-cam-green-injury-ben-duckett-century-odi-one-day-international-series-decider-match-report",
+     "class": "ok",
+     "status": 200
+    },
+    {
+     "url": "https://www.businessday.co.za/sport/cricket/2026-11-30-proteas-to-use-odi-series-against-bangladesh-as-world-cup-litmus-test/",
+     "class": "ok",
+     "status": 200
+    },
+    {
+     "url": "https://timesofoman.com/article/180094-south-africa-complete-3-0-odi-whitewash-over-bangladesh-after-thrilling-three-wicket-win-in-cape-town",
+     "class": "ok",
+     "status": 200
+    },
+    {
+     "url": "https://www.chaseyoursport.com/cricket/cricket-world-cup-winners-list-from-1975-to-2023/8187",
+     "class": "ok",
+     "status": 200
+    }
+   ]
+  },
+  {
+   "q": "Winner from current ICC top 8",
+   "reachable": 3,
+   "grounded": true,
+   "sources": [
+    {
+     "url": "https://www.mykhel.com/cricket/icc-odi-rankings/",
+     "class": "ok",
+     "status": 200
+    },
+    {
+     "url": "https://timesofoman.com/article/180094-south-africa-complete-3-0-odi-whitewash-over-bangladesh-after-thrilling-three-wicket-win-in-cape-town",
+     "class": "ok",
+     "status": 200
+    },
+    {
+     "url": "https://www.chaseyoursport.com/cricket/cricket-world-cup-winners-list-from-1975-to-2023/8187",
+     "class": "ok",
+     "status": 200
+    }
+   ]
+  }
+ ]
+}
