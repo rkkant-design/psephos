@@ -1,0 +1,191 @@
+{
+ "forecast_id": "EPL2027",
+ "domain": "sport/football",
+ "freeze_date": "2026-12-15",
+ "resolve_date": "2027-05",
+ "researched_at_utc": "2026-12-15T08:15:12+00:00",
+ "researcher": "claude-opus-5-5 (autopilot sub-agent, price-blind)",
+ "resolution_source": "Final official 2026-27 Premier League table (premierleague.com/tables) after the last matchday (~2027-05)",
+ "independence_attestation": "No betting odds, prediction-market prices or forecast-aggregator numbers were fetched or consulted for this dossier. forecasts/world/EPL2027.json was not opened. Some search-result snippets listed goal.com pages behind an age gate ('Are you 24 or older?'); they were not opened and no odds were seen. All probabilities derive from the Wikipedia table (updated to 14 Dec 2026), dated match reports, appeal-timeline reporting and the Premier League's historical article; reference classes set before adjusting on evidence.",
+ "questions": [
+  {
+   "q": "Man City win the title",
+   "base_rate_used": {
+    "reference_class": "elite PL club sitting 2nd, 6 pts behind the leader after 15 games (23 to play)",
+    "value": 0.16,
+    "source": "Premier League article 4475268: every leader 6+ pts clear after 12 games won (6/6), yet 7 champions came from 6+ behind at that stage (mostly dominant City/United sides); nearest chaser 6 back anchored at ~one in six"
+   },
+   "evidence": [
+    "Table updated to 14 Dec 2026 (MW15 complete, all clubs P15; Hull v Spurs already included): 1 Arsenal 34 (W10 D4 L1, GD +13), 2 Man City 28 (+10), 3 Brighton 27 (+17), 4 Liverpool 26 (+6), 5 Brentford 25 (+15), 6 Hull 24 (+7), 7 Leeds 24 (+7), 8 Chelsea 23 (+3). No points deduction applied to any club. City are 6 behind (gap was 4 on 7 Dec).",
+    "12 Dec 2026: Man City 3-3 Chelsea at the Etihad, point rescued by an 84th-minute Colwill own goal; City have won one of their last eight league games (draws v Fulham, Arsenal, Brentford, Chelsea in that run); Maresca admits defensive 'small details' are costing them",
+    "Sanction overhang: City's appeal against the 114-charge guilty verdict began 14 Dec 2026 at the IDRC (London), hearing up to five days, decision due within 30 days of the last hearing day (i.e. ~mid/late Jan 2027); if upheld, the original commission reconvenes separately to set punishment (options reported: expulsion, very large deduction, fine). No sanction hearing date exists, but the timetable now makes a sanction landing before May 2027 more plausible than it looked on 7 Dec.",
+    "Fixtures: Hull (H) 19 Dec, Newcastle (A) 26 Dec, Everton (A) 29 Dec; Arsenal (H) 31 Jan 2027 still to come"
+   ],
+   "strongest_opposing_case": "City have the joint-best attack (30 GF), out-shot Chelsea 13-7, still host Arsenal, and Arsenal's six-game winless run before Sunday shows the leader is beatable; on football alone 6 points over 23 games is worth ~0.18. Conversely, if the appeal fails fast and the commission sanctions by March, City's chance is near zero - the sanction tail could justify 0.08.",
+   "reasoning_summary": "Base 0.16 (2nd, 6 back after 15). Football: one win in eight, lead conceded two more points (-), but strongest attack and home H2H vs Arsenal left (+) -> ~0.17 conditional on no sanction. Sanction discount: appeal now actually underway with a 30-day decision clock, so I raise the chance of a title-ending deduction before the final table from ~0.25 to ~0.30 (sanction hearing still unscheduled, so far from certain). 0.17 x 0.72 ~ 0.12-0.13 -> 0.13 (from 0.18).",
+   "key_sources": [
+    {
+     "title": "2026-27 Premier League",
+     "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+     "date": "2026-12-14"
+    },
+    {
+     "title": "Man City's title hopes take another hit in chaotic Chelsea draw",
+     "url": "https://www.timeslive.co.za/sport/2026-12-13-man-citys-title-hopes-take-another-hit-in-chaotic-chelsea-draw/",
+     "date": "2026-12-13"
+    },
+    {
+     "title": "Man City's appeal against financial breaches to begin Dec. 14",
+     "url": "https://www.thescore.com/news/3682824/man-citys-appeal-against-financial-breaches-to-begin-dec-14",
+     "date": "2026-12-11"
+    },
+    {
+     "title": "How many teams have won the title from six points behind after 12 matches",
+     "url": "https://www.premierleague.com/en/news/4475268/how-many-teams-have-won-premier-league-title-from-six-points-behind-leaders-after-12-matches",
+     "date": "2025-11-26"
+    }
+   ],
+   "p_raw": 0.13
+  },
+  {
+   "q": "Arsenal win the title",
+   "base_rate_used": {
+    "reference_class": "PL leader with a 6-pt cushion after 15 games (23 to play)",
+    "value": 0.68,
+    "source": "Premier League article 4475268: leaders 6+ pts clear after 12 games went 6/6, but small sample and 7 comebacks from 6+ behind exist; anchored at roughly two in three to allow for that"
+   },
+   "evidence": [
+    "Table updated to 14 Dec 2026 (MW15 complete, all clubs P15; Hull v Spurs already included): 1 Arsenal 34 (W10 D4 L1, GD +13), 2 Man City 28 (+10), 3 Brighton 27 (+17), 4 Liverpool 26 (+6), 5 Brentford 25 (+15), 6 Hull 24 (+7), 7 Leeds 24 (+7), 8 Chelsea 23 (+3). No points deduction applied to any club. Arsenal lead by 6 over City, 7 over Brighton, 8 over Liverpool; defending champions.",
+    "13 Dec 2026: Arsenal 4-1 Bournemouth (Havertz pen, Odegaard 2 incl. a pen, Guimaraes) ended a six-match winless run in all competitions; Saliba made his first home league start since May",
+    "Every chaser dropped points this weekend: City 3-3 Chelsea, Liverpool 0-0 Leeds; Brighton won but had gone four league games without scoring before that",
+    "Soft run to New Year: Man United (H, 19th) 20 Dec, Crystal Palace (A, 20th) 27 Dec, Fulham (A, 16th) 30 Dec, Ipswich (H, 18th) 2 Jan; Saka (hamstring) reported out until around the turn of the year (7 Dec report)",
+    "City's appeal began 14 Dec; any in-season deduction to City transfers probability mainly to Arsenal"
+   ],
+   "strongest_opposing_case": "Before Sunday Arsenal had gone six games without a win in all competitions and four straight league draws; 34 from 15 is a modest leading total, 23 games (60% of the season) remain, Champions League knockouts will add load, and they still go to the Etihad. A 6-point lead in mid-December has been blown before (e.g. Liverpool 2018-19 was the reverse, Arsenal themselves in 2022-23 from far larger). A case for ~0.58 exists.",
+   "reasoning_summary": "Base 0.68. Up: return to winning with a 4-1, Saliba back, the weakest four fixtures of the season next, and every chaser in poor form (+); City sanction risk transfers mostly to Arsenal (+). Down: thin recent form overall, Saka out to New Year, low-scoring season, UCL load (-). Net 0.67 (from 0.59) - the main driver is the lead growing from 4 to 6 with one fewer game left.",
+   "key_sources": [
+    {
+     "title": "2026-27 Premier League",
+     "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+     "date": "2026-12-14"
+    },
+    {
+     "title": "Arsenal end winless run to take charge at the top of Premier League",
+     "url": "https://www.aljazeera.com/sports/2026/12/13/arsenal-end-winless-run-to-take-charge-at-the-top-of-premier-league",
+     "date": "2026-12-13"
+    },
+    {
+     "title": "Man City's title hopes take another hit in chaotic Chelsea draw",
+     "url": "https://www.timeslive.co.za/sport/2026-12-13-man-citys-title-hopes-take-another-hit-in-chaotic-chelsea-draw/",
+     "date": "2026-12-13"
+    },
+    {
+     "title": "How many teams have won the title from six points behind after 12 matches",
+     "url": "https://www.premierleague.com/en/news/4475268/how-many-teams-have-won-premier-league-title-from-six-points-behind-leaders-after-12-matches",
+     "date": "2025-11-26"
+    }
+   ],
+   "p_raw": 0.67
+  },
+  {
+   "q": "Winner in {Man City, Arsenal}",
+   "base_rate_used": {
+    "reference_class": "combined title share of top two after 15 games (mutually exclusive)",
+    "value": 0.84,
+    "source": "sum of the Arsenal (0.68) and Man City (0.16) anchors above, from Premier League article 4475268"
+   },
+   "evidence": [
+    "Table updated to 14 Dec 2026 (MW15 complete, all clubs P15; Hull v Spurs already included): 1 Arsenal 34 (W10 D4 L1, GD +13), 2 Man City 28 (+10), 3 Brighton 27 (+17), 4 Liverpool 26 (+6), 5 Brentford 25 (+15), 6 Hull 24 (+7), 7 Leeds 24 (+7), 8 Chelsea 23 (+3). No points deduction applied to any club.",
+    "Third-placed Brighton are 7 off the top and fourth-placed Liverpool 8; Liverpool have won one of their last five and failed to score at home for the fourth time this season (0-0 Leeds, 12 Dec)",
+    "City's sanction risk mostly moves probability within this pair (to Arsenal), but a removal of City concentrates the pair's share on Arsenal alone"
+   ],
+   "strongest_opposing_case": "City have won one in eight; if they are also docked points, the pair is just Arsenal at ~0.67-0.70 and the field (Brighton, Liverpool, Brentford) shares the rest - the pair could be worth nearer 0.76.",
+   "reasoning_summary": "Sum of components: Arsenal 0.67 + Man City 0.13 = 0.80 (from 0.77). Arsenal's gain outweighs City's loss; slightly below the 0.84 anchor because City's sanction discount partly leaks to third parties.",
+   "key_sources": [
+    {
+     "title": "2026-27 Premier League",
+     "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+     "date": "2026-12-14"
+    },
+    {
+     "title": "Arsenal end winless run to take charge at the top of Premier League",
+     "url": "https://www.aljazeera.com/sports/2026/12/13/arsenal-end-winless-run-to-take-charge-at-the-top-of-premier-league",
+     "date": "2026-12-13"
+    },
+    {
+     "title": "Man City's appeal against financial breaches to begin Dec. 14",
+     "url": "https://www.thescore.com/news/3682824/man-citys-appeal-against-financial-breaches-to-begin-dec-14",
+     "date": "2026-12-11"
+    }
+   ],
+   "p_raw": 0.8
+  },
+  {
+   "q": "Liverpool win the title",
+   "base_rate_used": {
+    "reference_class": "elite PL club in 4th, 8 pts behind the leader after 15 games with three clubs to pass",
+    "value": 0.06,
+    "source": "Premier League article 4475268 (comebacks from 6+ behind exist but are rare and mostly by dominant sides); with 8 pts and three clubs ahead the anchor is ~one in sixteen"
+   },
+   "evidence": [
+    "Table updated to 14 Dec 2026 (MW15 complete, all clubs P15; Hull v Spurs already included): 1 Arsenal 34 (W10 D4 L1, GD +13), 2 Man City 28 (+10), 3 Brighton 27 (+17), 4 Liverpool 26 (+6), 5 Brentford 25 (+15), 6 Hull 24 (+7), 7 Leeds 24 (+7), 8 Chelsea 23 (+3). No points deduction applied to any club. Liverpool 4th, 26 pts, 8 behind Arsenal.",
+    "12 Dec 2026: Liverpool 0-0 Leeds at Anfield, booed off; fourth home league blank of the season; one win in last five, including 0-3 at Chelsea (5 Dec) and 1-2 at home to Porto in the Champions League",
+    "First season under Andoni Iraola; forwards (Isak, Gakpo) described as struggling; next league game Tottenham (A) 19 Dec"
+   ],
+   "strongest_opposing_case": "Liverpool have a top-three squad, have conceded only 15, and would become the main challenger if City are sanctioned; 8 points over 23 games against a leader that went six without a win is not insurmountable - 0.08-0.09 is defensible.",
+   "reasoning_summary": "Base rate 0.06 (4th, 8 back after 15, three clubs to pass). Up: a City points deduction would promote Liverpool towards nearest challenger (+). Down: attack has stalled (0-0 v Leeds, fourth home blank, one win in five) and the gap to the top widened from 6 to 8 in a week (-). The two roughly cancel, so the number stays at the anchor: 0.06 (from 0.09).",
+   "key_sources": [
+    {
+     "title": "2026-27 Premier League",
+     "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+     "date": "2026-12-14"
+    },
+    {
+     "title": "Iraola defends slumping Liverpool after Leeds draw",
+     "url": "https://www.thescore.com/news/3682044/iraola-defends-slumping-liverpool-after-leeds-draw",
+     "date": "2026-12-12"
+    },
+    {
+     "title": "How many teams have won the title from six points behind after 12 matches",
+     "url": "https://www.premierleague.com/en/news/4475268/how-many-teams-have-won-premier-league-title-from-six-points-behind-leaders-after-12-matches",
+     "date": "2025-11-26"
+    }
+   ],
+   "p_raw": 0.06
+  },
+  {
+   "q": "Winner from current top 5",
+   "base_rate_used": {
+    "reference_class": "champion comes from a named set containing the top four after 15 games plus one further established club",
+    "value": 0.94,
+    "source": "Premier League article 4475268: every documented comeback champion was an established contender near the top (furthest back: Man City 2020-21 from 9th)"
+   },
+   "evidence": [
+    "Frozen entity set {Arsenal, Man City, Liverpool, Brighton, Chelsea}. On the table updated to 14 Dec 2026 they sit 1st (34), 2nd (28), 4th (26), 3rd (27) and 8th (23) - the set contains the entire top four",
+    "Component sum: Arsenal 0.67 + Man City 0.13 + Liverpool 0.06 + Brighton 0.06 + Chelsea 0.02 = 0.94",
+    "Brighton: 2-1 v Everton on 13 Dec, first league win in five after four games without a goal; best GD (+17), Conference League load. Chelsea: 3-3 at City but 8th, 11 behind with six defeats",
+    "Outside the set: Brentford 5th (25, GD +15, only two defeats), Hull and Leeds (24) - 9-10 pts back"
+   ],
+   "strongest_opposing_case": "Brentford are 9 back with only two defeats and the second-best GD; if City are docked points one of the five is effectively removed and the compressed chasing pack (Brentford, Hull, Leeds) only needs Arsenal to collapse. Field could be 0.08.",
+   "reasoning_summary": "Base 0.94. Built from components 0.67+0.13+0.06+0.06+0.02 = 0.94 (from 0.95): Chelsea down to 0.02 after slipping to 8th and 11 back, Brighton up to 0.06 into 3rd; 0.06 left for the field (mainly Brentford). Coherent: >= Arsenal+City+Liverpool = 0.86.",
+   "key_sources": [
+    {
+     "title": "2026-27 Premier League",
+     "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+     "date": "2026-12-14"
+    },
+    {
+     "title": "Hurzeler happy with \"no more December questions\"",
+     "url": "https://www.vavel.com/en/football/2026/12/13/premier-league/1283713-hurzeler-happy-with-no-more-december-questions.html",
+     "date": "2026-12-13"
+    },
+    {
+     "title": "Iraola defends slumping Liverpool after Leeds draw",
+     "url": "https://www.thescore.com/news/3682044/iraola-defends-slumping-liverpool-after-leeds-draw",
+     "date": "2026-12-12"
+    }
+   ],
+   "p_raw": 0.94
+  }
+ ]
+}

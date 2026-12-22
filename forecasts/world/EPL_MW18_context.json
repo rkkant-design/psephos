@@ -1,0 +1,161 @@
+{
+ "matchweek": 18,
+ "built_utc": "2026-12-22T04:49:21+00:00",
+ "NOT_IN_LEDGER": "Operator error 2026-12-22: this file was written AFTER the MW18 rows were pre-registered (run_at 2026-12-22T04:48:55Z, sha 0e6dec6e...), because the context-writing step crashed and the pre-registration ran anyway. The MW18 ledger rows are therefore model-only: their market_* and congestion_* columns are empty and, under the append-only law, stay empty. The odds below were read from oddschecker at ~04:45Z, before the pre-registration timestamp, and are kept here as a dated record only.",
+ "market": {
+  "source": "oddschecker.com PL coupon best-price 1X2 (all 10 fixtures)",
+  "source_url": "https://www.oddschecker.com/football/english/premier-league",
+  "fetched_utc": "2026-12-22T04:45:00+00:00",
+  "odds_date": "2026-12-22",
+  "odds_format": "fractional",
+  "note": "Best available price per outcome, read in the built-in browser 2026-12-22, 7-8 days before kickoff and before MW17 is played (early prices). All 10 MW18 fixtures present (single source).",
+  "odds": {
+   "EPL2627-M176": {
+    "home": "4/1",
+    "draw": "27/10",
+    "away": "8/11"
+   },
+   "EPL2627-M180": {
+    "home": "13/8",
+    "draw": "13/5",
+    "away": "28/17"
+   },
+   "EPL2627-M174": {
+    "home": "15/4",
+    "draw": "16/5",
+    "away": "4/6"
+   },
+   "EPL2627-M172": {
+    "home": "29/10",
+    "draw": "3/1",
+    "away": "7/8"
+   },
+   "EPL2627-M173": {
+    "home": "53/20",
+    "draw": "14/5",
+    "away": "19/20"
+   },
+   "EPL2627-M175": {
+    "home": "9/2",
+    "draw": "16/5",
+    "away": "8/13"
+   },
+   "EPL2627-M178": {
+    "home": "4/6",
+    "draw": "3/1",
+    "away": "17/4"
+   },
+   "EPL2627-M179": {
+    "home": "23/20",
+    "draw": "11/4",
+    "away": "47/20"
+   },
+   "EPL2627-M171": {
+    "home": "13/8",
+    "draw": "3/1",
+    "away": "29/20"
+   },
+   "EPL2627-M177": {
+    "home": "71/20",
+    "draw": "13/4",
+    "away": "7/10"
+   }
+  }
+ },
+ "midweek_matches": {
+  "source": "ESPN public scoreboard API per date 22-28 Dec 2026 (league cup, FA Cup, UCL, UEL, UECL): zero cup/European fixtures. The only matches inside the 4-day window before MW18 are the league's own MW17 fixtures (26-27 Dec, dates from the fixturedownload feed).",
+  "fetched_utc": "2026-12-22T04:49:21+00:00",
+  "matches": [
+   {
+    "date": "2026-12-26",
+    "competition": "Premier League MW17",
+    "teams": [
+     "Aston Villa",
+     "Leeds"
+    ],
+    "note": "Aston Villa v Leeds"
+   },
+   {
+    "date": "2026-12-26",
+    "competition": "Premier League MW17",
+    "teams": [
+     "Everton",
+     "Sunderland"
+    ],
+    "note": "Everton v Sunderland"
+   },
+   {
+    "date": "2026-12-26",
+    "competition": "Premier League MW17",
+    "teams": [
+     "Fulham",
+     "Brighton"
+    ],
+    "note": "Fulham v Brighton"
+   },
+   {
+    "date": "2026-12-26",
+    "competition": "Premier League MW17",
+    "teams": [
+     "Ipswich",
+     "Brentford"
+    ],
+    "note": "Ipswich v Brentford"
+   },
+   {
+    "date": "2026-12-26",
+    "competition": "Premier League MW17",
+    "teams": [
+     "Spurs",
+     "Bournemouth"
+    ],
+    "note": "Spurs v Bournemouth"
+   },
+   {
+    "date": "2026-12-26",
+    "competition": "Premier League MW17",
+    "teams": [
+     "Hull",
+     "Liverpool"
+    ],
+    "note": "Hull v Liverpool"
+   },
+   {
+    "date": "2026-12-26",
+    "competition": "Premier League MW17",
+    "teams": [
+     "Newcastle",
+     "Man City"
+    ],
+    "note": "Newcastle v Man City"
+   },
+   {
+    "date": "2026-12-27",
+    "competition": "Premier League MW17",
+    "teams": [
+     "Coventry",
+     "Chelsea"
+    ],
+    "note": "Coventry v Chelsea"
+   },
+   {
+    "date": "2026-12-27",
+    "competition": "Premier League MW17",
+    "teams": [
+     "Man Utd",
+     "Nott'm Forest"
+    ],
+    "note": "Man Utd v Nott'm Forest"
+   },
+   {
+    "date": "2026-12-27",
+    "competition": "Premier League MW17",
+    "teams": [
+     "Crystal Palace",
+     "Arsenal"
+    ],
+    "note": "Crystal Palace v Arsenal"
+   }
+  ]
+ }
+}

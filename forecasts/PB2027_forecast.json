@@ -1,6 +1,6 @@
 {
  "forecast_id": "PB2027",
- "freeze_date": "2026-12-07",
+ "freeze_date": "2026-12-22",
  "new_entrant_flag": {
   "entrant": "Akali Dal (Waris Punjab De) - Amritpal Singh",
   "evidence": "polling 8.1-14% and holding (SCORE 15-Nov-2026: 11%; Vote Vibe 12-Nov-2026: 8.1%; earlier SCORE 8.5, People's Pulse 14) with zero presence in PB2022 baseline and GE2024; satisfies the N=46 rule 'serious contender invisible to both baseline AE and prior GE'. TN2026/TVK precedent: all CALLs suppressed to WATCH-FLAG.",
@@ -25,58 +25,58 @@
  ],
  "questions": [
   {
-   "p_gate": 0.4833,
+   "p_gate": 0.5911,
    "p_m2": 0.5911,
-   "p_m3": 0.4833,
+   "p_m3": 0.6632,
    "question": "AAP wins majority",
    "verdict": "WATCH"
   },
   {
-   "p_gate": 0.754,
+   "p_gate": 0.8315,
    "p_m2": 0.8315,
-   "p_m3": 0.754,
+   "p_m3": 0.8745,
    "question": "AAP is largest",
    "verdict": "WATCH"
   },
   {
-   "p_gate": 0.0347,
+   "p_gate": 0.032,
    "p_m2": 0.0347,
-   "p_m3": 0.074,
+   "p_m3": 0.032,
    "question": "INC wins majority",
-   "verdict": "WATCH"
+   "verdict": "WATCH-FLAG"
   },
   {
-   "p_gate": 0.1132,
+   "p_gate": 0.1024,
    "p_m2": 0.1132,
-   "p_m3": 0.205,
+   "p_m3": 0.1024,
    "question": "INC is largest",
    "verdict": "WATCH"
   },
   {
-   "p_gate": 0.0048,
+   "p_gate": 0.0032,
    "p_m2": 0.0103,
-   "p_m3": 0.0048,
+   "p_m3": 0.0032,
    "question": "NDA wins majority",
    "verdict": "WATCH-FLAG"
   },
   {
-   "p_gate": 0.041,
+   "p_gate": 0.0231,
    "p_m2": 0.0553,
-   "p_m3": 0.041,
+   "p_m3": 0.0231,
    "question": "NDA is largest",
    "verdict": "WATCH"
   },
   {
    "p_gate": 0.7124,
    "p_m2": 0.7124,
-   "p_m3": 0.7658,
+   "p_m3": 0.8116,
    "question": "NDA (SAD+BJP) under 30 seats",
    "verdict": "WATCH"
   },
   {
    "p_gate": 0.9447,
    "p_m2": 0.9447,
-   "p_m3": 0.959,
+   "p_m3": 0.9769,
    "question": "Winner (largest) in {AAP, INC}",
    "verdict": "WATCH"
   }
@@ -93,7 +93,7 @@
   ],
   "source": "Election Commission of India official results (results.eci.gov.in), party-wise seat tally at first full declaration of all 117 seats"
  },
- "run_at_utc": "2026-12-07T06:40:13+00:00",
+ "run_at_utc": "2026-12-22T04:51:13+00:00",
  "seats_m2": {
   "AAP": {
    "med": 62,
@@ -119,25 +119,25 @@
  },
  "seats_m3": {
   "AAP": {
-   "med": 58,
-   "p5": 33,
-   "p95": 82,
-   "p_largest": 0.754,
-   "p_majority": 0.4833
+   "med": 65,
+   "p5": 40,
+   "p95": 88,
+   "p_largest": 0.8745,
+   "p_majority": 0.6632
   },
   "INC": {
-   "med": 37,
-   "p5": 17,
-   "p95": 62,
-   "p_largest": 0.205,
-   "p_majority": 0.074
+   "med": 31,
+   "p5": 13,
+   "p95": 55,
+   "p_largest": 0.1024,
+   "p_majority": 0.032
   },
   "NDA": {
-   "med": 20,
-   "p5": 6,
-   "p95": 43,
-   "p_largest": 0.041,
-   "p_majority": 0.0048
+   "med": 18,
+   "p5": 5,
+   "p95": 41,
+   "p_largest": 0.0231,
+   "p_majority": 0.0032
   }
  },
  "state_shares": {
@@ -157,9 +157,9 @@
    "NDA": 22.29
   },
   "m3_pred": {
-   "AAP": 33.5,
-   "INC": 27.02,
-   "NDA": 21.17
+   "AAP": 35.5,
+   "INC": 25.03,
+   "NDA": 20.28
   }
  },
  "title": "Punjab Assembly 2027",
@@ -177,7 +177,7 @@
    "watch": "A rated agency (CVoter/CSDS/Axis) publishes a vote-share poll"
   },
   {
-   "effect": "insider-flow signal; sustained one-way flow triggers re-run | FIRED 10-Nov-2026 (3 sitting AAP MLAs -> BJP, 2-Nov) and again 7-Dec-2026 (3 more sitting AAP MLAs -> BJP: Gill + Bazigar 2-Dec, Sandhu 4-Dec; insider signal BJP strong 0.944, net 34/gross 36) -> re-run, no bloc change",
+   "effect": "insider-flow signal; sustained one-way flow triggers re-run | FIRED 10-Nov-2026 (3 sitting AAP MLAs -> BJP, 2-Nov) and again 7-Dec-2026 (3 more sitting AAP MLAs -> BJP: Gill + Bazigar 2-Dec, Sandhu 4-Dec; insider signal BJP strong 0.944, net 34/gross 36) -> re-run, no bloc change | label change 22-Dec-2026: three more sitting AAP MLAs out (Sekhon -> SAD 1-Dec, Tong -> SAD 14-Dec, Harmeet Sandhu -> INC 21-Dec; ten in under two months), insider signal BJP strong 0.625 -> BJP moderate 0.476 (net 30/gross 63) -> re-run, no bloc change",
    "watch": "Ticket-season defection flows, net direction"
   }
  ]

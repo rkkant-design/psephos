@@ -2,144 +2,144 @@
  "forecast_id": "EPL2027",
  "title": "Premier League Winner 2026-27",
  "domain": "Football",
- "freeze_date": "2026-12-15",
+ "freeze_date": "2026-12-22",
  "resolve_date": "2027-05",
  "adapter": "league_sim",
  "research": true,
  "market": {
-  "source": "Bookmaker outright odds, oddschecker.com PL winner page, fetched 2026-12-15 ~08:40 UTC (built-in browser), AFTER the price-blind M_research commit; dated after MW15 (14 Dec). Best price per the page's 'Best Odds' panel: Arsenal 1/4, Man City 14/1, Liverpool 12/1, Brighton 22/1; Chelsea best bookmaker price 75/1 (grid max; exchange columns excluded)",
+  "source": "Bookmaker outright odds, oddschecker.com PL page 'Premier League | Winner' panel, read 2026-12-22 ~04:45 UTC (built-in browser), dated after MW16 (21 Dec). Best price shown: Arsenal 1/4, Liverpool 12/1, Man City 16/1, Brighton 18/1, Chelsea 100/1 (Leeds 150/1 not an entity). Read during the same page load as the MW17 1X2 coupon, while the price-blind M_research pass ran in a separate agent that never saw it (research sha 7a07ed03..., committed before this config was updated)",
   "odds": {
    "Arsenal": 1.25,
-   "Man City": 15.0,
-   "Chelsea": 76.0,
-   "Brighton": 23.0,
+   "Man City": 17.0,
+   "Chelsea": 101.0,
+   "Brighton": 19.0,
    "Liverpool": 13.0
   },
   "others_implied": 0.02
  },
  "model": {
-  "table_asof": "2026-12-14 (MW15 complete, all 20 teams P=15): fixturedownload feed results (fetched 2026-12-15 08:12Z) plus Hull 2-0 Spurs (14-Dec, from Wikipedia 2026-27 Premier League raw wikitext 'update=14 December 2026', since the feed lagged); top-6 cross-checked against the price-blind researcher's Wikipedia table (identical: Arsenal 34/+13, City 28/+10, Brighton 27/+17, Liverpool 26/+6, Brentford 25/+15, Hull 24/+7)",
+  "table_asof": "2026-12-21 (MW16 complete, all 20 teams P=16): fixturedownload feed results (fetched 2026-12-22 04:48Z) plus the five 20-21 Dec results the feed still lacked, read from the ESPN public scoreboard API on 2026-12-22 (Brighton 4-0 Ipswich, Nott'm Forest 2-1 Everton, Sunderland 2-2 Crystal Palace, Arsenal 3-2 Man Utd, Chelsea 0-2 Aston Villa); top 5 points and GD cross-checked against the oddschecker table and the price-blind researcher's Wikipedia table (Arsenal 37/+14, City 31/+11, Brighton 30/+21, Liverpool 29/+7, Leeds 27/+10)",
   "note": "strength = games-played-shrunk PPG (k=12 prior games to league mean 1.37), fixed draw rate 0.24, 31 remaining games simulated independently, title by points then GD noise",
   "teams": [
    {
     "team": "Arsenal",
-    "p": 15,
-    "pts": 34,
-    "gd": 13
+    "p": 16,
+    "pts": 37,
+    "gd": 14
    },
    {
     "team": "Man City",
-    "p": 15,
-    "pts": 28,
-    "gd": 10
+    "p": 16,
+    "pts": 31,
+    "gd": 11
    },
    {
     "team": "Brighton",
-    "p": 15,
-    "pts": 27,
-    "gd": 17
+    "p": 16,
+    "pts": 30,
+    "gd": 21
    },
    {
     "team": "Liverpool",
-    "p": 15,
-    "pts": 26,
-    "gd": 6
-   },
-   {
-    "team": "Brentford",
-    "p": 15,
-    "pts": 25,
-    "gd": 15
-   },
-   {
-    "team": "Hull City",
-    "p": 15,
-    "pts": 24,
+    "p": 16,
+    "pts": 29,
     "gd": 7
    },
    {
     "team": "Leeds",
-    "p": 15,
-    "pts": 24,
-    "gd": 7
+    "p": 16,
+    "pts": 27,
+    "gd": 10
    },
    {
-    "team": "Chelsea",
-    "p": 15,
-    "pts": 23,
-    "gd": 3
+    "team": "Brentford",
+    "p": 16,
+    "pts": 25,
+    "gd": 12
    },
    {
     "team": "Aston Villa",
-    "p": 15,
-    "pts": 22,
-    "gd": 4
+    "p": 16,
+    "pts": 25,
+    "gd": 6
    },
    {
     "team": "Newcastle",
-    "p": 15,
-    "pts": 22,
+    "p": 16,
+    "pts": 25,
+    "gd": 4
+   },
+   {
+    "team": "Hull City",
+    "p": 16,
+    "pts": 24,
+    "gd": 6
+   },
+   {
+    "team": "Chelsea",
+    "p": 16,
+    "pts": 23,
     "gd": 1
    },
    {
     "team": "Bournemouth",
-    "p": 15,
-    "pts": 22,
+    "p": 16,
+    "pts": 23,
     "gd": 0
    },
    {
     "team": "Tottenham",
-    "p": 15,
+    "p": 16,
     "pts": 20,
-    "gd": 1
+    "gd": 0
    },
    {
-    "team": "Everton",
-    "p": 15,
+    "team": "Nottm Forest",
+    "p": 16,
     "pts": 18,
     "gd": -4
    },
    {
-    "team": "Nottm Forest",
-    "p": 15,
-    "pts": 15,
+    "team": "Everton",
+    "p": 16,
+    "pts": 18,
     "gd": -5
    },
    {
     "team": "Coventry",
-    "p": 15,
-    "pts": 15,
+    "p": 16,
+    "pts": 16,
     "gd": -17
    },
    {
-    "team": "Fulham",
-    "p": 15,
-    "pts": 13,
-    "gd": -5
-   },
-   {
     "team": "Sunderland",
-    "p": 15,
-    "pts": 13,
+    "p": 16,
+    "pts": 14,
     "gd": -11
    },
    {
-    "team": "Ipswich",
-    "p": 15,
-    "pts": 12,
-    "gd": -13
-   },
-   {
-    "team": "Man United",
-    "p": 15,
-    "pts": 11,
-    "gd": -13
+    "team": "Fulham",
+    "p": 16,
+    "pts": 13,
+    "gd": -8
    },
    {
     "team": "Crystal Palace",
-    "p": 15,
-    "pts": 11,
+    "p": 16,
+    "pts": 12,
     "gd": -16
+   },
+   {
+    "team": "Ipswich",
+    "p": 16,
+    "pts": 12,
+    "gd": -17
+   },
+   {
+    "team": "Man United",
+    "p": 16,
+    "pts": 11,
+    "gd": -14
    }
   ]
  },

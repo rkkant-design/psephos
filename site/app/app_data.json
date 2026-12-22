@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-21",
-"last_reviewed": "2026-12-15",
-"last_updated": "2026-12-20",
+"generated": "2026-12-22",
+"last_reviewed": "2026-12-22",
+"last_updated": "2026-12-22",
 "track": {
 "retrodiction_calls": 28,
 "retrodiction_correct": 28,
@@ -35,7 +35,7 @@
 }
 },
 "scoring": {
-"generated": "2026-12-21",
+"generated": "2026-12-22",
 "overall_binary": {
 "n": 208,
 "brier": 0.1372,
@@ -297,6 +297,46 @@
 }
 },
 "changelog": [
+{
+"date": "2026-12-22",
+"entries": [
+{
+"title": "Verdict changed on Punjab Assembly 2027",
+"items": [
+"INC wins majority: WATCH -> WATCH-FLAG"
+],
+"kind": "ledger"
+},
+{
+"title": "Re-registered Premier League Winner 2026-27",
+"items": [
+"5 probabilities re-hashed; no verdict changed"
+],
+"kind": "ledger"
+},
+{
+"title": "Pre-registered Premier League matchweek 17",
+"items": [
+"10 fixtures, probabilities locked before kickoff (sha b268d7f9...)"
+],
+"kind": "ledger"
+},
+{
+"title": "Pre-registered Premier League matchweek 18",
+"items": [
+"10 fixtures, probabilities locked before kickoff (sha 0e6dec6e...)"
+],
+"kind": "ledger"
+},
+{
+"title": "Research instrument priced Premier League Winner 2026-27",
+"items": [
+"5 questions, dossier hash-stamped (sha 7a07ed03...); written blind to market prices"
+],
+"kind": "ledger"
+}
+]
+},
 {
 "date": "2026-12-20",
 "entries": [
@@ -690,6 +730,13 @@
 "kind": "ledger"
 },
 {
+"title": "Resolved US Midterms 2026 race board",
+"items": [
+"71 probabilities scored at resolution; calls 26/26 right"
+],
+"kind": "ledger"
+},
+{
 "title": "Scored Premier League matchweek 9",
 "items": [
 "1 fixtures resolved: favourites 0/1, mean 3-way Brier 0.688 (0.667 = guessing)"
@@ -731,13 +778,6 @@
 "title": "Resolved US Midterm Elections 2026",
 "items": [
 "3 probabilities scored at resolution; no calls had been issued"
-],
-"kind": "ledger"
-},
-{
-"title": "Resolved US Midterms 2026 race board",
-"items": [
-"71 probabilities scored at resolution; calls 26/26 right"
 ],
 "kind": "ledger"
 }
@@ -1624,17 +1664,17 @@
 ],
 "questions": [
 {
-"q": "Winner in {India, Australia, South Africa, England}",
-"p2": 0.68,
-"p3": 0.8,
+"q": "India win the World Cup",
+"p2": 0.4,
+"p3": 0.32,
 "verdict": "WATCH",
 "outcome": null,
 "correct": null
 },
 {
-"q": "India win the World Cup",
-"p2": 0.4,
-"p3": 0.32,
+"q": "Winner in {India, Australia, South Africa, England}",
+"p2": 0.68,
+"p3": 0.8,
 "verdict": "WATCH",
 "outcome": null,
 "correct": null
@@ -1860,24 +1900,8 @@
 ],
 "questions": [
 {
-"q": "Winner from the 2026 top four (RCB, GT, RR, SRH)",
-"p2": 0.5,
-"p3": null,
-"verdict": "WATCH-1INST",
-"outcome": null,
-"correct": null
-},
-{
-"q": "Mumbai Indians win IPL 2027",
-"p2": 0.07,
-"p3": null,
-"verdict": "WATCH-1INST",
-"outcome": null,
-"correct": null
-},
-{
-"q": "Chennai Super Kings win IPL 2027",
-"p2": 0.07,
+"q": "Royal Challengers Bengaluru win IPL 2027",
+"p2": 0.15,
 "p3": null,
 "verdict": "WATCH-1INST",
 "outcome": null,
@@ -1892,8 +1916,24 @@
 "correct": null
 },
 {
-"q": "Royal Challengers Bengaluru win IPL 2027",
-"p2": 0.15,
+"q": "Chennai Super Kings win IPL 2027",
+"p2": 0.07,
+"p3": null,
+"verdict": "WATCH-1INST",
+"outcome": null,
+"correct": null
+},
+{
+"q": "Mumbai Indians win IPL 2027",
+"p2": 0.07,
+"p3": null,
+"verdict": "WATCH-1INST",
+"outcome": null,
+"correct": null
+},
+{
+"q": "Winner from the 2026 top four (RCB, GT, RR, SRH)",
+"p2": 0.5,
 "p3": null,
 "verdict": "WATCH-1INST",
 "outcome": null,
@@ -2123,25 +2163,14 @@
 "fav_hit": true
 },
 {
-"home": "Man City",
-"away": "Brighton",
+"home": "Bournemouth",
+"away": "Leeds",
 "date": "2026-10-31",
-"pH": 0.69,
-"pD": 0.19,
-"pA": 0.11,
-"outcome": "A",
-"brier": 1.303,
-"fav_hit": false
-},
-{
-"home": "Coventry",
-"away": "Sunderland",
-"date": "2026-10-31",
-"pH": 0.41,
+"pH": 0.44,
 "pD": 0.25,
-"pA": 0.34,
+"pA": 0.31,
 "outcome": "H",
-"brier": 0.528,
+"brier": 0.475,
 "fav_hit": true
 },
 {
@@ -2156,14 +2185,14 @@
 "fav_hit": true
 },
 {
-"home": "Bournemouth",
-"away": "Leeds",
+"home": "Coventry",
+"away": "Sunderland",
 "date": "2026-10-31",
-"pH": 0.44,
+"pH": 0.41,
 "pD": 0.25,
-"pA": 0.31,
+"pA": 0.34,
 "outcome": "H",
-"brier": 0.475,
+"brier": 0.528,
 "fav_hit": true
 },
 {
@@ -2175,6 +2204,17 @@
 "pA": 0.29,
 "outcome": "D",
 "brier": 0.856,
+"fav_hit": false
+},
+{
+"home": "Man City",
+"away": "Brighton",
+"date": "2026-10-31",
+"pH": 0.69,
+"pD": 0.19,
+"pA": 0.11,
+"outcome": "A",
+"brier": 1.303,
 "fav_hit": false
 },
 {
@@ -2307,25 +2347,14 @@
 "fav_hit": false
 },
 {
-"home": "Sunderland",
-"away": "Chelsea",
+"home": "Brighton",
+"away": "Brentford",
 "date": "2026-11-08",
-"pH": 0.29,
-"pD": 0.25,
-"pA": 0.46,
+"pH": 0.54,
+"pD": 0.24,
+"pA": 0.22,
 "outcome": "H",
-"brier": 0.787,
-"fav_hit": false
-},
-{
-"home": "Ipswich",
-"away": "Bournemouth",
-"date": "2026-11-08",
-"pH": 0.35,
-"pD": 0.26,
-"pA": 0.4,
-"outcome": "A",
-"brier": 0.55,
+"brier": 0.318,
 "fav_hit": true
 },
 {
@@ -2340,15 +2369,26 @@
 "fav_hit": true
 },
 {
-"home": "Brighton",
-"away": "Brentford",
+"home": "Ipswich",
+"away": "Bournemouth",
 "date": "2026-11-08",
-"pH": 0.54,
-"pD": 0.24,
-"pA": 0.22,
-"outcome": "H",
-"brier": 0.318,
+"pH": 0.35,
+"pD": 0.26,
+"pA": 0.4,
+"outcome": "A",
+"brier": 0.55,
 "fav_hit": true
+},
+{
+"home": "Sunderland",
+"away": "Chelsea",
+"date": "2026-11-08",
+"pH": 0.29,
+"pD": 0.25,
+"pA": 0.46,
+"outcome": "H",
+"brier": 0.787,
+"fav_hit": false
 },
 {
 "home": "Man Utd",
@@ -2403,26 +2443,15 @@
 "fav_hit": false
 },
 {
-"home": "Spurs",
-"away": "Ipswich",
+"home": "Bournemouth",
+"away": "Nott'm Forest",
 "date": "2026-11-21",
-"pH": 0.48,
-"pD": 0.25,
-"pA": 0.28,
+"pH": 0.62,
+"pD": 0.22,
+"pA": 0.16,
 "outcome": "H",
-"brier": 0.412,
+"brier": 0.22,
 "fav_hit": true
-},
-{
-"home": "Chelsea",
-"away": "Leeds",
-"date": "2026-11-21",
-"pH": 0.51,
-"pD": 0.24,
-"pA": 0.24,
-"outcome": "A",
-"brier": 0.892,
-"fav_hit": false
 },
 {
 "home": "Aston Villa",
@@ -2436,15 +2465,15 @@
 "fav_hit": false
 },
 {
-"home": "Bournemouth",
-"away": "Nott'm Forest",
+"home": "Chelsea",
+"away": "Leeds",
 "date": "2026-11-21",
-"pH": 0.62,
-"pD": 0.22,
-"pA": 0.16,
-"outcome": "H",
-"brier": 0.22,
-"fav_hit": true
+"pH": 0.51,
+"pD": 0.24,
+"pA": 0.24,
+"outcome": "A",
+"brier": 0.892,
+"fav_hit": false
 },
 {
 "home": "Coventry",
@@ -2455,6 +2484,17 @@
 "pA": 0.29,
 "outcome": "H",
 "brier": 0.438,
+"fav_hit": true
+},
+{
+"home": "Spurs",
+"away": "Ipswich",
+"date": "2026-11-21",
+"pH": 0.48,
+"pD": 0.25,
+"pA": 0.28,
+"outcome": "H",
+"brier": 0.412,
 "fav_hit": true
 },
 {
@@ -2543,17 +2583,6 @@
 "fav_hit": false
 },
 {
-"home": "Man Utd",
-"away": "Brentford",
-"date": "2026-11-28",
-"pH": 0.45,
-"pD": 0.25,
-"pA": 0.3,
-"outcome": "A",
-"brier": 0.756,
-"fav_hit": false
-},
-{
 "home": "Leeds",
 "away": "Coventry",
 "date": "2026-11-28",
@@ -2563,6 +2592,17 @@
 "outcome": "H",
 "brier": 0.282,
 "fav_hit": true
+},
+{
+"home": "Man Utd",
+"away": "Brentford",
+"date": "2026-11-28",
+"pH": 0.45,
+"pD": 0.25,
+"pA": 0.3,
+"outcome": "A",
+"brier": 0.756,
+"fav_hit": false
 },
 {
 "home": "Ipswich",
@@ -2587,14 +2627,25 @@
 "fav_hit": false
 },
 {
-"home": "Sunderland",
-"away": "Spurs",
+"home": "Brighton",
+"away": "Newcastle",
 "date": "2026-11-29",
-"pH": 0.42,
-"pD": 0.25,
-"pA": 0.32,
+"pH": 0.64,
+"pD": 0.21,
+"pA": 0.15,
 "outcome": "A",
-"brier": 0.705,
+"brier": 1.18,
+"fav_hit": false
+},
+{
+"home": "Crystal Palace",
+"away": "Hull",
+"date": "2026-11-29",
+"pH": 0.4,
+"pD": 0.25,
+"pA": 0.34,
+"outcome": "A",
+"brier": 0.656,
 "fav_hit": false
 },
 {
@@ -2609,25 +2660,14 @@
 "fav_hit": true
 },
 {
-"home": "Crystal Palace",
-"away": "Hull",
+"home": "Sunderland",
+"away": "Spurs",
 "date": "2026-11-29",
-"pH": 0.4,
+"pH": 0.42,
 "pD": 0.25,
-"pA": 0.34,
+"pA": 0.32,
 "outcome": "A",
-"brier": 0.656,
-"fav_hit": false
-},
-{
-"home": "Brighton",
-"away": "Newcastle",
-"date": "2026-11-29",
-"pH": 0.64,
-"pD": 0.21,
-"pA": 0.15,
-"outcome": "A",
-"brier": 1.18,
+"brier": 0.705,
 "fav_hit": false
 },
 {
@@ -2683,14 +2723,14 @@
 "fav_hit": true
 },
 {
-"home": "Liverpool",
-"away": "Sunderland",
+"home": "Chelsea",
+"away": "Crystal Palace",
 "date": "2026-12-02",
-"pH": 0.67,
-"pD": 0.2,
-"pA": 0.13,
+"pH": 0.61,
+"pD": 0.22,
+"pA": 0.17,
 "outcome": "H",
-"brier": 0.168,
+"brier": 0.232,
 "fav_hit": true
 },
 {
@@ -2705,14 +2745,14 @@
 "fav_hit": false
 },
 {
-"home": "Chelsea",
-"away": "Crystal Palace",
+"home": "Liverpool",
+"away": "Sunderland",
 "date": "2026-12-02",
-"pH": 0.61,
-"pD": 0.22,
-"pA": 0.17,
+"pH": 0.67,
+"pD": 0.2,
+"pA": 0.13,
 "outcome": "H",
-"brier": 0.232,
+"brier": 0.168,
 "fav_hit": true
 },
 {
@@ -2727,15 +2767,15 @@
 "fav_hit": true
 },
 {
-"home": "Newcastle",
-"away": "Man Utd",
+"home": "Bournemouth",
+"away": "Brighton",
 "date": "2026-12-02",
-"pH": 0.44,
+"pH": 0.41,
 "pD": 0.25,
-"pA": 0.3,
-"outcome": "H",
-"brier": 0.466,
-"fav_hit": true
+"pA": 0.33,
+"outcome": "D",
+"brier": 0.837,
+"fav_hit": false
 },
 {
 "home": "Aston Villa",
@@ -2749,17 +2789,6 @@
 "fav_hit": true
 },
 {
-"home": "Bournemouth",
-"away": "Brighton",
-"date": "2026-12-02",
-"pH": 0.41,
-"pD": 0.25,
-"pA": 0.33,
-"outcome": "D",
-"brier": 0.837,
-"fav_hit": false
-},
-{
 "home": "Brentford",
 "away": "Arsenal",
 "date": "2026-12-02",
@@ -2769,6 +2798,17 @@
 "outcome": "D",
 "brier": 0.985,
 "fav_hit": false
+},
+{
+"home": "Newcastle",
+"away": "Man Utd",
+"date": "2026-12-02",
+"pH": 0.44,
+"pD": 0.25,
+"pA": 0.3,
+"outcome": "H",
+"brier": 0.466,
+"fav_hit": true
 },
 {
 "home": "Spurs",
@@ -2812,15 +2852,15 @@
 "questions": [],
 "matches": [
 {
-"home": "Liverpool",
-"away": "Leeds",
+"home": "Fulham",
+"away": "Brentford",
 "date": "2026-12-12",
-"pH": 0.54,
-"pD": 0.24,
-"pA": 0.22,
-"outcome": "D",
-"brier": 0.921,
-"fav_hit": false
+"pH": 0.33,
+"pD": 0.25,
+"pA": 0.41,
+"outcome": "A",
+"brier": 0.518,
+"fav_hit": true
 },
 {
 "home": "Ipswich",
@@ -2834,15 +2874,15 @@
 "fav_hit": true
 },
 {
-"home": "Fulham",
-"away": "Brentford",
+"home": "Liverpool",
+"away": "Leeds",
 "date": "2026-12-12",
-"pH": 0.33,
-"pD": 0.25,
-"pA": 0.41,
-"outcome": "A",
-"brier": 0.518,
-"fav_hit": true
+"pH": 0.54,
+"pD": 0.24,
+"pA": 0.22,
+"outcome": "D",
+"brier": 0.921,
+"fav_hit": false
 },
 {
 "home": "Man City",
@@ -2856,15 +2896,15 @@
 "fav_hit": false
 },
 {
-"home": "Sunderland",
-"away": "Nott'm Forest",
+"home": "Arsenal",
+"away": "Bournemouth",
 "date": "2026-12-13",
-"pH": 0.44,
-"pD": 0.25,
-"pA": 0.3,
-"outcome": "D",
-"brier": 0.849,
-"fav_hit": false
+"pH": 0.71,
+"pD": 0.19,
+"pA": 0.1,
+"outcome": "H",
+"brier": 0.128,
+"fav_hit": true
 },
 {
 "home": "Brighton",
@@ -2878,15 +2918,15 @@
 "fav_hit": true
 },
 {
-"home": "Arsenal",
-"away": "Bournemouth",
+"home": "Sunderland",
+"away": "Nott'm Forest",
 "date": "2026-12-13",
-"pH": 0.71,
-"pD": 0.19,
-"pA": 0.1,
-"outcome": "H",
-"brier": 0.128,
-"fav_hit": true
+"pH": 0.44,
+"pD": 0.25,
+"pA": 0.3,
+"outcome": "D",
+"brier": 0.849,
+"fav_hit": false
 },
 {
 "home": "Coventry",
@@ -3079,6 +3119,278 @@
 "sha": "9ee87dbbb731b31f7f4f03455beb47440ce869250b4c07b066d57a01afd6a004"
 },
 {
+"id": "EPLMW17",
+"state": "Premier League",
+"st": "",
+"year": 2027,
+"status": "live",
+"domain": "Football",
+"kind": "matches",
+"title": "Premier League 2026-27 \u00b7 Matchweek 17",
+"freeze": "2026-12-22",
+"blocs": [],
+"questions": [],
+"matches": [
+{
+"home": "Aston Villa",
+"away": "Leeds",
+"date": "2026-12-26",
+"pH": 0.48,
+"pD": 0.25,
+"pA": 0.27,
+"outcome": null,
+"brier": null,
+"fav_hit": null
+},
+{
+"home": "Everton",
+"away": "Sunderland",
+"date": "2026-12-26",
+"pH": 0.5,
+"pD": 0.24,
+"pA": 0.26,
+"outcome": null,
+"brier": null,
+"fav_hit": null
+},
+{
+"home": "Fulham",
+"away": "Brighton",
+"date": "2026-12-26",
+"pH": 0.26,
+"pD": 0.25,
+"pA": 0.49,
+"outcome": null,
+"brier": null,
+"fav_hit": null
+},
+{
+"home": "Ipswich",
+"away": "Brentford",
+"date": "2026-12-26",
+"pH": 0.26,
+"pD": 0.25,
+"pA": 0.49,
+"outcome": null,
+"brier": null,
+"fav_hit": null
+},
+{
+"home": "Spurs",
+"away": "Bournemouth",
+"date": "2026-12-26",
+"pH": 0.35,
+"pD": 0.26,
+"pA": 0.39,
+"outcome": null,
+"brier": null,
+"fav_hit": null
+},
+{
+"home": "Hull",
+"away": "Liverpool",
+"date": "2026-12-26",
+"pH": 0.31,
+"pD": 0.25,
+"pA": 0.43,
+"outcome": null,
+"brier": null,
+"fav_hit": null
+},
+{
+"home": "Newcastle",
+"away": "Man City",
+"date": "2026-12-26",
+"pH": 0.27,
+"pD": 0.25,
+"pA": 0.48,
+"outcome": null,
+"brier": null,
+"fav_hit": null
+},
+{
+"home": "Coventry",
+"away": "Chelsea",
+"date": "2026-12-27",
+"pH": 0.3,
+"pD": 0.25,
+"pA": 0.44,
+"outcome": null,
+"brier": null,
+"fav_hit": null
+},
+{
+"home": "Man Utd",
+"away": "Nott'm Forest",
+"date": "2026-12-27",
+"pH": 0.51,
+"pD": 0.24,
+"pA": 0.24,
+"outcome": null,
+"brier": null,
+"fav_hit": null
+},
+{
+"home": "Crystal Palace",
+"away": "Arsenal",
+"date": "2026-12-27",
+"pH": 0.08,
+"pD": 0.17,
+"pA": 0.75,
+"outcome": null,
+"brier": null,
+"fav_hit": null
+}
+],
+"mw_summary": null,
+"flags": [
+"Single-instrument model forecasts (shrunk-PPG Poisson, stated priors): scored on Brier/log, never gate-CALLed.",
+"Three-way Brier scale 0-2; uniform guess scores 0.667."
+],
+"tripwires": [],
+"resolution": {
+"source": "fixturedownload.com epl-2026 feed final score; league result after 90min+stoppage; abandoned match resolves on the completed restaging; awarded/forfeited results count as the official score",
+"rules": []
+},
+"sha": "b268d7f9a5ed68e44ae8bb2f6e9c491be56d16f458b9108d0927ef38d4d67f54"
+},
+{
+"id": "EPLMW18",
+"state": "Premier League",
+"st": "",
+"year": 2027,
+"status": "live",
+"domain": "Football",
+"kind": "matches",
+"title": "Premier League 2026-27 \u00b7 Matchweek 18",
+"freeze": "2026-12-22",
+"blocs": [],
+"questions": [],
+"matches": [
+{
+"home": "Hull",
+"away": "Leeds",
+"date": "2026-12-29",
+"pH": 0.39,
+"pD": 0.26,
+"pA": 0.36,
+"outcome": null,
+"brier": null,
+"fav_hit": null
+},
+{
+"home": "Spurs",
+"away": "Brighton",
+"date": "2026-12-29",
+"pH": 0.3,
+"pD": 0.25,
+"pA": 0.45,
+"outcome": null,
+"brier": null,
+"fav_hit": null
+},
+{
+"home": "Everton",
+"away": "Man City",
+"date": "2026-12-29",
+"pH": 0.21,
+"pD": 0.23,
+"pA": 0.55,
+"outcome": null,
+"brier": null,
+"fav_hit": null
+},
+{
+"home": "Coventry",
+"away": "Brentford",
+"date": "2026-12-30",
+"pH": 0.29,
+"pD": 0.25,
+"pA": 0.46,
+"outcome": null,
+"brier": null,
+"fav_hit": null
+},
+{
+"home": "Crystal Palace",
+"away": "Bournemouth",
+"date": "2026-12-30",
+"pH": 0.27,
+"pD": 0.25,
+"pA": 0.48,
+"outcome": null,
+"brier": null,
+"fav_hit": null
+},
+{
+"home": "Fulham",
+"away": "Arsenal",
+"date": "2026-12-30",
+"pH": 0.1,
+"pD": 0.19,
+"pA": 0.71,
+"outcome": null,
+"brier": null,
+"fav_hit": null
+},
+{
+"home": "Man Utd",
+"away": "Sunderland",
+"date": "2026-12-30",
+"pH": 0.5,
+"pD": 0.24,
+"pA": 0.26,
+"outcome": null,
+"brier": null,
+"fav_hit": null
+},
+{
+"home": "Newcastle",
+"away": "Nott'm Forest",
+"date": "2026-12-30",
+"pH": 0.59,
+"pD": 0.23,
+"pA": 0.19,
+"outcome": null,
+"brier": null,
+"fav_hit": null
+},
+{
+"home": "Aston Villa",
+"away": "Liverpool",
+"date": "2026-12-30",
+"pH": 0.41,
+"pD": 0.25,
+"pA": 0.34,
+"outcome": null,
+"brier": null,
+"fav_hit": null
+},
+{
+"home": "Ipswich",
+"away": "Chelsea",
+"date": "2026-12-30",
+"pH": 0.27,
+"pD": 0.25,
+"pA": 0.48,
+"outcome": null,
+"brier": null,
+"fav_hit": null
+}
+],
+"mw_summary": null,
+"flags": [
+"Single-instrument model forecasts (shrunk-PPG Poisson, stated priors): scored on Brier/log, never gate-CALLed.",
+"Three-way Brier scale 0-2; uniform guess scores 0.667."
+],
+"tripwires": [],
+"resolution": {
+"source": "fixturedownload.com epl-2026 feed final score; league result after 90min+stoppage; abandoned match resolves on the completed restaging; awarded/forfeited results count as the official score",
+"rules": []
+},
+"sha": "0e6dec6e4d8725656b9093cc13f938b220b578822c810eaf151c8c2be3c0b677"
+},
+{
 "id": "EPL2027",
 "state": "Premier League Winner 2026-27",
 "st": "",
@@ -3086,7 +3398,7 @@
 "status": "live",
 "domain": "Football",
 "title": "Premier League Winner 2026-27",
-"freeze": "2026-12-15",
+"freeze": "2026-12-22",
 "blocs": [
 {
 "name": "Arsenal",
@@ -3099,8 +3411,8 @@
 "p_maj": null,
 "p_largest": null,
 "actual": null,
-"p_market": 0.7841,
-"p_model": 0.8033
+"p_market": 0.7856,
+"p_model": 0.8138
 },
 {
 "name": "Man City",
@@ -3113,8 +3425,8 @@
 "p_maj": null,
 "p_largest": null,
 "actual": null,
-"p_market": 0.0653,
-"p_model": 0.0757
+"p_market": 0.0578,
+"p_model": 0.0856
 },
 {
 "name": "Liverpool",
@@ -3127,8 +3439,8 @@
 "p_maj": null,
 "p_largest": null,
 "actual": null,
-"p_market": 0.0754,
-"p_model": 0.0243
+"p_market": 0.0755,
+"p_model": 0.0281
 },
 {
 "name": "Brighton",
@@ -3141,22 +3453,8 @@
 "p_maj": null,
 "p_largest": null,
 "actual": null,
-"p_market": 0.0426,
-"p_model": 0.0546
-},
-{
-"name": "Brentford",
-"base": null,
-"m2": null,
-"m3": null,
-"p5": null,
-"med": null,
-"p95": null,
-"p_maj": null,
-"p_largest": null,
-"actual": null,
-"p_market": null,
-"p_model": 0.0185
+"p_market": 0.0517,
+"p_model": 0.0574
 },
 {
 "name": "Chelsea",
@@ -3169,22 +3467,8 @@
 "p_maj": null,
 "p_largest": null,
 "actual": null,
-"p_market": 0.0129,
-"p_model": 0.0043
-},
-{
-"name": "Hull City",
-"base": null,
-"m2": null,
-"m3": null,
-"p5": null,
-"med": null,
-"p95": null,
-"p_maj": null,
-"p_largest": null,
-"actual": null,
-"p_market": null,
-"p_model": 0.007
+"p_market": 0.0097,
+"p_model": 0.0003
 },
 {
 "name": "Leeds",
@@ -3198,45 +3482,73 @@
 "p_largest": null,
 "actual": null,
 "p_market": null,
-"p_model": 0.0065
+"p_model": 0.0077
+},
+{
+"name": "Aston Villa",
+"base": null,
+"m2": null,
+"m3": null,
+"p5": null,
+"med": null,
+"p95": null,
+"p_maj": null,
+"p_largest": null,
+"actual": null,
+"p_market": null,
+"p_model": 0.0028
+},
+{
+"name": "Newcastle",
+"base": null,
+"m2": null,
+"m3": null,
+"p5": null,
+"med": null,
+"p95": null,
+"p_maj": null,
+"p_largest": null,
+"actual": null,
+"p_market": null,
+"p_model": 0.002
 }
 ],
 "questions": [
 {
-"q": "Liverpool win the title",
-"p2": 0.02,
-"p3": 0.08,
-"verdict": "WATCH",
-"outcome": null,
-"correct": null
-},
-{
 "q": "Man City win the title",
-"p2": 0.08,
-"p3": 0.07,
+"p2": 0.09,
+"p3": 0.06,
 "verdict": "WATCH",
 "outcome": null,
 "correct": null
 },
 {
 "q": "Arsenal win the title",
-"p2": 0.8,
-"p3": 0.78,
+"p2": 0.81,
+"p3": 0.79,
 "verdict": "WATCH",
 "outcome": null,
 "correct": null
 },
 {
 "q": "Winner in {Man City, Arsenal}",
-"p2": 0.88,
-"p3": 0.85,
+"p2": 0.9,
+"p3": 0.84,
+"verdict": "WATCH",
+"outcome": null,
+"correct": null
+},
+{
+"q": "Liverpool win the title",
+"p2": 0.03,
+"p3": 0.08,
 "verdict": "WATCH",
 "outcome": null,
 "correct": null
 },
 {
 "q": "Winner from current top 5",
-"p2": 0.96,
+"p2": 0.99,
 "p3": 0.98,
 "verdict": "CALL-YES",
 "outcome": null,
@@ -3273,11 +3585,11 @@
 ],
 "source": "Final official 2026-27 Premier League table (premierleague.com/tables) after the last matchday (~2027-05)"
 },
-"sha": "958ef2a50c9371a2cc445c7853c840c19e0a5d3f380a53f8b8c6fdb3a3c01e87",
+"sha": "3059714e42c2d31df900d392db6275dc8080e3ca652ea82ddce9154b26ab8de7",
 "instruments": {
-"market_source": "Bookmaker outright odds, oddschecker.com PL winner page, fetched 2026-12-15 ~08:40 UTC (built-in browser), AFTER the price-blind M_research commit; dated after MW15 (14 Dec). Best price per the page's 'Best Odds' panel: Arsenal 1/4, Man City 14/1, Liverpool 12/1, Brighton 22/1; Chelsea best bookmaker price 75/1 (grid max; exchange columns excluded)",
+"market_source": "Bookmaker outright odds, oddschecker.com PL page 'Premier League | Winner' panel, read 2026-12-22 ~04:45 UTC (built-in browser), dated after MW16 (21 Dec). Best price shown: Arsenal 1/4, Liverpool 12/1, Man City 16/1, Brighton 18/1, Chelsea 100/1 (Leeds 150/1 not an entity). Read during the same page load as the MW17 1X2 coupon, while the price-blind M_research pass ran in a separate agent that never saw it (research sha 7a07ed03..., committed before this config was updated)",
 "model_note": "strength = games-played-shrunk PPG (k=12 prior games to league mean 1.37), fixed draw rate 0.24, 31 remaining games simulated independently, title by points then GD noise",
-"research_sha256": "941a869ebfdc301c2f9a439c6f40db5aa56a2ada46a536dbd3de4a8190f2527d"
+"research_sha256": "7a07ed03a60e01e33d4444d5cb5bde62f589b55dc6d9bdbb0a3ac6e462c9b0bb"
 },
 "resolve_date": "2027-05"
 },
@@ -3288,78 +3600,46 @@
 "year": 2027,
 "status": "live",
 "title": "Punjab Assembly 2027",
-"freeze": "2026-12-07",
+"freeze": "2026-12-22",
 "blocs": [
 {
 "name": "AAP",
 "base": 42.31,
 "m2": 34.77,
-"m3": 33.5,
-"p5": 33,
-"med": 58,
-"p95": 82,
-"p_maj": 0.4833,
-"p_largest": 0.754,
+"m3": 35.5,
+"p5": 40,
+"med": 65,
+"p95": 88,
+"p_maj": 0.6632,
+"p_largest": 0.8745,
 "actual": null
 },
 {
 "name": "INC",
 "base": 23.14,
 "m2": 24.68,
-"m3": 27.02,
-"p5": 17,
-"med": 37,
-"p95": 62,
-"p_maj": 0.074,
-"p_largest": 0.205,
+"m3": 25.03,
+"p5": 13,
+"med": 31,
+"p95": 55,
+"p_maj": 0.032,
+"p_largest": 0.1024,
 "actual": null
 },
 {
 "name": "NDA",
 "base": 21.84,
 "m2": 22.29,
-"m3": 21.17,
-"p5": 6,
-"med": 20,
-"p95": 43,
-"p_maj": 0.0048,
-"p_largest": 0.041,
+"m3": 20.28,
+"p5": 5,
+"med": 18,
+"p95": 41,
+"p_maj": 0.0032,
+"p_largest": 0.0231,
 "actual": null
 }
 ],
 "questions": [
-{
-"q": "BJP is largest",
-"p2": 0.0,
-"p3": 0.0,
-"verdict": "WATCH-FLAG",
-"outcome": null,
-"correct": null
-},
-{
-"q": "SAD under 20 seats",
-"p2": 0.73,
-"p3": 0.84,
-"verdict": "WATCH",
-"outcome": null,
-"correct": null
-},
-{
-"q": "BJP under 15 seats",
-"p2": 0.78,
-"p3": 0.7,
-"verdict": "WATCH",
-"outcome": null,
-"correct": null
-},
-{
-"q": "BJP wins majority",
-"p2": 0.0,
-"p3": 0.0,
-"verdict": "WATCH-FLAG",
-"outcome": null,
-"correct": null
-},
 {
 "q": "SAD wins majority",
 "p2": 0.0,
@@ -3377,25 +3657,65 @@
 "correct": null
 },
 {
-"q": "Winner (largest) in {AAP, INC}",
-"p2": 0.94,
-"p3": 0.96,
+"q": "BJP wins majority",
+"p2": 0.0,
+"p3": 0.0,
+"verdict": "WATCH-FLAG",
+"outcome": null,
+"correct": null
+},
+{
+"q": "BJP is largest",
+"p2": 0.0,
+"p3": 0.0,
+"verdict": "WATCH-FLAG",
+"outcome": null,
+"correct": null
+},
+{
+"q": "BJP under 15 seats",
+"p2": 0.78,
+"p3": 0.7,
 "verdict": "WATCH",
 "outcome": null,
 "correct": null
 },
 {
-"q": "NDA (SAD+BJP) under 30 seats",
-"p2": 0.71,
-"p3": 0.77,
+"q": "SAD under 20 seats",
+"p2": 0.73,
+"p3": 0.84,
 "verdict": "WATCH",
 "outcome": null,
 "correct": null
 },
 {
-"q": "NDA is largest",
-"p2": 0.06,
-"p3": 0.04,
+"q": "AAP wins majority",
+"p2": 0.59,
+"p3": 0.66,
+"verdict": "WATCH",
+"outcome": null,
+"correct": null
+},
+{
+"q": "AAP is largest",
+"p2": 0.83,
+"p3": 0.87,
+"verdict": "WATCH",
+"outcome": null,
+"correct": null
+},
+{
+"q": "INC wins majority",
+"p2": 0.03,
+"p3": 0.03,
+"verdict": "WATCH-FLAG",
+"outcome": null,
+"correct": null
+},
+{
+"q": "INC is largest",
+"p2": 0.11,
+"p3": 0.1,
 "verdict": "WATCH",
 "outcome": null,
 "correct": null
@@ -3409,33 +3729,25 @@
 "correct": null
 },
 {
-"q": "INC wins majority",
-"p2": 0.03,
-"p3": 0.07,
+"q": "NDA is largest",
+"p2": 0.06,
+"p3": 0.02,
 "verdict": "WATCH",
 "outcome": null,
 "correct": null
 },
 {
-"q": "AAP is largest",
-"p2": 0.83,
-"p3": 0.75,
+"q": "NDA (SAD+BJP) under 30 seats",
+"p2": 0.71,
+"p3": 0.81,
 "verdict": "WATCH",
 "outcome": null,
 "correct": null
 },
 {
-"q": "AAP wins majority",
-"p2": 0.59,
-"p3": 0.48,
-"verdict": "WATCH",
-"outcome": null,
-"correct": null
-},
-{
-"q": "INC is largest",
-"p2": 0.11,
-"p3": 0.2,
+"q": "Winner (largest) in {AAP, INC}",
+"p2": 0.94,
+"p3": 0.98,
 "verdict": "WATCH",
 "outcome": null,
 "correct": null
@@ -3467,7 +3779,7 @@
 "watch": "A rated agency (CVoter/CSDS/Axis) publishes a vote-share poll"
 },
 {
-"effect": "insider-flow signal; sustained one-way flow triggers re-run | FIRED 10-Nov-2026 (3 sitting AAP MLAs -> BJP, 2-Nov) and again 7-Dec-2026 (3 more sitting AAP MLAs -> BJP: Gill + Bazigar 2-Dec, Sandhu 4-Dec; insider signal BJP strong 0.944, net 34/gross 36) -> re-run, no bloc change",
+"effect": "insider-flow signal; sustained one-way flow triggers re-run | FIRED 10-Nov-2026 (3 sitting AAP MLAs -> BJP, 2-Nov) and again 7-Dec-2026 (3 more sitting AAP MLAs -> BJP: Gill + Bazigar 2-Dec, Sandhu 4-Dec; insider signal BJP strong 0.944, net 34/gross 36) -> re-run, no bloc change | label change 22-Dec-2026: three more sitting AAP MLAs out (Sekhon -> SAD 1-Dec, Tong -> SAD 14-Dec, Harmeet Sandhu -> INC 21-Dec; ten in under two months), insider signal BJP strong 0.625 -> BJP moderate 0.476 (net 30/gross 63) -> re-run, no bloc change",
 "watch": "Ticket-season defection flows, net direction"
 }
 ],
@@ -3892,16 +4204,72 @@
 "verdict": "WATCH"
 }
 ]
+},
+{
+"run_at": "2026-12-22",
+"freeze": "2026-12-22",
+"sha": "9c7a1b72a91b303dcbced8fe728c9ce69916131e841e81676b4dfa70f610e320",
+"resolution_source": "Election Commission of India official results (results.eci.gov.in), party-wise seat tally at first full declaration of all 117 seats",
+"questions": [
+{
+"q": "AAP wins majority",
+"p2": 0.5911,
+"p3": 0.6632,
+"verdict": "WATCH"
+},
+{
+"q": "AAP is largest",
+"p2": 0.8315,
+"p3": 0.8745,
+"verdict": "WATCH"
+},
+{
+"q": "INC wins majority",
+"p2": 0.0347,
+"p3": 0.032,
+"verdict": "WATCH-FLAG"
+},
+{
+"q": "INC is largest",
+"p2": 0.1132,
+"p3": 0.1024,
+"verdict": "WATCH"
+},
+{
+"q": "NDA wins majority",
+"p2": 0.0103,
+"p3": 0.0032,
+"verdict": "WATCH-FLAG"
+},
+{
+"q": "NDA is largest",
+"p2": 0.0553,
+"p3": 0.0231,
+"verdict": "WATCH"
+},
+{
+"q": "NDA (SAD+BJP) under 30 seats",
+"p2": 0.7124,
+"p3": 0.8116,
+"verdict": "WATCH"
+},
+{
+"q": "Winner (largest) in {AAP, INC}",
+"p2": 0.9447,
+"p3": 0.9769,
+"verdict": "WATCH"
+}
+]
 }
 ],
 "verify": {
-"manifest": "manifest_20261207T064951.json",
-"anchored_utc": "2026-12-07T06:49:51+00:00",
-"proof": "manifest_20261207T064951.json.ots",
-"anchor_status": "confirmed",
-"authored": "2026-12-07",
+"manifest": "manifest_20261222T045410.json",
+"anchored_utc": "2026-12-22T04:54:10+00:00",
+"proof": "manifest_20261222T045410.json.ots",
+"anchor_status": "pending",
+"authored": "2026-12-22",
 "first_published": "2026-10-23",
-"sha": "42bc1dfcde9220c5b4016c9743d3f74c20f2e8b3f2c4b6d12218de8715eae583",
+"sha": "9c7a1b72a91b303dcbced8fe728c9ce69916131e841e81676b4dfa70f610e320",
 "event_label": "Punjab poll, expected early 2027",
 "pre_event": true
 },
@@ -3954,14 +4322,6 @@
 }
 ],
 "questions": [
-{
-"q": "INDIA at least 150 seats",
-"p2": 0.67,
-"p3": 0.65,
-"verdict": "WATCH",
-"outcome": null,
-"correct": null
-},
 {
 "q": "NDA wins majority",
 "p2": 0.61,
@@ -4022,6 +4382,14 @@
 "q": "NDA at least 150 seats",
 "p2": 0.88,
 "p3": 0.92,
+"verdict": "WATCH",
+"outcome": null,
+"correct": null
+},
+{
+"q": "INDIA at least 150 seats",
+"p2": 0.67,
+"p3": 0.65,
 "verdict": "WATCH",
 "outcome": null,
 "correct": null
@@ -4343,18 +4711,34 @@
 ],
 "questions": [
 {
-"q": "Winner (largest) in {BJP, INC}",
-"p2": 1.0,
-"p3": 1.0,
-"verdict": "CALL-YES",
+"q": "BJP wins majority",
+"p2": 0.93,
+"p3": 0.81,
+"verdict": "WATCH",
 "outcome": null,
 "correct": null
 },
 {
-"q": "BSP under 5 seats",
-"p2": 0.96,
-"p3": null,
-"verdict": "WATCH-NOPOLL",
+"q": "BJP is largest",
+"p2": 0.94,
+"p3": 0.83,
+"verdict": "WATCH",
+"outcome": null,
+"correct": null
+},
+{
+"q": "INC wins majority",
+"p2": 0.05,
+"p3": 0.17,
+"verdict": "WATCH",
+"outcome": null,
+"correct": null
+},
+{
+"q": "INC is largest",
+"p2": 0.06,
+"p3": 0.17,
+"verdict": "WATCH",
 "outcome": null,
 "correct": null
 },
@@ -4375,34 +4759,18 @@
 "correct": null
 },
 {
-"q": "INC wins majority",
-"p2": 0.05,
-"p3": 0.17,
-"verdict": "WATCH",
+"q": "BSP under 5 seats",
+"p2": 0.96,
+"p3": null,
+"verdict": "WATCH-NOPOLL",
 "outcome": null,
 "correct": null
 },
 {
-"q": "BJP is largest",
-"p2": 0.94,
-"p3": 0.83,
-"verdict": "WATCH",
-"outcome": null,
-"correct": null
-},
-{
-"q": "BJP wins majority",
-"p2": 0.93,
-"p3": 0.81,
-"verdict": "WATCH",
-"outcome": null,
-"correct": null
-},
-{
-"q": "INC is largest",
-"p2": 0.06,
-"p3": 0.17,
-"verdict": "WATCH",
+"q": "Winner (largest) in {BJP, INC}",
+"p2": 1.0,
+"p3": 1.0,
+"verdict": "CALL-YES",
 "outcome": null,
 "correct": null
 }
@@ -4671,35 +5039,19 @@
 ],
 "questions": [
 {
-"q": "AIUDF is largest",
-"p2": 0.0,
-"p3": null,
-"verdict": "WATCH-NOPOLL",
-"outcome": "NO",
-"correct": null
-},
-{
-"q": "AIUDF under 25 seats",
-"p2": 1.0,
-"p3": null,
-"verdict": "WATCH-NOPOLL",
+"q": "NDA wins majority",
+"p2": 0.65,
+"p3": 0.76,
+"verdict": "WATCH",
 "outcome": "YES",
 "correct": null
 },
 {
-"q": "Winner (largest) in {NDA, ASOM}",
-"p2": 1.0,
-"p3": 1.0,
-"verdict": "CALL-YES",
+"q": "NDA is largest",
+"p2": 0.82,
+"p3": 0.78,
+"verdict": "WATCH",
 "outcome": "YES",
-"correct": true
-},
-{
-"q": "AIUDF wins majority",
-"p2": 0.0,
-"p3": null,
-"verdict": "WATCH-NOPOLL",
-"outcome": "NO",
 "correct": null
 },
 {
@@ -4719,18 +5071,34 @@
 "correct": null
 },
 {
-"q": "NDA is largest",
-"p2": 0.82,
-"p3": 0.78,
-"verdict": "WATCH",
-"outcome": "YES",
+"q": "AIUDF wins majority",
+"p2": 0.0,
+"p3": null,
+"verdict": "WATCH-NOPOLL",
+"outcome": "NO",
 "correct": null
 },
 {
-"q": "NDA wins majority",
-"p2": 0.65,
-"p3": 0.76,
-"verdict": "WATCH",
+"q": "AIUDF is largest",
+"p2": 0.0,
+"p3": null,
+"verdict": "WATCH-NOPOLL",
+"outcome": "NO",
+"correct": null
+},
+{
+"q": "Winner (largest) in {NDA, ASOM}",
+"p2": 1.0,
+"p3": 1.0,
+"verdict": "CALL-YES",
+"outcome": "YES",
+"correct": true
+},
+{
+"q": "AIUDF under 25 seats",
+"p2": 1.0,
+"p3": null,
+"verdict": "WATCH-NOPOLL",
 "outcome": "YES",
 "correct": null
 }
@@ -5068,41 +5436,9 @@
 ],
 "questions": [
 {
-"q": "Winner (largest) in {SPA, NDA}",
-"p2": 1.0,
-"p3": 1.0,
-"verdict": "CALL-YES",
-"outcome": "NO",
-"correct": false
-},
-{
-"q": "TVK is largest",
-"p2": 0.0,
-"p3": 0.0,
-"verdict": "CALL-NO",
-"outcome": "YES",
-"correct": false
-},
-{
-"q": "TVK wins majority",
-"p2": 0.0,
-"p3": 0.0,
-"verdict": "CALL-NO",
-"outcome": "NO",
-"correct": true
-},
-{
-"q": "TVK under 40 seats",
-"p2": 1.0,
-"p3": 0.99,
-"verdict": "CALL-YES",
-"outcome": "NO",
-"correct": false
-},
-{
-"q": "NDA wins majority",
-"p2": 0.19,
-"p3": 0.45,
+"q": "SPA wins majority",
+"p2": 0.79,
+"p3": 0.42,
 "verdict": "WATCH",
 "outcome": "NO",
 "correct": null
@@ -5116,9 +5452,9 @@
 "correct": null
 },
 {
-"q": "SPA wins majority",
-"p2": 0.79,
-"p3": 0.42,
+"q": "NDA wins majority",
+"p2": 0.19,
+"p3": 0.45,
 "verdict": "WATCH",
 "outcome": "NO",
 "correct": null
@@ -5130,6 +5466,38 @@
 "verdict": "WATCH",
 "outcome": "NO",
 "correct": null
+},
+{
+"q": "TVK wins majority",
+"p2": 0.0,
+"p3": 0.0,
+"verdict": "CALL-NO",
+"outcome": "NO",
+"correct": true
+},
+{
+"q": "TVK is largest",
+"p2": 0.0,
+"p3": 0.0,
+"verdict": "CALL-NO",
+"outcome": "YES",
+"correct": false
+},
+{
+"q": "Winner (largest) in {SPA, NDA}",
+"p2": 1.0,
+"p3": 1.0,
+"verdict": "CALL-YES",
+"outcome": "NO",
+"correct": false
+},
+{
+"q": "TVK under 40 seats",
+"p2": 1.0,
+"p3": 0.99,
+"verdict": "CALL-YES",
+"outcome": "NO",
+"correct": false
 }
 ],
 "flags": [
@@ -5336,677 +5704,47 @@
 "resolve_date": "2026-11-03",
 "races": [
 {
-"race_id": "SEN-MASSACHUSETT",
-"state": "Massachusetts",
-"office": "senate",
-"seat": "class2",
-"p_market": 0.9935,
-"p_model": 1.0,
-"verdict": "CALL-YES",
-"disagreement": 0.0065,
-"inc_party": "D",
-"inc_running": "elected",
-"note": "Markey renominated",
-"outcome": "YES",
-"correct": true
-},
-{
-"race_id": "SEN-MAINE",
-"state": "Maine",
-"office": "senate",
-"seat": "class2",
-"p_market": 0.7286,
-"p_model": 0.9696,
-"verdict": "WATCH",
-"disagreement": 0.241,
-"inc_party": "R",
-"inc_running": "elected",
-"note": "Collins vs Jackson (D); only R seat in Harris state",
-"outcome": "YES",
-"correct": null
-},
-{
-"race_id": "SEN-LOUISIANA",
-"state": "Louisiana",
-"office": "senate",
-"seat": "class2",
-"p_market": 0.125,
-"p_model": 0.084,
-"verdict": "WATCH",
-"disagreement": 0.041,
-"inc_party": "R",
-"inc_running": "none",
-"note": "Cassidy lost renomination; Letlow (R) nominee",
-"outcome": "NO",
-"correct": null
-},
-{
-"race_id": "SEN-KENTUCKY",
-"state": "Kentucky",
-"office": "senate",
-"seat": "class2",
-"p_market": 0.035,
-"p_model": 0.0069,
-"verdict": "CALL-NO",
-"disagreement": 0.0281,
-"inc_party": "R",
-"inc_running": "none",
-"note": "open, McConnell retiring",
-"outcome": "NO",
-"correct": true
-},
-{
-"race_id": "SEN-KANSAS",
-"state": "Kansas",
-"office": "senate",
-"seat": "class2",
-"p_market": 0.6089,
-"p_model": 0.1464,
-"verdict": "WATCH",
-"disagreement": 0.4625,
-"inc_party": "R",
-"inc_running": "elected",
-"note": "Marshall vs Hamilton (D); competitive",
-"outcome": "YES",
-"correct": null
-},
-{
-"race_id": "SEN-IOWA",
-"state": "Iowa",
-"office": "senate",
-"seat": "class2",
-"p_market": 0.4755,
-"p_model": 0.3979,
-"verdict": "WATCH",
-"disagreement": 0.0776,
-"inc_party": "R",
-"inc_running": "none",
-"note": "open, Ernst retiring; competitive",
-"outcome": "YES",
-"correct": null
-},
-{
-"race_id": "SEN-FLORIDA-SP",
-"state": "Florida",
-"office": "senate",
-"seat": "special",
-"p_market": 0.125,
-"p_model": 0.3492,
-"verdict": "WATCH",
-"disagreement": 0.2242,
-"inc_party": "R",
-"inc_running": "appointed",
-"note": "Moody appointed to Rubio seat, running in special",
-"outcome": "NO",
-"correct": null
-},
-{
-"race_id": "SEN-IDAHO",
-"state": "Idaho",
-"office": "senate",
-"seat": "class2",
-"p_market": 0.0005,
-"p_model": 0.01,
-"verdict": "CALL-NO",
-"disagreement": 0.0095,
-"inc_party": "R",
-"inc_running": "elected",
-"note": "Risch; Dem nominee withdrew, independent main challenger",
-"outcome": "NO",
-"correct": true
-},
-{
-"race_id": "SEN-GEORGIA",
-"state": "Georgia",
-"office": "senate",
-"seat": "class2",
-"p_market": 0.9695,
-"p_model": 0.9413,
-"verdict": "WATCH",
-"disagreement": 0.0282,
-"inc_party": "D",
-"inc_running": "elected",
-"note": "Ossoff vs Collins (R)",
-"outcome": "YES",
-"correct": null
-},
-{
-"race_id": "SEN-DELAWARE",
-"state": "Delaware",
-"office": "senate",
-"seat": "class2",
-"p_market": 0.9855,
-"p_model": 0.9999,
-"verdict": "CALL-YES",
-"disagreement": 0.0144,
-"inc_party": "D",
-"inc_running": "elected",
-"note": "Coons renominated",
-"outcome": "YES",
-"correct": true
-},
-{
-"race_id": "SEN-COLORADO",
-"state": "Colorado",
-"office": "senate",
-"seat": "class2",
-"p_market": 0.9945,
-"p_model": 0.9994,
-"verdict": "CALL-YES",
-"disagreement": 0.0049,
-"inc_party": "D",
-"inc_running": "elected",
-"note": "Hickenlooper renominated",
-"outcome": "YES",
-"correct": true
-},
-{
-"race_id": "SEN-ARKANSAS",
-"state": "Arkansas",
-"office": "senate",
-"seat": "class2",
-"p_market": 0.0356,
-"p_model": 0.0019,
-"verdict": "CALL-NO",
-"disagreement": 0.0337,
-"inc_party": "R",
-"inc_running": "elected",
-"note": "Cotton renominated",
-"outcome": "NO",
-"correct": true
-},
-{
-"race_id": "SEN-ALASKA",
-"state": "Alaska",
-"office": "senate",
-"seat": "class2",
-"p_market": null,
-"p_model": 0.2513,
-"verdict": "WATCH-1INST",
-"disagreement": null,
-"inc_party": "R",
-"inc_running": "elected",
-"note": "Sullivan vs Peltola (D); competitive",
-"outcome": "YES",
-"correct": null
-},
-{
-"race_id": "SEN-ILLINOIS",
-"state": "Illinois",
-"office": "senate",
-"seat": "class2",
-"p_market": 0.9925,
-"p_model": 0.9975,
-"verdict": "CALL-YES",
-"disagreement": 0.005,
-"inc_party": "D",
-"inc_running": "none",
-"note": "open, Durbin retiring",
-"outcome": "YES",
-"correct": true
-},
-{
-"race_id": "SEN-MICHIGAN",
-"state": "Michigan",
-"office": "senate",
-"seat": "class2",
-"p_market": 0.797,
-"p_model": 0.8931,
-"verdict": "WATCH",
-"disagreement": 0.0961,
-"inc_party": "D",
-"inc_running": "none",
-"note": "open, Peters retiring; most competitive D-held",
-"outcome": "YES",
-"correct": null
-},
-{
-"race_id": "SEN-VIRGINIA",
-"state": "Virginia",
-"office": "senate",
-"seat": "class2",
-"p_market": 0.992,
-"p_model": 0.9951,
-"verdict": "CALL-YES",
-"disagreement": 0.0031,
-"inc_party": "D",
-"inc_running": "elected",
-"note": "Warner; solid D",
-"outcome": "YES",
-"correct": true
-},
-{
-"race_id": "SEN-MISSISSIPPI",
-"state": "Mississippi",
-"office": "senate",
-"seat": "class2",
-"p_market": 0.135,
-"p_model": 0.0276,
-"verdict": "WATCH",
-"disagreement": 0.1074,
-"inc_party": "R",
-"inc_running": "elected",
-"note": "Hyde-Smith; somewhat competitive",
-"outcome": "YES",
-"correct": null
-},
-{
-"race_id": "SEN-ALABAMA",
+"race_id": "GOV-ALABAMA",
 "state": "Alabama",
-"office": "senate",
-"seat": "class2",
-"p_market": 0.016,
-"p_model": 0.0069,
-"verdict": "CALL-NO",
-"disagreement": 0.0091,
-"inc_party": "R",
-"inc_running": "none",
-"note": "open, Tuberville running for governor",
-"outcome": "NO",
-"correct": true
-},
-{
-"race_id": "SEN-TEXAS",
-"state": "Texas",
-"office": "senate",
-"seat": "class2",
-"p_market": 0.755,
-"p_model": 0.3736,
+"office": "governor",
+"seat": "regular",
+"p_market": 0.0471,
+"p_model": 0.2058,
 "verdict": "WATCH",
-"disagreement": 0.3814,
+"disagreement": 0.1587,
 "inc_party": "R",
 "inc_running": "none",
-"note": "Cornyn lost renomination; Paxton (R) vs Talarico (D)",
-"outcome": "YES",
+"note": "open, Ivey term-limited",
+"outcome": "NO",
 "correct": null
 },
 {
-"race_id": "SEN-TENNESSEE",
-"state": "Tennessee",
-"office": "senate",
-"seat": "class2",
-"p_market": 0.0185,
-"p_model": 0.0027,
-"verdict": "CALL-NO",
-"disagreement": 0.0158,
-"inc_party": "R",
-"inc_running": "elected",
-"note": "Hagerty; solid R",
-"outcome": "NO",
-"correct": true
-},
-{
-"race_id": "SEN-SOUTHDAKOTA",
-"state": "South Dakota",
-"office": "senate",
-"seat": "class2",
-"p_market": 0.0005,
-"p_model": 0.01,
-"verdict": "CALL-NO",
-"disagreement": 0.0095,
-"inc_party": "R",
-"inc_running": "elected",
-"note": "Rounds; Dem nominee withdrew, independent main challenger",
-"outcome": "NO",
-"correct": true
-},
-{
-"race_id": "SEN-SOUTHCAROLIN",
-"state": "South Carolina",
-"office": "senate",
-"seat": "class2",
-"p_market": 0.3119,
-"p_model": 0.159,
-"verdict": "WATCH",
-"disagreement": 0.1529,
-"inc_party": "R",
-"inc_running": "appointed",
-"note": "Darline Graham (R) appointed after Lindsey Graham died 2026-07-11; running vs Andrews (D)",
-"outcome": "YES",
-"correct": null
-},
-{
-"race_id": "SEN-RHODEISLAND",
-"state": "Rhode Island",
-"office": "senate",
-"seat": "class2",
-"p_market": 0.9925,
-"p_model": 0.9998,
-"verdict": "CALL-YES",
-"disagreement": 0.0073,
-"inc_party": "D",
-"inc_running": "elected",
-"note": "Reed; solid D",
-"outcome": "YES",
-"correct": true
-},
-{
-"race_id": "SEN-OREGON",
-"state": "Oregon",
-"office": "senate",
-"seat": "class2",
-"p_market": 0.989,
-"p_model": 0.9999,
-"verdict": "CALL-YES",
-"disagreement": 0.0109,
-"inc_party": "D",
-"inc_running": "elected",
-"note": "Merkley renominated",
-"outcome": "YES",
-"correct": true
-},
-{
-"race_id": "SEN-OKLAHOMA",
-"state": "Oklahoma",
-"office": "senate",
-"seat": "class2",
-"p_market": 0.0095,
-"p_model": 0.0016,
-"verdict": "CALL-NO",
-"disagreement": 0.0079,
-"inc_party": "R",
-"inc_running": "none",
-"note": "open; interim appointee barred from running; Hern (R) vs Thomas (D)",
-"outcome": "NO",
-"correct": true
-},
-{
-"race_id": "SEN-OHIO-SP",
-"state": "Ohio",
-"office": "senate",
-"seat": "special",
-"p_market": 0.725,
-"p_model": 0.4421,
-"verdict": "WATCH",
-"disagreement": 0.2829,
-"inc_party": "R",
-"inc_running": "appointed",
-"note": "Husted appointed to Vance seat vs Brown (D)",
-"outcome": "YES",
-"correct": null
-},
-{
-"race_id": "SEN-NORTHCAROLIN",
-"state": "North Carolina",
-"office": "senate",
-"seat": "class2",
-"p_market": 0.9795,
-"p_model": 0.8447,
-"verdict": "WATCH",
-"disagreement": 0.1348,
-"inc_party": "R",
-"inc_running": "none",
-"note": "open, Tillis retiring; Cooper (D) favored",
-"outcome": "YES",
-"correct": null
-},
-{
-"race_id": "SEN-NEWMEXICO",
-"state": "New Mexico",
-"office": "senate",
-"seat": "class2",
-"p_market": 0.995,
-"p_model": 0.9955,
-"verdict": "CALL-YES",
-"disagreement": 0.0005,
-"inc_party": "D",
-"inc_running": "elected",
-"note": "Lujan renominated",
-"outcome": "YES",
-"correct": true
-},
-{
-"race_id": "SEN-NEWJERSEY",
-"state": "New Jersey",
-"office": "senate",
-"seat": "class2",
+"race_id": "GOV-ALASKA",
+"state": "Alaska",
+"office": "governor",
+"seat": "regular",
 "p_market": null,
-"p_model": 0.9953,
-"verdict": "WATCH-1INST",
-"disagreement": null,
-"inc_party": "D",
-"inc_running": "elected",
-"note": "Booker renominated",
-"outcome": "YES",
-"correct": null
-},
-{
-"race_id": "SEN-NEWHAMPSHIRE",
-"state": "New Hampshire",
-"office": "senate",
-"seat": "class2",
-"p_market": 0.945,
-"p_model": 0.9623,
-"verdict": "WATCH",
-"disagreement": 0.0173,
-"inc_party": "D",
-"inc_running": "none",
-"note": "open, Shaheen retiring; competitive",
-"outcome": "YES",
-"correct": null
-},
-{
-"race_id": "SEN-NEBRASKA",
-"state": "Nebraska",
-"office": "senate",
-"seat": "class2",
-"p_market": 0.0007,
-"p_model": 0.01,
-"verdict": "CALL-NO",
-"disagreement": 0.0093,
-"inc_party": "R",
-"inc_running": "elected",
-"note": "Ricketts vs Osborn (I); Dems endorsed Osborn, no Dem nominee",
-"outcome": "NO",
-"correct": true
-},
-{
-"race_id": "SEN-MONTANA",
-"state": "Montana",
-"office": "senate",
-"seat": "class2",
-"p_market": 0.0016,
-"p_model": 0.1332,
-"verdict": "WATCH",
-"disagreement": 0.1316,
-"inc_party": "R",
-"inc_running": "none",
-"note": "open, Daines retiring",
-"outcome": "NO",
-"correct": null
-},
-{
-"race_id": "SEN-MINNESOTA",
-"state": "Minnesota",
-"office": "senate",
-"seat": "class2",
-"p_market": 0.9356,
-"p_model": 0.9748,
-"verdict": "WATCH",
-"disagreement": 0.0392,
-"inc_party": "D",
-"inc_running": "none",
-"note": "open, Smith retiring",
-"outcome": "YES",
-"correct": null
-},
-{
-"race_id": "GOV-WYOMING",
-"state": "Wyoming",
-"office": "governor",
-"seat": "regular",
-"p_market": 0.0035,
-"p_model": 0.0457,
-"verdict": "CALL-NO",
-"disagreement": 0.0422,
-"inc_party": "R",
-"inc_running": "none",
-"note": "open, Gordon term-limited",
-"outcome": "NO",
-"correct": true
-},
-{
-"race_id": "GOV-MICHIGAN",
-"state": "Michigan",
-"office": "governor",
-"seat": "regular",
-"p_market": 0.951,
-"p_model": 0.7958,
-"verdict": "WATCH",
-"disagreement": 0.1552,
-"inc_party": "D",
-"inc_running": "none",
-"note": "open, Whitmer term-limited",
-"outcome": "YES",
-"correct": null
-},
-{
-"race_id": "GOV-VERMONT",
-"state": "Vermont",
-"office": "governor",
-"seat": "regular",
-"p_market": 0.3091,
-"p_model": 0.9867,
-"verdict": "WATCH",
-"disagreement": 0.6776,
-"inc_party": "R",
-"inc_running": "elected",
-"note": "Scott renominated; 2-year term",
-"outcome": "NO",
-"correct": null
-},
-{
-"race_id": "GOV-IOWA",
-"state": "Iowa",
-"office": "governor",
-"seat": "regular",
-"p_market": 0.8693,
-"p_model": 0.563,
-"verdict": "WATCH",
-"disagreement": 0.3063,
-"inc_party": "R",
-"inc_running": "none",
-"note": "open, Reynolds retiring",
-"outcome": "YES",
-"correct": null
-},
-{
-"race_id": "GOV-ILLINOIS",
-"state": "Illinois",
-"office": "governor",
-"seat": "regular",
-"p_market": 0.988,
-"p_model": 0.977,
-"verdict": "CALL-YES",
-"disagreement": 0.011,
-"inc_party": "D",
-"inc_running": "elected",
-"note": "Pritzker renominated",
-"outcome": "YES",
-"correct": true
-},
-{
-"race_id": "GOV-IDAHO",
-"state": "Idaho",
-"office": "governor",
-"seat": "regular",
-"p_market": 0.0125,
-"p_model": 0.0512,
-"verdict": "WATCH",
-"disagreement": 0.0387,
-"inc_party": "R",
-"inc_running": "elected",
-"note": "Little renominated",
-"outcome": "NO",
-"correct": null
-},
-{
-"race_id": "GOV-HAWAII",
-"state": "Hawaii",
-"office": "governor",
-"seat": "regular",
-"p_market": 0.989,
-"p_model": 0.9964,
-"verdict": "CALL-YES",
-"disagreement": 0.0074,
-"inc_party": "D",
-"inc_running": "elected",
-"note": "Green renominated",
-"outcome": "YES",
-"correct": true
-},
-{
-"race_id": "GOV-GEORGIA",
-"state": "Georgia",
-"office": "governor",
-"seat": "regular",
-"p_market": 0.702,
-"p_model": 0.7828,
-"verdict": "WATCH",
-"disagreement": 0.0808,
-"inc_party": "R",
-"inc_running": "none",
-"note": "open, Kemp term-limited",
-"outcome": "YES",
-"correct": null
-},
-{
-"race_id": "GOV-FLORIDA",
-"state": "Florida",
-"office": "governor",
-"seat": "regular",
-"p_market": 0.4039,
 "p_model": 0.5652,
-"verdict": "WATCH",
-"disagreement": 0.1613,
-"inc_party": "R",
-"inc_running": "none",
-"note": "open, DeSantis term-limited",
-"outcome": "NO",
-"correct": null
-},
-{
-"race_id": "GOV-KANSAS",
-"state": "Kansas",
-"office": "governor",
-"seat": "regular",
-"p_market": 0.2944,
-"p_model": 0.4977,
-"verdict": "WATCH",
-"disagreement": 0.2033,
-"inc_party": "D",
-"inc_running": "none",
-"note": "open, Kelly term-limited",
-"outcome": "YES",
-"correct": null
-},
-{
-"race_id": "GOV-CONNECTICUT",
-"state": "Connecticut",
-"office": "governor",
-"seat": "regular",
-"p_market": 0.977,
-"p_model": 0.9861,
-"verdict": "CALL-YES",
-"disagreement": 0.0091,
-"inc_party": "D",
-"inc_running": "elected",
-"note": "Lamont seeks third term",
-"outcome": "YES",
-"correct": true
-},
-{
-"race_id": "GOV-CALIFORNIA",
-"state": "California",
-"office": "governor",
-"seat": "regular",
-"p_market": null,
-"p_model": 0.9795,
 "verdict": "WATCH-1INST",
 "disagreement": null,
-"inc_party": "D",
+"inc_party": "R",
 "inc_running": "none",
-"note": "open, Newsom term-limited",
+"note": "open, Dunleavy term-limited; top-four primary",
+"outcome": "YES",
+"correct": null
+},
+{
+"race_id": "GOV-ARIZONA",
+"state": "Arizona",
+"office": "governor",
+"seat": "regular",
+"p_market": 0.935,
+"p_model": 0.8569,
+"verdict": "WATCH",
+"disagreement": 0.0781,
+"inc_party": "D",
+"inc_running": "elected",
+"note": "Hobbs seeks re-election",
 "outcome": "YES",
 "correct": null
 },
@@ -6026,64 +5764,19 @@
 "correct": null
 },
 {
-"race_id": "GOV-ARIZONA",
-"state": "Arizona",
-"office": "governor",
-"seat": "regular",
-"p_market": 0.935,
-"p_model": 0.8569,
-"verdict": "WATCH",
-"disagreement": 0.0781,
-"inc_party": "D",
-"inc_running": "elected",
-"note": "Hobbs seeks re-election",
-"outcome": "YES",
-"correct": null
-},
-{
-"race_id": "GOV-ALASKA",
-"state": "Alaska",
+"race_id": "GOV-CALIFORNIA",
+"state": "California",
 "office": "governor",
 "seat": "regular",
 "p_market": null,
-"p_model": 0.5652,
+"p_model": 0.9795,
 "verdict": "WATCH-1INST",
 "disagreement": null,
-"inc_party": "R",
+"inc_party": "D",
 "inc_running": "none",
-"note": "open, Dunleavy term-limited; top-four primary",
+"note": "open, Newsom term-limited",
 "outcome": "YES",
 "correct": null
-},
-{
-"race_id": "GOV-ALABAMA",
-"state": "Alabama",
-"office": "governor",
-"seat": "regular",
-"p_market": 0.0471,
-"p_model": 0.2058,
-"verdict": "WATCH",
-"disagreement": 0.1587,
-"inc_party": "R",
-"inc_running": "none",
-"note": "open, Ivey term-limited",
-"outcome": "NO",
-"correct": null
-},
-{
-"race_id": "SEN-WESTVIRGINIA",
-"state": "West Virginia",
-"office": "senate",
-"seat": "class2",
-"p_market": 0.014,
-"p_model": 0.0,
-"verdict": "CALL-NO",
-"disagreement": 0.014,
-"inc_party": "R",
-"inc_running": "elected",
-"note": "Capito; solid R",
-"outcome": "NO",
-"correct": true
 },
 {
 "race_id": "GOV-COLORADO",
@@ -6097,6 +5790,126 @@
 "inc_party": "D",
 "inc_running": "none",
 "note": "open, Polis term-limited",
+"outcome": "YES",
+"correct": null
+},
+{
+"race_id": "GOV-CONNECTICUT",
+"state": "Connecticut",
+"office": "governor",
+"seat": "regular",
+"p_market": 0.977,
+"p_model": 0.9861,
+"verdict": "CALL-YES",
+"disagreement": 0.0091,
+"inc_party": "D",
+"inc_running": "elected",
+"note": "Lamont seeks third term",
+"outcome": "YES",
+"correct": true
+},
+{
+"race_id": "GOV-FLORIDA",
+"state": "Florida",
+"office": "governor",
+"seat": "regular",
+"p_market": 0.4039,
+"p_model": 0.5652,
+"verdict": "WATCH",
+"disagreement": 0.1613,
+"inc_party": "R",
+"inc_running": "none",
+"note": "open, DeSantis term-limited",
+"outcome": "NO",
+"correct": null
+},
+{
+"race_id": "GOV-GEORGIA",
+"state": "Georgia",
+"office": "governor",
+"seat": "regular",
+"p_market": 0.702,
+"p_model": 0.7828,
+"verdict": "WATCH",
+"disagreement": 0.0808,
+"inc_party": "R",
+"inc_running": "none",
+"note": "open, Kemp term-limited",
+"outcome": "YES",
+"correct": null
+},
+{
+"race_id": "GOV-HAWAII",
+"state": "Hawaii",
+"office": "governor",
+"seat": "regular",
+"p_market": 0.989,
+"p_model": 0.9964,
+"verdict": "CALL-YES",
+"disagreement": 0.0074,
+"inc_party": "D",
+"inc_running": "elected",
+"note": "Green renominated",
+"outcome": "YES",
+"correct": true
+},
+{
+"race_id": "GOV-IDAHO",
+"state": "Idaho",
+"office": "governor",
+"seat": "regular",
+"p_market": 0.0125,
+"p_model": 0.0512,
+"verdict": "WATCH",
+"disagreement": 0.0387,
+"inc_party": "R",
+"inc_running": "elected",
+"note": "Little renominated",
+"outcome": "NO",
+"correct": null
+},
+{
+"race_id": "GOV-ILLINOIS",
+"state": "Illinois",
+"office": "governor",
+"seat": "regular",
+"p_market": 0.988,
+"p_model": 0.977,
+"verdict": "CALL-YES",
+"disagreement": 0.011,
+"inc_party": "D",
+"inc_running": "elected",
+"note": "Pritzker renominated",
+"outcome": "YES",
+"correct": true
+},
+{
+"race_id": "GOV-IOWA",
+"state": "Iowa",
+"office": "governor",
+"seat": "regular",
+"p_market": 0.8693,
+"p_model": 0.563,
+"verdict": "WATCH",
+"disagreement": 0.3063,
+"inc_party": "R",
+"inc_running": "none",
+"note": "open, Reynolds retiring",
+"outcome": "YES",
+"correct": null
+},
+{
+"race_id": "GOV-KANSAS",
+"state": "Kansas",
+"office": "governor",
+"seat": "regular",
+"p_market": 0.2944,
+"p_model": 0.4977,
+"verdict": "WATCH",
+"disagreement": 0.2033,
+"inc_party": "D",
+"inc_running": "none",
+"note": "open, Kelly term-limited",
 "outcome": "YES",
 "correct": null
 },
@@ -6146,197 +5959,32 @@
 "correct": true
 },
 {
-"race_id": "GOV-TEXAS",
-"state": "Texas",
+"race_id": "GOV-MICHIGAN",
+"state": "Michigan",
 "office": "governor",
 "seat": "regular",
-"p_market": 0.3637,
-"p_model": 0.3663,
+"p_market": 0.951,
+"p_model": 0.7958,
 "verdict": "WATCH",
-"disagreement": 0.0026,
-"inc_party": "R",
-"inc_running": "elected",
-"note": "Abbott renominated",
-"outcome": "YES",
-"correct": null
-},
-{
-"race_id": "GOV-TENNESSEE",
-"state": "Tennessee",
-"office": "governor",
-"seat": "regular",
-"p_market": 0.0439,
-"p_model": 0.2189,
-"verdict": "WATCH",
-"disagreement": 0.175,
-"inc_party": "R",
-"inc_running": "none",
-"note": "open, Lee term-limited",
-"outcome": "NO",
-"correct": null
-},
-{
-"race_id": "GOV-SOUTHDAKOTA",
-"state": "South Dakota",
-"office": "governor",
-"seat": "regular",
-"p_market": 0.0136,
-"p_model": 0.187,
-"verdict": "WATCH",
-"disagreement": 0.1734,
-"inc_party": "R",
-"inc_running": "appointed",
-"note": "Rhoden succeeded Noem 2025, seeks full term",
-"outcome": "NO",
-"correct": null
-},
-{
-"race_id": "GOV-SOUTHCAROLIN",
-"state": "South Carolina",
-"office": "governor",
-"seat": "regular",
-"p_market": 0.0436,
-"p_model": 0.4572,
-"verdict": "WATCH",
-"disagreement": 0.4136,
-"inc_party": "R",
-"inc_running": "none",
-"note": "open, McMaster term-limited",
-"outcome": "NO",
-"correct": null
-},
-{
-"race_id": "GOV-RHODEISLAND",
-"state": "Rhode Island",
-"office": "governor",
-"seat": "regular",
-"p_market": 0.9883,
-"p_model": 0.9543,
-"verdict": "CALL-YES",
-"disagreement": 0.034,
+"disagreement": 0.1552,
 "inc_party": "D",
 "inc_running": "none",
-"note": "McKee lost Dem renomination to Foulkes",
-"outcome": "YES",
-"correct": true
-},
-{
-"race_id": "GOV-PENNSYLVANIA",
-"state": "Pennsylvania",
-"office": "governor",
-"seat": "regular",
-"p_market": 0.9825,
-"p_model": 0.9,
-"verdict": "WATCH",
-"disagreement": 0.0825,
-"inc_party": "D",
-"inc_running": "elected",
-"note": "Shapiro renominated",
+"note": "open, Whitmer term-limited",
 "outcome": "YES",
 "correct": null
 },
 {
-"race_id": "GOV-OREGON",
-"state": "Oregon",
+"race_id": "GOV-MINNESOTA",
+"state": "Minnesota",
 "office": "governor",
 "seat": "regular",
-"p_market": 0.8434,
-"p_model": 0.9857,
+"p_market": 0.9785,
+"p_model": 0.8737,
 "verdict": "WATCH",
-"disagreement": 0.1423,
-"inc_party": "D",
-"inc_running": "elected",
-"note": "Kotek renominated",
-"outcome": "YES",
-"correct": null
-},
-{
-"race_id": "GOV-OKLAHOMA",
-"state": "Oklahoma",
-"office": "governor",
-"seat": "regular",
-"p_market": 0.0796,
-"p_model": 0.15,
-"verdict": "WATCH",
-"disagreement": 0.0704,
-"inc_party": "R",
-"inc_running": "none",
-"note": "open, Stitt term-limited",
-"outcome": "NO",
-"correct": null
-},
-{
-"race_id": "GOV-OHIO",
-"state": "Ohio",
-"office": "governor",
-"seat": "regular",
-"p_market": 0.815,
-"p_model": 0.6071,
-"verdict": "WATCH",
-"disagreement": 0.2079,
-"inc_party": "R",
-"inc_running": "none",
-"note": "open, DeWine term-limited",
-"outcome": "YES",
-"correct": null
-},
-{
-"race_id": "GOV-NEWYORK",
-"state": "New York",
-"office": "governor",
-"seat": "regular",
-"p_market": 0.9705,
-"p_model": 0.9818,
-"verdict": "CALL-YES",
-"disagreement": 0.0113,
-"inc_party": "D",
-"inc_running": "elected",
-"note": "Hochul renominated",
-"outcome": "YES",
-"correct": true
-},
-{
-"race_id": "GOV-NEWMEXICO",
-"state": "New Mexico",
-"office": "governor",
-"seat": "regular",
-"p_market": 0.9574,
-"p_model": 0.8936,
-"verdict": "WATCH",
-"disagreement": 0.0638,
+"disagreement": 0.1048,
 "inc_party": "D",
 "inc_running": "none",
-"note": "open, Lujan Grisham term-limited",
-"outcome": "YES",
-"correct": null
-},
-{
-"race_id": "GOV-NEWHAMPSHIRE",
-"state": "New Hampshire",
-"office": "governor",
-"seat": "regular",
-"p_market": 0.1488,
-"p_model": 0.7233,
-"verdict": "WATCH",
-"disagreement": 0.5745,
-"inc_party": "R",
-"inc_running": "elected",
-"note": "Ayotte renominated; 2-year term",
-"outcome": "NO",
-"correct": null
-},
-{
-"race_id": "GOV-NEVADA",
-"state": "Nevada",
-"office": "governor",
-"seat": "regular",
-"p_market": 0.7772,
-"p_model": 0.602,
-"verdict": "WATCH",
-"disagreement": 0.1752,
-"inc_party": "R",
-"inc_running": "elected",
-"note": "Lombardo renominated",
+"note": "open, Walz retiring",
 "outcome": "YES",
 "correct": null
 },
@@ -6356,18 +6004,213 @@
 "correct": null
 },
 {
-"race_id": "GOV-MINNESOTA",
-"state": "Minnesota",
+"race_id": "GOV-NEVADA",
+"state": "Nevada",
 "office": "governor",
 "seat": "regular",
-"p_market": 0.9785,
-"p_model": 0.8737,
+"p_market": 0.7772,
+"p_model": 0.602,
 "verdict": "WATCH",
-"disagreement": 0.1048,
+"disagreement": 0.1752,
+"inc_party": "R",
+"inc_running": "elected",
+"note": "Lombardo renominated",
+"outcome": "YES",
+"correct": null
+},
+{
+"race_id": "GOV-NEWHAMPSHIRE",
+"state": "New Hampshire",
+"office": "governor",
+"seat": "regular",
+"p_market": 0.1488,
+"p_model": 0.7233,
+"verdict": "WATCH",
+"disagreement": 0.5745,
+"inc_party": "R",
+"inc_running": "elected",
+"note": "Ayotte renominated; 2-year term",
+"outcome": "NO",
+"correct": null
+},
+{
+"race_id": "GOV-NEWMEXICO",
+"state": "New Mexico",
+"office": "governor",
+"seat": "regular",
+"p_market": 0.9574,
+"p_model": 0.8936,
+"verdict": "WATCH",
+"disagreement": 0.0638,
 "inc_party": "D",
 "inc_running": "none",
-"note": "open, Walz retiring",
+"note": "open, Lujan Grisham term-limited",
 "outcome": "YES",
+"correct": null
+},
+{
+"race_id": "GOV-NEWYORK",
+"state": "New York",
+"office": "governor",
+"seat": "regular",
+"p_market": 0.9705,
+"p_model": 0.9818,
+"verdict": "CALL-YES",
+"disagreement": 0.0113,
+"inc_party": "D",
+"inc_running": "elected",
+"note": "Hochul renominated",
+"outcome": "YES",
+"correct": true
+},
+{
+"race_id": "GOV-OHIO",
+"state": "Ohio",
+"office": "governor",
+"seat": "regular",
+"p_market": 0.815,
+"p_model": 0.6071,
+"verdict": "WATCH",
+"disagreement": 0.2079,
+"inc_party": "R",
+"inc_running": "none",
+"note": "open, DeWine term-limited",
+"outcome": "YES",
+"correct": null
+},
+{
+"race_id": "GOV-OKLAHOMA",
+"state": "Oklahoma",
+"office": "governor",
+"seat": "regular",
+"p_market": 0.0796,
+"p_model": 0.15,
+"verdict": "WATCH",
+"disagreement": 0.0704,
+"inc_party": "R",
+"inc_running": "none",
+"note": "open, Stitt term-limited",
+"outcome": "NO",
+"correct": null
+},
+{
+"race_id": "GOV-OREGON",
+"state": "Oregon",
+"office": "governor",
+"seat": "regular",
+"p_market": 0.8434,
+"p_model": 0.9857,
+"verdict": "WATCH",
+"disagreement": 0.1423,
+"inc_party": "D",
+"inc_running": "elected",
+"note": "Kotek renominated",
+"outcome": "YES",
+"correct": null
+},
+{
+"race_id": "GOV-PENNSYLVANIA",
+"state": "Pennsylvania",
+"office": "governor",
+"seat": "regular",
+"p_market": 0.9825,
+"p_model": 0.9,
+"verdict": "WATCH",
+"disagreement": 0.0825,
+"inc_party": "D",
+"inc_running": "elected",
+"note": "Shapiro renominated",
+"outcome": "YES",
+"correct": null
+},
+{
+"race_id": "GOV-RHODEISLAND",
+"state": "Rhode Island",
+"office": "governor",
+"seat": "regular",
+"p_market": 0.9883,
+"p_model": 0.9543,
+"verdict": "CALL-YES",
+"disagreement": 0.034,
+"inc_party": "D",
+"inc_running": "none",
+"note": "McKee lost Dem renomination to Foulkes",
+"outcome": "YES",
+"correct": true
+},
+{
+"race_id": "GOV-SOUTHCAROLIN",
+"state": "South Carolina",
+"office": "governor",
+"seat": "regular",
+"p_market": 0.0436,
+"p_model": 0.4572,
+"verdict": "WATCH",
+"disagreement": 0.4136,
+"inc_party": "R",
+"inc_running": "none",
+"note": "open, McMaster term-limited",
+"outcome": "NO",
+"correct": null
+},
+{
+"race_id": "GOV-SOUTHDAKOTA",
+"state": "South Dakota",
+"office": "governor",
+"seat": "regular",
+"p_market": 0.0136,
+"p_model": 0.187,
+"verdict": "WATCH",
+"disagreement": 0.1734,
+"inc_party": "R",
+"inc_running": "appointed",
+"note": "Rhoden succeeded Noem 2025, seeks full term",
+"outcome": "NO",
+"correct": null
+},
+{
+"race_id": "GOV-TENNESSEE",
+"state": "Tennessee",
+"office": "governor",
+"seat": "regular",
+"p_market": 0.0439,
+"p_model": 0.2189,
+"verdict": "WATCH",
+"disagreement": 0.175,
+"inc_party": "R",
+"inc_running": "none",
+"note": "open, Lee term-limited",
+"outcome": "NO",
+"correct": null
+},
+{
+"race_id": "GOV-TEXAS",
+"state": "Texas",
+"office": "governor",
+"seat": "regular",
+"p_market": 0.3637,
+"p_model": 0.3663,
+"verdict": "WATCH",
+"disagreement": 0.0026,
+"inc_party": "R",
+"inc_running": "elected",
+"note": "Abbott renominated",
+"outcome": "YES",
+"correct": null
+},
+{
+"race_id": "GOV-VERMONT",
+"state": "Vermont",
+"office": "governor",
+"seat": "regular",
+"p_market": 0.3091,
+"p_model": 0.9867,
+"verdict": "WATCH",
+"disagreement": 0.6776,
+"inc_party": "R",
+"inc_running": "elected",
+"note": "Scott renominated; 2-year term",
+"outcome": "NO",
 "correct": null
 },
 {
@@ -6384,6 +6227,531 @@
 "note": "open, Evers retiring",
 "outcome": "YES",
 "correct": null
+},
+{
+"race_id": "GOV-WYOMING",
+"state": "Wyoming",
+"office": "governor",
+"seat": "regular",
+"p_market": 0.0035,
+"p_model": 0.0457,
+"verdict": "CALL-NO",
+"disagreement": 0.0422,
+"inc_party": "R",
+"inc_running": "none",
+"note": "open, Gordon term-limited",
+"outcome": "NO",
+"correct": true
+},
+{
+"race_id": "SEN-ALABAMA",
+"state": "Alabama",
+"office": "senate",
+"seat": "class2",
+"p_market": 0.016,
+"p_model": 0.0069,
+"verdict": "CALL-NO",
+"disagreement": 0.0091,
+"inc_party": "R",
+"inc_running": "none",
+"note": "open, Tuberville running for governor",
+"outcome": "NO",
+"correct": true
+},
+{
+"race_id": "SEN-ALASKA",
+"state": "Alaska",
+"office": "senate",
+"seat": "class2",
+"p_market": null,
+"p_model": 0.2513,
+"verdict": "WATCH-1INST",
+"disagreement": null,
+"inc_party": "R",
+"inc_running": "elected",
+"note": "Sullivan vs Peltola (D); competitive",
+"outcome": "YES",
+"correct": null
+},
+{
+"race_id": "SEN-ARKANSAS",
+"state": "Arkansas",
+"office": "senate",
+"seat": "class2",
+"p_market": 0.0356,
+"p_model": 0.0019,
+"verdict": "CALL-NO",
+"disagreement": 0.0337,
+"inc_party": "R",
+"inc_running": "elected",
+"note": "Cotton renominated",
+"outcome": "NO",
+"correct": true
+},
+{
+"race_id": "SEN-COLORADO",
+"state": "Colorado",
+"office": "senate",
+"seat": "class2",
+"p_market": 0.9945,
+"p_model": 0.9994,
+"verdict": "CALL-YES",
+"disagreement": 0.0049,
+"inc_party": "D",
+"inc_running": "elected",
+"note": "Hickenlooper renominated",
+"outcome": "YES",
+"correct": true
+},
+{
+"race_id": "SEN-DELAWARE",
+"state": "Delaware",
+"office": "senate",
+"seat": "class2",
+"p_market": 0.9855,
+"p_model": 0.9999,
+"verdict": "CALL-YES",
+"disagreement": 0.0144,
+"inc_party": "D",
+"inc_running": "elected",
+"note": "Coons renominated",
+"outcome": "YES",
+"correct": true
+},
+{
+"race_id": "SEN-FLORIDA-SP",
+"state": "Florida",
+"office": "senate",
+"seat": "special",
+"p_market": 0.125,
+"p_model": 0.3492,
+"verdict": "WATCH",
+"disagreement": 0.2242,
+"inc_party": "R",
+"inc_running": "appointed",
+"note": "Moody appointed to Rubio seat, running in special",
+"outcome": "NO",
+"correct": null
+},
+{
+"race_id": "SEN-GEORGIA",
+"state": "Georgia",
+"office": "senate",
+"seat": "class2",
+"p_market": 0.9695,
+"p_model": 0.9413,
+"verdict": "WATCH",
+"disagreement": 0.0282,
+"inc_party": "D",
+"inc_running": "elected",
+"note": "Ossoff vs Collins (R)",
+"outcome": "YES",
+"correct": null
+},
+{
+"race_id": "SEN-IDAHO",
+"state": "Idaho",
+"office": "senate",
+"seat": "class2",
+"p_market": 0.0005,
+"p_model": 0.01,
+"verdict": "CALL-NO",
+"disagreement": 0.0095,
+"inc_party": "R",
+"inc_running": "elected",
+"note": "Risch; Dem nominee withdrew, independent main challenger",
+"outcome": "NO",
+"correct": true
+},
+{
+"race_id": "SEN-ILLINOIS",
+"state": "Illinois",
+"office": "senate",
+"seat": "class2",
+"p_market": 0.9925,
+"p_model": 0.9975,
+"verdict": "CALL-YES",
+"disagreement": 0.005,
+"inc_party": "D",
+"inc_running": "none",
+"note": "open, Durbin retiring",
+"outcome": "YES",
+"correct": true
+},
+{
+"race_id": "SEN-IOWA",
+"state": "Iowa",
+"office": "senate",
+"seat": "class2",
+"p_market": 0.4755,
+"p_model": 0.3979,
+"verdict": "WATCH",
+"disagreement": 0.0776,
+"inc_party": "R",
+"inc_running": "none",
+"note": "open, Ernst retiring; competitive",
+"outcome": "YES",
+"correct": null
+},
+{
+"race_id": "SEN-KANSAS",
+"state": "Kansas",
+"office": "senate",
+"seat": "class2",
+"p_market": 0.6089,
+"p_model": 0.1464,
+"verdict": "WATCH",
+"disagreement": 0.4625,
+"inc_party": "R",
+"inc_running": "elected",
+"note": "Marshall vs Hamilton (D); competitive",
+"outcome": "YES",
+"correct": null
+},
+{
+"race_id": "SEN-KENTUCKY",
+"state": "Kentucky",
+"office": "senate",
+"seat": "class2",
+"p_market": 0.035,
+"p_model": 0.0069,
+"verdict": "CALL-NO",
+"disagreement": 0.0281,
+"inc_party": "R",
+"inc_running": "none",
+"note": "open, McConnell retiring",
+"outcome": "NO",
+"correct": true
+},
+{
+"race_id": "SEN-LOUISIANA",
+"state": "Louisiana",
+"office": "senate",
+"seat": "class2",
+"p_market": 0.125,
+"p_model": 0.084,
+"verdict": "WATCH",
+"disagreement": 0.041,
+"inc_party": "R",
+"inc_running": "none",
+"note": "Cassidy lost renomination; Letlow (R) nominee",
+"outcome": "NO",
+"correct": null
+},
+{
+"race_id": "SEN-MAINE",
+"state": "Maine",
+"office": "senate",
+"seat": "class2",
+"p_market": 0.7286,
+"p_model": 0.9696,
+"verdict": "WATCH",
+"disagreement": 0.241,
+"inc_party": "R",
+"inc_running": "elected",
+"note": "Collins vs Jackson (D); only R seat in Harris state",
+"outcome": "YES",
+"correct": null
+},
+{
+"race_id": "SEN-MASSACHUSETT",
+"state": "Massachusetts",
+"office": "senate",
+"seat": "class2",
+"p_market": 0.9935,
+"p_model": 1.0,
+"verdict": "CALL-YES",
+"disagreement": 0.0065,
+"inc_party": "D",
+"inc_running": "elected",
+"note": "Markey renominated",
+"outcome": "YES",
+"correct": true
+},
+{
+"race_id": "SEN-MICHIGAN",
+"state": "Michigan",
+"office": "senate",
+"seat": "class2",
+"p_market": 0.797,
+"p_model": 0.8931,
+"verdict": "WATCH",
+"disagreement": 0.0961,
+"inc_party": "D",
+"inc_running": "none",
+"note": "open, Peters retiring; most competitive D-held",
+"outcome": "YES",
+"correct": null
+},
+{
+"race_id": "SEN-MINNESOTA",
+"state": "Minnesota",
+"office": "senate",
+"seat": "class2",
+"p_market": 0.9356,
+"p_model": 0.9748,
+"verdict": "WATCH",
+"disagreement": 0.0392,
+"inc_party": "D",
+"inc_running": "none",
+"note": "open, Smith retiring",
+"outcome": "YES",
+"correct": null
+},
+{
+"race_id": "SEN-MISSISSIPPI",
+"state": "Mississippi",
+"office": "senate",
+"seat": "class2",
+"p_market": 0.135,
+"p_model": 0.0276,
+"verdict": "WATCH",
+"disagreement": 0.1074,
+"inc_party": "R",
+"inc_running": "elected",
+"note": "Hyde-Smith; somewhat competitive",
+"outcome": "YES",
+"correct": null
+},
+{
+"race_id": "SEN-MONTANA",
+"state": "Montana",
+"office": "senate",
+"seat": "class2",
+"p_market": 0.0016,
+"p_model": 0.1332,
+"verdict": "WATCH",
+"disagreement": 0.1316,
+"inc_party": "R",
+"inc_running": "none",
+"note": "open, Daines retiring",
+"outcome": "NO",
+"correct": null
+},
+{
+"race_id": "SEN-NEBRASKA",
+"state": "Nebraska",
+"office": "senate",
+"seat": "class2",
+"p_market": 0.0007,
+"p_model": 0.01,
+"verdict": "CALL-NO",
+"disagreement": 0.0093,
+"inc_party": "R",
+"inc_running": "elected",
+"note": "Ricketts vs Osborn (I); Dems endorsed Osborn, no Dem nominee",
+"outcome": "NO",
+"correct": true
+},
+{
+"race_id": "SEN-NEWHAMPSHIRE",
+"state": "New Hampshire",
+"office": "senate",
+"seat": "class2",
+"p_market": 0.945,
+"p_model": 0.9623,
+"verdict": "WATCH",
+"disagreement": 0.0173,
+"inc_party": "D",
+"inc_running": "none",
+"note": "open, Shaheen retiring; competitive",
+"outcome": "YES",
+"correct": null
+},
+{
+"race_id": "SEN-NEWJERSEY",
+"state": "New Jersey",
+"office": "senate",
+"seat": "class2",
+"p_market": null,
+"p_model": 0.9953,
+"verdict": "WATCH-1INST",
+"disagreement": null,
+"inc_party": "D",
+"inc_running": "elected",
+"note": "Booker renominated",
+"outcome": "YES",
+"correct": null
+},
+{
+"race_id": "SEN-NEWMEXICO",
+"state": "New Mexico",
+"office": "senate",
+"seat": "class2",
+"p_market": 0.995,
+"p_model": 0.9955,
+"verdict": "CALL-YES",
+"disagreement": 0.0005,
+"inc_party": "D",
+"inc_running": "elected",
+"note": "Lujan renominated",
+"outcome": "YES",
+"correct": true
+},
+{
+"race_id": "SEN-NORTHCAROLIN",
+"state": "North Carolina",
+"office": "senate",
+"seat": "class2",
+"p_market": 0.9795,
+"p_model": 0.8447,
+"verdict": "WATCH",
+"disagreement": 0.1348,
+"inc_party": "R",
+"inc_running": "none",
+"note": "open, Tillis retiring; Cooper (D) favored",
+"outcome": "YES",
+"correct": null
+},
+{
+"race_id": "SEN-OHIO-SP",
+"state": "Ohio",
+"office": "senate",
+"seat": "special",
+"p_market": 0.725,
+"p_model": 0.4421,
+"verdict": "WATCH",
+"disagreement": 0.2829,
+"inc_party": "R",
+"inc_running": "appointed",
+"note": "Husted appointed to Vance seat vs Brown (D)",
+"outcome": "YES",
+"correct": null
+},
+{
+"race_id": "SEN-OKLAHOMA",
+"state": "Oklahoma",
+"office": "senate",
+"seat": "class2",
+"p_market": 0.0095,
+"p_model": 0.0016,
+"verdict": "CALL-NO",
+"disagreement": 0.0079,
+"inc_party": "R",
+"inc_running": "none",
+"note": "open; interim appointee barred from running; Hern (R) vs Thomas (D)",
+"outcome": "NO",
+"correct": true
+},
+{
+"race_id": "SEN-OREGON",
+"state": "Oregon",
+"office": "senate",
+"seat": "class2",
+"p_market": 0.989,
+"p_model": 0.9999,
+"verdict": "CALL-YES",
+"disagreement": 0.0109,
+"inc_party": "D",
+"inc_running": "elected",
+"note": "Merkley renominated",
+"outcome": "YES",
+"correct": true
+},
+{
+"race_id": "SEN-RHODEISLAND",
+"state": "Rhode Island",
+"office": "senate",
+"seat": "class2",
+"p_market": 0.9925,
+"p_model": 0.9998,
+"verdict": "CALL-YES",
+"disagreement": 0.0073,
+"inc_party": "D",
+"inc_running": "elected",
+"note": "Reed; solid D",
+"outcome": "YES",
+"correct": true
+},
+{
+"race_id": "SEN-SOUTHCAROLIN",
+"state": "South Carolina",
+"office": "senate",
+"seat": "class2",
+"p_market": 0.3119,
+"p_model": 0.159,
+"verdict": "WATCH",
+"disagreement": 0.1529,
+"inc_party": "R",
+"inc_running": "appointed",
+"note": "Darline Graham (R) appointed after Lindsey Graham died 2026-07-11; running vs Andrews (D)",
+"outcome": "YES",
+"correct": null
+},
+{
+"race_id": "SEN-SOUTHDAKOTA",
+"state": "South Dakota",
+"office": "senate",
+"seat": "class2",
+"p_market": 0.0005,
+"p_model": 0.01,
+"verdict": "CALL-NO",
+"disagreement": 0.0095,
+"inc_party": "R",
+"inc_running": "elected",
+"note": "Rounds; Dem nominee withdrew, independent main challenger",
+"outcome": "NO",
+"correct": true
+},
+{
+"race_id": "SEN-TENNESSEE",
+"state": "Tennessee",
+"office": "senate",
+"seat": "class2",
+"p_market": 0.0185,
+"p_model": 0.0027,
+"verdict": "CALL-NO",
+"disagreement": 0.0158,
+"inc_party": "R",
+"inc_running": "elected",
+"note": "Hagerty; solid R",
+"outcome": "NO",
+"correct": true
+},
+{
+"race_id": "SEN-TEXAS",
+"state": "Texas",
+"office": "senate",
+"seat": "class2",
+"p_market": 0.755,
+"p_model": 0.3736,
+"verdict": "WATCH",
+"disagreement": 0.3814,
+"inc_party": "R",
+"inc_running": "none",
+"note": "Cornyn lost renomination; Paxton (R) vs Talarico (D)",
+"outcome": "YES",
+"correct": null
+},
+{
+"race_id": "SEN-VIRGINIA",
+"state": "Virginia",
+"office": "senate",
+"seat": "class2",
+"p_market": 0.992,
+"p_model": 0.9951,
+"verdict": "CALL-YES",
+"disagreement": 0.0031,
+"inc_party": "D",
+"inc_running": "elected",
+"note": "Warner; solid D",
+"outcome": "YES",
+"correct": true
+},
+{
+"race_id": "SEN-WESTVIRGINIA",
+"state": "West Virginia",
+"office": "senate",
+"seat": "class2",
+"p_market": 0.014,
+"p_model": 0.0,
+"verdict": "CALL-NO",
+"disagreement": 0.014,
+"inc_party": "R",
+"inc_running": "elected",
+"note": "Capito; solid R",
+"outcome": "NO",
+"correct": true
 },
 {
 "race_id": "SEN-WYOMING",
@@ -6650,31 +7018,39 @@
 ],
 "questions": [
 {
-"q": "LF under 30 seats",
-"p2": 1.0,
-"p3": null,
-"verdict": "WATCH-NOPOLL",
-"outcome": "YES",
-"correct": null
-},
-{
-"q": "Winner (largest) in {AITC, BJP}",
-"p2": 1.0,
-"p3": 1.0,
-"verdict": "CALL-YES",
-"outcome": "YES",
-"correct": true
-},
-{
-"q": "INC is largest",
-"p2": 0.0,
-"p3": null,
-"verdict": "WATCH-NOPOLL",
+"q": "AITC wins majority",
+"p2": 0.76,
+"p3": 0.77,
+"verdict": "WATCH",
 "outcome": "NO",
 "correct": null
 },
 {
-"q": "INC wins majority",
+"q": "AITC is largest",
+"p2": 0.8,
+"p3": 0.8,
+"verdict": "WATCH",
+"outcome": "NO",
+"correct": null
+},
+{
+"q": "BJP wins majority",
+"p2": 0.16,
+"p3": 0.19,
+"verdict": "WATCH",
+"outcome": "YES",
+"correct": null
+},
+{
+"q": "BJP is largest",
+"p2": 0.2,
+"p3": 0.2,
+"verdict": "WATCH",
+"outcome": "YES",
+"correct": null
+},
+{
+"q": "LF wins majority",
 "p2": 0.0,
 "p3": null,
 "verdict": "WATCH-NOPOLL",
@@ -6690,7 +7066,31 @@
 "correct": null
 },
 {
-"q": "INC under 30 seats",
+"q": "INC wins majority",
+"p2": 0.0,
+"p3": null,
+"verdict": "WATCH-NOPOLL",
+"outcome": "NO",
+"correct": null
+},
+{
+"q": "INC is largest",
+"p2": 0.0,
+"p3": null,
+"verdict": "WATCH-NOPOLL",
+"outcome": "NO",
+"correct": null
+},
+{
+"q": "Winner (largest) in {AITC, BJP}",
+"p2": 1.0,
+"p3": 1.0,
+"verdict": "CALL-YES",
+"outcome": "YES",
+"correct": true
+},
+{
+"q": "LF under 30 seats",
 "p2": 1.0,
 "p3": null,
 "verdict": "WATCH-NOPOLL",
@@ -6698,43 +7098,11 @@
 "correct": null
 },
 {
-"q": "BJP is largest",
-"p2": 0.2,
-"p3": 0.2,
-"verdict": "WATCH",
-"outcome": "YES",
-"correct": null
-},
-{
-"q": "BJP wins majority",
-"p2": 0.16,
-"p3": 0.19,
-"verdict": "WATCH",
-"outcome": "YES",
-"correct": null
-},
-{
-"q": "AITC is largest",
-"p2": 0.8,
-"p3": 0.8,
-"verdict": "WATCH",
-"outcome": "NO",
-"correct": null
-},
-{
-"q": "AITC wins majority",
-"p2": 0.76,
-"p3": 0.77,
-"verdict": "WATCH",
-"outcome": "NO",
-"correct": null
-},
-{
-"q": "LF wins majority",
-"p2": 0.0,
+"q": "INC under 30 seats",
+"p2": 1.0,
 "p3": null,
 "verdict": "WATCH-NOPOLL",
-"outcome": "NO",
+"outcome": "YES",
 "correct": null
 }
 ],

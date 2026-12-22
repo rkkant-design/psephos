@@ -1,3 +1,3 @@
 state,window_days,beneficiary,net,gross,signal,label,n_events,flows
-PB,180,BJP,30,48,0.625,strong,11,"{""AAP"": -40, ""BJP"": 30, ""INC"": 5, ""SAD"": 5}"
+PB,180,BJP,30,63,0.476,moderate,14,"{""AAP"": -55, ""BJP"": 30, ""INC"": 10, ""SAD"": 15}"
 UP,180,NDA,15,23,0.652,strong,5,"{""BSP"": -4, ""INDIA"": -11, ""NDA"": 15}"

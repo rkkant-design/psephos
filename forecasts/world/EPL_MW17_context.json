@@ -1,0 +1,69 @@
+{
+ "matchweek": 17,
+ "built_utc": "2026-12-22T04:48:53+00:00",
+ "market": {
+  "source": "oddschecker.com PL coupon best-price 1X2 (all 10 fixtures)",
+  "source_url": "https://www.oddschecker.com/football/english/premier-league",
+  "fetched_utc": "2026-12-22T04:48:53+00:00",
+  "odds_date": "2026-12-22",
+  "odds_format": "fractional",
+  "note": "Best available price per outcome from the oddschecker PL Match Result coupon, read in the built-in browser 2026-12-22, 4-5 days before kickoff. All 10 MW17 fixtures present (single source); kickoff times cross-checked against the feed.",
+  "odds": {
+   "EPL2627-M161": {
+    "home": "13/10",
+    "draw": "5/2",
+    "away": "11/5"
+   },
+   "EPL2627-M164": {
+    "home": "7/8",
+    "draw": "5/2",
+    "away": "7/2"
+   },
+   "EPL2627-M165": {
+    "home": "31/10",
+    "draw": "11/4",
+    "away": "13/14"
+   },
+   "EPL2627-M167": {
+    "home": "18/5",
+    "draw": "16/5",
+    "away": "8/11"
+   },
+   "EPL2627-M170": {
+    "home": "6/5",
+    "draw": "13/5",
+    "away": "11/5"
+   },
+   "EPL2627-M166": {
+    "home": "5/1",
+    "draw": "18/5",
+    "away": "8/15"
+   },
+   "EPL2627-M169": {
+    "home": "29/10",
+    "draw": "3/1",
+    "away": "7/8"
+   },
+   "EPL2627-M162": {
+    "home": "39/10",
+    "draw": "17/5",
+    "away": "4/6"
+   },
+   "EPL2627-M168": {
+    "home": "15/13",
+    "draw": "11/4",
+    "away": "9/4"
+   },
+   "EPL2627-M163": {
+    "home": "25/4",
+    "draw": "19/5",
+    "away": "5/11"
+   }
+  }
+ },
+ "midweek_matches": {
+  "source": "ESPN public scoreboard API queried per date 22-28 Dec 2026 (eng.league_cup, eng.fa, uefa.champions, uefa.europa, uefa.europa.conf), fetched 2026-12-22: zero cup or European fixtures in the window. MW16's last match (Chelsea v Aston Villa, 21 Dec) is 5+ days before every MW17 kickoff, so nobody is flagged.",
+  "fetched_utc": "2026-12-22T04:48:53+00:00",
+  "matches": []
+ }
+}

@@ -1,11 +1,11 @@
 {
  "forecast_id": "EPL2027",
- "checked_at_utc": "2026-12-15T08:15:13+00:00",
+ "checked_at_utc": "2026-12-22T04:50:32+00:00",
  "min_reachable": 2,
  "questions": [
   {
    "q": "Man City win the title",
-   "reachable": 4,
+   "reachable": 5,
    "grounded": true,
    "sources": [
     {
@@ -14,12 +14,17 @@
      "status": 200
     },
     {
-     "url": "https://www.timeslive.co.za/sport/2026-12-13-man-citys-title-hopes-take-another-hit-in-chaotic-chelsea-draw/",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/se121880/2026-2027/spiele-und-ergebnisse",
      "class": "ok",
      "status": 200
     },
     {
-     "url": "https://www.thescore.com/news/3682824/man-citys-appeal-against-financial-breaches-to-begin-dec-14",
+     "url": "https://www.skysports.com/football/news/13625888/man-city-2-1-hull-enzo-maresca-says-he-was-shaking-after-gianluigi-donnarumma-error",
+     "class": "ok",
+     "status": 200
+    },
+    {
+     "url": "https://www.skysports.com/football/news/13626611/man-city-charges-appeal-hearing-concludes-as-club-awaits-decision-over-premier-league-rule-breaches",
      "class": "ok",
      "status": 200
     },
@@ -32,7 +37,7 @@
   },
   {
    "q": "Arsenal win the title",
-   "reachable": 4,
+   "reachable": 6,
    "grounded": true,
    "sources": [
     {
@@ -41,12 +46,22 @@
      "status": 200
     },
     {
-     "url": "https://www.aljazeera.com/sports/2026/12/13/arsenal-end-winless-run-to-take-charge-at-the-top-of-premier-league",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/se121880/2026-2027/spiele-und-ergebnisse",
      "class": "ok",
      "status": 200
     },
     {
-     "url": "https://www.timeslive.co.za/sport/2026-12-13-man-citys-title-hopes-take-another-hit-in-chaotic-chelsea-draw/",
+     "url": "https://www.justarsenal.com/match-report-arsenal-survive-manchester-united-scare-to-move-six-points-clear/428122",
+     "class": "ok",
+     "status": 200
+    },
+    {
+     "url": "https://thefalse9.com/2026/12/arsenal-news-today-21-december-2026.html",
+     "class": "ok",
+     "status": 200
+    },
+    {
+     "url": "https://www.skysports.com/football/news/13626611/man-city-charges-appeal-hearing-concludes-as-club-awaits-decision-over-premier-league-rule-breaches",
      "class": "ok",
      "status": 200
     },
@@ -59,7 +74,7 @@
   },
   {
    "q": "Winner in {Man City, Arsenal}",
-   "reachable": 3,
+   "reachable": 4,
    "grounded": true,
    "sources": [
     {
@@ -68,12 +83,17 @@
      "status": 200
     },
     {
-     "url": "https://www.aljazeera.com/sports/2026/12/13/arsenal-end-winless-run-to-take-charge-at-the-top-of-premier-league",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/se121880/2026-2027/spiele-und-ergebnisse",
      "class": "ok",
      "status": 200
     },
     {
-     "url": "https://www.thescore.com/news/3682824/man-citys-appeal-against-financial-breaches-to-begin-dec-14",
+     "url": "https://www.skysports.com/football/news/13626611/man-city-charges-appeal-hearing-concludes-as-club-awaits-decision-over-premier-league-rule-breaches",
+     "class": "ok",
+     "status": 200
+    },
+    {
+     "url": "https://www.espn.com/soccer/report/_/gameId/401878739",
      "class": "ok",
      "status": 200
     }
@@ -81,7 +101,7 @@
   },
   {
    "q": "Liverpool win the title",
-   "reachable": 3,
+   "reachable": 5,
    "grounded": true,
    "sources": [
     {
@@ -90,7 +110,17 @@
      "status": 200
     },
     {
-     "url": "https://www.thescore.com/news/3682044/iraola-defends-slumping-liverpool-after-leeds-draw",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/se121880/2026-2027/spiele-und-ergebnisse",
+     "class": "ok",
+     "status": 200
+    },
+    {
+     "url": "https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace",
+     "class": "ok",
+     "status": 200
+    },
+    {
+     "url": "https://www.skysports.com/football/news/13626611/man-city-charges-appeal-hearing-concludes-as-club-awaits-decision-over-premier-league-rule-breaches",
      "class": "ok",
      "status": 200
     },
@@ -103,7 +133,7 @@
   },
   {
    "q": "Winner from current top 5",
-   "reachable": 3,
+   "reachable": 4,
    "grounded": true,
    "sources": [
     {
@@ -112,12 +142,17 @@
      "status": 200
     },
     {
-     "url": "https://www.vavel.com/en/football/2026/12/13/premier-league/1283713-hurzeler-happy-with-no-more-december-questions.html",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/se121880/2026-2027/spiele-und-ergebnisse",
      "class": "ok",
      "status": 200
     },
     {
-     "url": "https://www.thescore.com/news/3682044/iraola-defends-slumping-liverpool-after-leeds-draw",
+     "url": "https://www.espn.com/soccer/report/_/gameId/401878739",
+     "class": "ok",
+     "status": 200
+    },
+    {
+     "url": "https://www.skysports.com/football/news/13626611/man-city-charges-appeal-hearing-concludes-as-club-awaits-decision-over-premier-league-rule-breaches",
      "class": "ok",
      "status": 200
     }
