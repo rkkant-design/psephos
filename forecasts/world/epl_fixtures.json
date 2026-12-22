@@ -1,6 +1,6 @@
 {
  "source": "https://fixturedownload.com/feed/json/epl-2026",
- "fetched_utc": "2026-12-22T04:48:55+00:00",
+ "fetched_utc": "2026-12-22T13:04:53+00:00",
  "fixtures": [
   {
    "MatchNumber": 1,
@@ -1870,9 +1870,9 @@
    "HomeTeam": "Brighton",
    "AwayTeam": "Ipswich",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 4,
+   "AwayTeamScore": 0,
+   "Winner": "Brighton"
   },
   {
    "MatchNumber": 159,
@@ -1882,9 +1882,9 @@
    "HomeTeam": "Nott'm Forest",
    "AwayTeam": "Everton",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 2,
+   "AwayTeamScore": 1,
+   "Winner": "Nott'm Forest"
   },
   {
    "MatchNumber": 160,
@@ -1894,9 +1894,9 @@
    "HomeTeam": "Sunderland",
    "AwayTeam": "Crystal Palace",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 2,
+   "AwayTeamScore": 2,
+   "Winner": "Draw"
   },
   {
    "MatchNumber": 152,
@@ -1906,9 +1906,9 @@
    "HomeTeam": "Arsenal",
    "AwayTeam": "Man Utd",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 3,
+   "AwayTeamScore": 2,
+   "Winner": "Arsenal"
   },
   {
    "MatchNumber": 155,
@@ -1918,9 +1918,9 @@
    "HomeTeam": "Chelsea",
    "AwayTeam": "Aston Villa",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 0,
+   "AwayTeamScore": 2,
+   "Winner": "Aston Villa"
   },
   {
    "MatchNumber": 161,
