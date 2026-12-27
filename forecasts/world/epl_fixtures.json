@@ -1,6 +1,6 @@
 {
  "source": "https://fixturedownload.com/feed/json/epl-2026",
- "fetched_utc": "2026-12-22T13:04:53+00:00",
+ "fetched_utc": "2026-12-27T12:15:15+00:00",
  "fixtures": [
   {
    "MatchNumber": 1,
@@ -1930,9 +1930,9 @@
    "HomeTeam": "Aston Villa",
    "AwayTeam": "Leeds",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 2,
+   "AwayTeamScore": 0,
+   "Winner": "Aston Villa"
   },
   {
    "MatchNumber": 164,
@@ -1942,9 +1942,9 @@
    "HomeTeam": "Everton",
    "AwayTeam": "Sunderland",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 0,
+   "AwayTeamScore": 2,
+   "Winner": "Sunderland"
   },
   {
    "MatchNumber": 165,
@@ -1954,9 +1954,9 @@
    "HomeTeam": "Fulham",
    "AwayTeam": "Brighton",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 0,
+   "AwayTeamScore": 4,
+   "Winner": "Brighton"
   },
   {
    "MatchNumber": 167,
@@ -1966,9 +1966,9 @@
    "HomeTeam": "Ipswich",
    "AwayTeam": "Brentford",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 0,
+   "AwayTeamScore": 0,
+   "Winner": "Draw"
   },
   {
    "MatchNumber": 170,
@@ -1978,9 +1978,9 @@
    "HomeTeam": "Spurs",
    "AwayTeam": "Bournemouth",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 1,
+   "AwayTeamScore": 0,
+   "Winner": "Spurs"
   },
   {
    "MatchNumber": 166,
@@ -1990,9 +1990,9 @@
    "HomeTeam": "Hull",
    "AwayTeam": "Liverpool",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 1,
+   "AwayTeamScore": 1,
+   "Winner": "Draw"
   },
   {
    "MatchNumber": 169,
@@ -2002,9 +2002,9 @@
    "HomeTeam": "Newcastle",
    "AwayTeam": "Man City",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 1,
+   "AwayTeamScore": 2,
+   "Winner": "Man City"
   },
   {
    "MatchNumber": 162,
@@ -2763,12 +2763,24 @@
    "Winner": ""
   },
   {
-   "MatchNumber": 231,
+   "MatchNumber": 237,
    "RoundNumber": 24,
-   "DateUtc": "2027-02-06 15:00:00Z",
-   "Location": "Emirates Stadium",
-   "HomeTeam": "Arsenal",
-   "AwayTeam": "Liverpool",
+   "DateUtc": "2027-02-05 20:00:00Z",
+   "Location": "Elland Road",
+   "HomeTeam": "Leeds",
+   "AwayTeam": "Bournemouth",
+   "Group": null,
+   "HomeTeamScore": null,
+   "AwayTeamScore": null,
+   "Winner": ""
+  },
+  {
+   "MatchNumber": 236,
+   "RoundNumber": 24,
+   "DateUtc": "2027-02-06 12:30:00Z",
+   "Location": "Portman Road",
+   "HomeTeam": "Ipswich",
+   "AwayTeam": "Spurs",
    "Group": null,
    "HomeTeamScore": null,
    "AwayTeamScore": null,
@@ -2799,66 +2811,6 @@
    "Winner": ""
   },
   {
-   "MatchNumber": 234,
-   "RoundNumber": 24,
-   "DateUtc": "2027-02-06 15:00:00Z",
-   "Location": "Hill Dickinson Stadium",
-   "HomeTeam": "Everton",
-   "AwayTeam": "Newcastle",
-   "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
-  },
-  {
-   "MatchNumber": 235,
-   "RoundNumber": 24,
-   "DateUtc": "2027-02-06 15:00:00Z",
-   "Location": "Craven Cottage",
-   "HomeTeam": "Fulham",
-   "AwayTeam": "Man City",
-   "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
-  },
-  {
-   "MatchNumber": 236,
-   "RoundNumber": 24,
-   "DateUtc": "2027-02-06 15:00:00Z",
-   "Location": "Portman Road",
-   "HomeTeam": "Ipswich",
-   "AwayTeam": "Spurs",
-   "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
-  },
-  {
-   "MatchNumber": 237,
-   "RoundNumber": 24,
-   "DateUtc": "2027-02-06 15:00:00Z",
-   "Location": "Elland Road",
-   "HomeTeam": "Leeds",
-   "AwayTeam": "Bournemouth",
-   "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
-  },
-  {
-   "MatchNumber": 238,
-   "RoundNumber": 24,
-   "DateUtc": "2027-02-06 15:00:00Z",
-   "Location": "Old Trafford",
-   "HomeTeam": "Man Utd",
-   "AwayTeam": "Chelsea",
-   "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
-  },
-  {
    "MatchNumber": 239,
    "RoundNumber": 24,
    "DateUtc": "2027-02-06 15:00:00Z",
@@ -2883,9 +2835,57 @@
    "Winner": ""
   },
   {
+   "MatchNumber": 238,
+   "RoundNumber": 24,
+   "DateUtc": "2027-02-06 17:30:00Z",
+   "Location": "Old Trafford",
+   "HomeTeam": "Man Utd",
+   "AwayTeam": "Chelsea",
+   "Group": null,
+   "HomeTeamScore": null,
+   "AwayTeamScore": null,
+   "Winner": ""
+  },
+  {
+   "MatchNumber": 234,
+   "RoundNumber": 24,
+   "DateUtc": "2027-02-07 14:00:00Z",
+   "Location": "Hill Dickinson Stadium",
+   "HomeTeam": "Everton",
+   "AwayTeam": "Newcastle",
+   "Group": null,
+   "HomeTeamScore": null,
+   "AwayTeamScore": null,
+   "Winner": ""
+  },
+  {
+   "MatchNumber": 235,
+   "RoundNumber": 24,
+   "DateUtc": "2027-02-07 14:00:00Z",
+   "Location": "Craven Cottage",
+   "HomeTeam": "Fulham",
+   "AwayTeam": "Man City",
+   "Group": null,
+   "HomeTeamScore": null,
+   "AwayTeamScore": null,
+   "Winner": ""
+  },
+  {
+   "MatchNumber": 231,
+   "RoundNumber": 24,
+   "DateUtc": "2027-02-07 16:30:00Z",
+   "Location": "Emirates Stadium",
+   "HomeTeam": "Arsenal",
+   "AwayTeam": "Liverpool",
+   "Group": null,
+   "HomeTeamScore": null,
+   "AwayTeamScore": null,
+   "Winner": ""
+  },
+  {
    "MatchNumber": 241,
    "RoundNumber": 25,
-   "DateUtc": "2027-02-10 20:00:00Z",
+   "DateUtc": "2027-02-09 19:30:00Z",
    "Location": "Villa Park",
    "HomeTeam": "Aston Villa",
    "AwayTeam": "Bournemouth",
@@ -2895,21 +2895,9 @@
    "Winner": ""
   },
   {
-   "MatchNumber": 242,
-   "RoundNumber": 25,
-   "DateUtc": "2027-02-10 20:00:00Z",
-   "Location": "Coventry Building Society Arena",
-   "HomeTeam": "Coventry",
-   "AwayTeam": "Liverpool",
-   "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
-  },
-  {
    "MatchNumber": 243,
    "RoundNumber": 25,
-   "DateUtc": "2027-02-10 20:00:00Z",
+   "DateUtc": "2027-02-09 19:30:00Z",
    "Location": "Selhurst Park",
    "HomeTeam": "Crystal Palace",
    "AwayTeam": "Brentford",
@@ -2919,9 +2907,45 @@
    "Winner": ""
   },
   {
+   "MatchNumber": 246,
+   "RoundNumber": 25,
+   "DateUtc": "2027-02-09 19:30:00Z",
+   "Location": "MKM Stadium",
+   "HomeTeam": "Hull",
+   "AwayTeam": "Sunderland",
+   "Group": null,
+   "HomeTeamScore": null,
+   "AwayTeamScore": null,
+   "Winner": ""
+  },
+  {
+   "MatchNumber": 248,
+   "RoundNumber": 25,
+   "DateUtc": "2027-02-09 20:15:00Z",
+   "Location": "Old Trafford",
+   "HomeTeam": "Man Utd",
+   "AwayTeam": "Brighton",
+   "Group": null,
+   "HomeTeamScore": null,
+   "AwayTeamScore": null,
+   "Winner": ""
+  },
+  {
+   "MatchNumber": 242,
+   "RoundNumber": 25,
+   "DateUtc": "2027-02-10 19:30:00Z",
+   "Location": "Coventry Building Society Arena",
+   "HomeTeam": "Coventry",
+   "AwayTeam": "Liverpool",
+   "Group": null,
+   "HomeTeamScore": null,
+   "AwayTeamScore": null,
+   "Winner": ""
+  },
+  {
    "MatchNumber": 244,
    "RoundNumber": 25,
-   "DateUtc": "2027-02-10 20:00:00Z",
+   "DateUtc": "2027-02-10 19:30:00Z",
    "Location": "Hill Dickinson Stadium",
    "HomeTeam": "Everton",
    "AwayTeam": "Leeds",
@@ -2933,7 +2957,7 @@
   {
    "MatchNumber": 245,
    "RoundNumber": 25,
-   "DateUtc": "2027-02-10 20:00:00Z",
+   "DateUtc": "2027-02-10 19:30:00Z",
    "Location": "Craven Cottage",
    "HomeTeam": "Fulham",
    "AwayTeam": "Nott'm Forest",
@@ -2943,45 +2967,9 @@
    "Winner": ""
   },
   {
-   "MatchNumber": 246,
-   "RoundNumber": 25,
-   "DateUtc": "2027-02-10 20:00:00Z",
-   "Location": "MKM Stadium",
-   "HomeTeam": "Hull",
-   "AwayTeam": "Sunderland",
-   "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
-  },
-  {
-   "MatchNumber": 247,
-   "RoundNumber": 25,
-   "DateUtc": "2027-02-10 20:00:00Z",
-   "Location": "Portman Road",
-   "HomeTeam": "Ipswich",
-   "AwayTeam": "Arsenal",
-   "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
-  },
-  {
-   "MatchNumber": 248,
-   "RoundNumber": 25,
-   "DateUtc": "2027-02-10 20:00:00Z",
-   "Location": "Old Trafford",
-   "HomeTeam": "Man Utd",
-   "AwayTeam": "Brighton",
-   "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
-  },
-  {
    "MatchNumber": 249,
    "RoundNumber": 25,
-   "DateUtc": "2027-02-10 20:00:00Z",
+   "DateUtc": "2027-02-10 19:30:00Z",
    "Location": "St. James' Park",
    "HomeTeam": "Newcastle",
    "AwayTeam": "Chelsea",
@@ -2993,10 +2981,34 @@
   {
    "MatchNumber": 250,
    "RoundNumber": 25,
-   "DateUtc": "2027-02-10 20:00:00Z",
+   "DateUtc": "2027-02-10 20:15:00Z",
    "Location": "Tottenham Hotspur Stadium",
    "HomeTeam": "Spurs",
    "AwayTeam": "Man City",
+   "Group": null,
+   "HomeTeamScore": null,
+   "AwayTeamScore": null,
+   "Winner": ""
+  },
+  {
+   "MatchNumber": 247,
+   "RoundNumber": 25,
+   "DateUtc": "2027-02-11 20:00:00Z",
+   "Location": "Portman Road",
+   "HomeTeam": "Ipswich",
+   "AwayTeam": "Arsenal",
+   "Group": null,
+   "HomeTeamScore": null,
+   "AwayTeamScore": null,
+   "Winner": ""
+  },
+  {
+   "MatchNumber": 252,
+   "RoundNumber": 26,
+   "DateUtc": "2027-02-20 12:30:00Z",
+   "Location": "Emirates Stadium",
+   "HomeTeam": "Arsenal",
+   "AwayTeam": "Fulham",
    "Group": null,
    "HomeTeamScore": null,
    "AwayTeamScore": null,
@@ -3015,36 +3027,12 @@
    "Winner": ""
   },
   {
-   "MatchNumber": 252,
-   "RoundNumber": 26,
-   "DateUtc": "2027-02-20 15:00:00Z",
-   "Location": "Emirates Stadium",
-   "HomeTeam": "Arsenal",
-   "AwayTeam": "Fulham",
-   "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
-  },
-  {
    "MatchNumber": 253,
    "RoundNumber": 26,
    "DateUtc": "2027-02-20 15:00:00Z",
    "Location": "Gtech Community Stadium",
    "HomeTeam": "Brentford",
    "AwayTeam": "Coventry",
-   "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
-  },
-  {
-   "MatchNumber": 254,
-   "RoundNumber": 26,
-   "DateUtc": "2027-02-20 15:00:00Z",
-   "Location": "American Express Stadium",
-   "HomeTeam": "Brighton",
-   "AwayTeam": "Spurs",
    "Group": null,
    "HomeTeamScore": null,
    "AwayTeamScore": null,
@@ -3075,42 +3063,6 @@
    "Winner": ""
   },
   {
-   "MatchNumber": 257,
-   "RoundNumber": 26,
-   "DateUtc": "2027-02-20 15:00:00Z",
-   "Location": "Anfield",
-   "HomeTeam": "Liverpool",
-   "AwayTeam": "Hull",
-   "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
-  },
-  {
-   "MatchNumber": 258,
-   "RoundNumber": 26,
-   "DateUtc": "2027-02-20 15:00:00Z",
-   "Location": "Etihad Stadium",
-   "HomeTeam": "Man City",
-   "AwayTeam": "Newcastle",
-   "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
-  },
-  {
-   "MatchNumber": 259,
-   "RoundNumber": 26,
-   "DateUtc": "2027-02-20 15:00:00Z",
-   "Location": "The City Ground",
-   "HomeTeam": "Nott'm Forest",
-   "AwayTeam": "Man Utd",
-   "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
-  },
-  {
    "MatchNumber": 260,
    "RoundNumber": 26,
    "DateUtc": "2027-02-20 15:00:00Z",
@@ -3123,12 +3075,72 @@
    "Winner": ""
   },
   {
-   "MatchNumber": 261,
+   "MatchNumber": 258,
+   "RoundNumber": 26,
+   "DateUtc": "2027-02-20 17:30:00Z",
+   "Location": "Etihad Stadium",
+   "HomeTeam": "Man City",
+   "AwayTeam": "Newcastle",
+   "Group": null,
+   "HomeTeamScore": null,
+   "AwayTeamScore": null,
+   "Winner": ""
+  },
+  {
+   "MatchNumber": 257,
+   "RoundNumber": 26,
+   "DateUtc": "2027-02-21 14:00:00Z",
+   "Location": "Anfield",
+   "HomeTeam": "Liverpool",
+   "AwayTeam": "Hull",
+   "Group": null,
+   "HomeTeamScore": null,
+   "AwayTeamScore": null,
+   "Winner": ""
+  },
+  {
+   "MatchNumber": 259,
+   "RoundNumber": 26,
+   "DateUtc": "2027-02-21 16:30:00Z",
+   "Location": "The City Ground",
+   "HomeTeam": "Nott'm Forest",
+   "AwayTeam": "Man Utd",
+   "Group": null,
+   "HomeTeamScore": null,
+   "AwayTeamScore": null,
+   "Winner": ""
+  },
+  {
+   "MatchNumber": 254,
+   "RoundNumber": 26,
+   "DateUtc": "2027-02-22 20:00:00Z",
+   "Location": "American Express Stadium",
+   "HomeTeam": "Brighton",
+   "AwayTeam": "Spurs",
+   "Group": null,
+   "HomeTeamScore": null,
+   "AwayTeamScore": null,
+   "Winner": ""
+  },
+  {
+   "MatchNumber": 265,
    "RoundNumber": 27,
-   "DateUtc": "2027-02-27 15:00:00Z",
-   "Location": "Villa Park",
-   "HomeTeam": "Aston Villa",
-   "AwayTeam": "Chelsea",
+   "DateUtc": "2027-02-26 20:00:00Z",
+   "Location": "Craven Cottage",
+   "HomeTeam": "Fulham",
+   "AwayTeam": "Leeds",
+   "Group": null,
+   "HomeTeamScore": null,
+   "AwayTeamScore": null,
+   "Winner": ""
+  },
+  {
+   "MatchNumber": 266,
+   "RoundNumber": 27,
+   "DateUtc": "2027-02-27 12:30:00Z",
+   "Location": "MKM Stadium",
+   "HomeTeam": "Hull",
+   "AwayTeam": "Man City",
    "Group": null,
    "HomeTeamScore": null,
    "AwayTeamScore": null,
@@ -3171,48 +3183,12 @@
    "Winner": ""
   },
   {
-   "MatchNumber": 265,
-   "RoundNumber": 27,
-   "DateUtc": "2027-02-27 15:00:00Z",
-   "Location": "Craven Cottage",
-   "HomeTeam": "Fulham",
-   "AwayTeam": "Leeds",
-   "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
-  },
-  {
-   "MatchNumber": 266,
-   "RoundNumber": 27,
-   "DateUtc": "2027-02-27 15:00:00Z",
-   "Location": "MKM Stadium",
-   "HomeTeam": "Hull",
-   "AwayTeam": "Man City",
-   "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
-  },
-  {
    "MatchNumber": 267,
    "RoundNumber": 27,
    "DateUtc": "2027-02-27 15:00:00Z",
    "Location": "Portman Road",
    "HomeTeam": "Ipswich",
    "AwayTeam": "Brighton",
-   "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
-  },
-  {
-   "MatchNumber": 268,
-   "RoundNumber": 27,
-   "DateUtc": "2027-02-27 15:00:00Z",
-   "Location": "Old Trafford",
-   "HomeTeam": "Man Utd",
-   "AwayTeam": "Arsenal",
    "Group": null,
    "HomeTeamScore": null,
    "AwayTeamScore": null,
@@ -3233,10 +3209,34 @@
   {
    "MatchNumber": 270,
    "RoundNumber": 27,
-   "DateUtc": "2027-02-27 15:00:00Z",
+   "DateUtc": "2027-02-27 17:30:00Z",
    "Location": "Tottenham Hotspur Stadium",
    "HomeTeam": "Spurs",
    "AwayTeam": "Liverpool",
+   "Group": null,
+   "HomeTeamScore": null,
+   "AwayTeamScore": null,
+   "Winner": ""
+  },
+  {
+   "MatchNumber": 261,
+   "RoundNumber": 27,
+   "DateUtc": "2027-02-28 14:00:00Z",
+   "Location": "Villa Park",
+   "HomeTeam": "Aston Villa",
+   "AwayTeam": "Chelsea",
+   "Group": null,
+   "HomeTeamScore": null,
+   "AwayTeamScore": null,
+   "Winner": ""
+  },
+  {
+   "MatchNumber": 268,
+   "RoundNumber": 27,
+   "DateUtc": "2027-02-28 16:30:00Z",
+   "Location": "Old Trafford",
+   "HomeTeam": "Man Utd",
+   "AwayTeam": "Arsenal",
    "Group": null,
    "HomeTeamScore": null,
    "AwayTeamScore": null,
