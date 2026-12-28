@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-27",
+"generated": "2026-12-28",
 "last_reviewed": "2026-12-22",
-"last_updated": "2026-12-27",
+"last_updated": "2026-12-28",
 "track": {
 "retrodiction_calls": 28,
 "retrodiction_correct": 28,
@@ -35,7 +35,7 @@
 }
 },
 "scoring": {
-"generated": "2026-12-27",
+"generated": "2026-12-28",
 "overall_binary": {
 "n": 208,
 "brier": 0.1372,
@@ -107,17 +107,17 @@
 "note": "M_research (LLM research-forecaster) scored on calibrated p_research; same questions may also appear under india/world via their own instruments - each instrument answers for itself"
 },
 "matches": {
-"n": 87,
-"brier": 0.6328,
-"log": -1.0497,
+"n": 90,
+"brier": 0.6348,
+"log": -1.0508,
 "note": "three-way Brier, scale 0-2 (uniform ref 0.667); never pooled with binary"
 },
 "matches_skill_model_vs_market": {
-"n_matches": 76,
+"n_matches": 79,
 "n_matchweeks": 8,
-"brier_model": 0.6116,
-"brier_market": 0.6116,
-"edge": 0.0001,
+"brier_model": 0.6146,
+"brier_market": 0.6114,
+"edge": -0.0032,
 "matchweeks": [
 {
 "matchweek": 9,
@@ -177,14 +177,15 @@
 },
 {
 "matchweek": 17,
-"n": 7,
-"brier_model": 0.6313,
-"brier_market": 0.6658,
-"edge": 0.0346,
-"winner": "model"
+"n": 10,
+"brier_model": 0.6495,
+"brier_market": 0.6481,
+"edge": -0.0015,
+"winner": "market"
 }
 ],
-"note": "3-way Brier (0-2 scale) on identical matches; edge > 0 means the model beats the de-vigged market"
+"note": "3-way Brier (0-2 scale) on identical matches; edge > 0 means the model beats the de-vigged market",
+"recommendation": "market has beaten the model in most matchweeks over >= 5 weeks - consider blending model and market for the published pick (USER decision; pick source unchanged until then)"
 },
 "calibration": [
 {
@@ -195,27 +196,27 @@
 },
 {
 "bin": "5-20%",
-"n": 56,
-"claimed": 0.145,
-"realized": 0.214
+"n": 58,
+"claimed": 0.144,
+"realized": 0.224
 },
 {
 "bin": "20-40%",
-"n": 163,
+"n": 167,
 "claimed": 0.27,
-"realized": 0.319
+"realized": 0.311
 },
 {
 "bin": "40-60%",
-"n": 83,
+"n": 85,
 "claimed": 0.485,
-"realized": 0.458
+"realized": 0.471
 },
 {
 "bin": "60-80%",
-"n": 38,
-"claimed": 0.703,
-"realized": 0.658
+"n": 39,
+"claimed": 0.704,
+"realized": 0.641
 },
 {
 "bin": "80-95%",
@@ -238,10 +239,10 @@
 "us_races": 138,
 "research": 3
 },
-"match_events": 261,
-"match_events_note": "87 resolved football matches x 3 outcomes (H/D/A), binary events for calibration only",
-"total": 469,
-"cutoff": "2026-12-27",
+"match_events": 270,
+"match_events_note": "90 resolved football matches x 3 outcomes (H/D/A), binary events for calibration only",
+"total": 478,
+"cutoff": "2026-12-28",
 "revisions": "the scored probability per question is the latest run that PREDATES its resolution (a live forecast's last pre-event lock); a re-run timestamped on or after the result is never scored. Blind/backtest runs all postdate resolution and score their latest run.",
 "voids": "VOID resolutions (e.g. a curtailed season with no official champion) are excluded and logged; WATCH rows ARE scored",
 "scoring_policy": "per question the OUTCOME comes from the latest resolved row, but the scored PROBABILITIES come from the latest run that predates the resolution date (a live forecast's last pre-event lock); a re-run timestamped on/after the result can never become the scored row. Blind/backtest runs all postdate resolution, so they score their latest run as before. scores.csv carries lead_days + cohort per row.",
@@ -304,6 +305,18 @@
 }
 },
 "changelog": [
+{
+"date": "2026-12-28",
+"entries": [
+{
+"title": "Scored Premier League matchweek 17",
+"items": [
+"3 fixtures resolved: favourites 2/3, mean 3-way Brier 0.692 (0.667 = guessing)"
+],
+"kind": "ledger"
+}
+]
+},
 {
 "date": "2026-12-27",
 "entries": [
@@ -3163,7 +3176,7 @@
 "state": "Premier League",
 "st": "",
 "year": 2027,
-"status": "live",
+"status": "resolved-forward",
 "domain": "Football",
 "kind": "matches",
 "title": "Premier League 2026-27 \u00b7 Matchweek 17",
@@ -3255,9 +3268,9 @@
 "pH": 0.3,
 "pD": 0.25,
 "pA": 0.44,
-"outcome": null,
-"brier": null,
-"fav_hit": null
+"outcome": "A",
+"brier": 0.465,
+"fav_hit": true
 },
 {
 "home": "Man Utd",
@@ -3266,9 +3279,9 @@
 "pH": 0.51,
 "pD": 0.24,
 "pA": 0.24,
-"outcome": null,
-"brier": null,
-"fav_hit": null
+"outcome": "H",
+"brier": 0.354,
+"fav_hit": true
 },
 {
 "home": "Crystal Palace",
@@ -3277,15 +3290,15 @@
 "pH": 0.08,
 "pD": 0.17,
 "pA": 0.75,
-"outcome": null,
-"brier": null,
-"fav_hit": null
+"outcome": "D",
+"brier": 1.257,
+"fav_hit": false
 }
 ],
 "mw_summary": {
-"n": 7,
-"brier3": 0.631,
-"fav_hits": 3
+"n": 10,
+"brier3": 0.65,
+"fav_hits": 5
 },
 "flags": [
 "Single-instrument model forecasts (shrunk-PPG Poisson, stated priors): scored on Brier/log, never gate-CALLed.",

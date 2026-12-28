@@ -1,6 +1,6 @@
 {
  "source": "https://fixturedownload.com/feed/json/epl-2026",
- "fetched_utc": "2026-12-27T12:15:15+00:00",
+ "fetched_utc": "2026-12-28T14:57:54+00:00",
  "fixtures": [
   {
    "MatchNumber": 1,
@@ -2014,9 +2014,9 @@
    "HomeTeam": "Coventry",
    "AwayTeam": "Chelsea",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 1,
+   "AwayTeamScore": 3,
+   "Winner": "Chelsea"
   },
   {
    "MatchNumber": 168,
@@ -2026,9 +2026,9 @@
    "HomeTeam": "Man Utd",
    "AwayTeam": "Nott'm Forest",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 2,
+   "AwayTeamScore": 0,
+   "Winner": "Man Utd"
   },
   {
    "MatchNumber": 163,
@@ -2038,9 +2038,9 @@
    "HomeTeam": "Crystal Palace",
    "AwayTeam": "Arsenal",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 1,
+   "AwayTeamScore": 1,
+   "Winner": "Draw"
   },
   {
    "MatchNumber": 176,
