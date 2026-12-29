@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-28",
+"generated": "2026-12-29",
 "last_reviewed": "2026-12-22",
 "last_updated": "2026-12-28",
 "track": {
@@ -35,7 +35,7 @@
 }
 },
 "scoring": {
-"generated": "2026-12-28",
+"generated": "2026-12-29",
 "overall_binary": {
 "n": 208,
 "brier": 0.1372,
