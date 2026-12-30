@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-29",
+"generated": "2026-12-30",
 "last_reviewed": "2026-12-22",
-"last_updated": "2026-12-28",
+"last_updated": "2026-12-30",
 "track": {
 "retrodiction_calls": 28,
 "retrodiction_correct": 28,
@@ -35,7 +35,7 @@
 }
 },
 "scoring": {
-"generated": "2026-12-29",
+"generated": "2026-12-30",
 "overall_binary": {
 "n": 208,
 "brier": 0.1372,
@@ -107,9 +107,9 @@
 "note": "M_research (LLM research-forecaster) scored on calibrated p_research; same questions may also appear under india/world via their own instruments - each instrument answers for itself"
 },
 "matches": {
-"n": 90,
-"brier": 0.6348,
-"log": -1.0508,
+"n": 93,
+"brier": 0.6403,
+"log": -1.0584,
 "note": "three-way Brier, scale 0-2 (uniform ref 0.667); never pooled with binary"
 },
 "matches_skill_model_vs_market": {
@@ -202,15 +202,15 @@
 },
 {
 "bin": "20-40%",
-"n": 167,
-"claimed": 0.27,
-"realized": 0.311
+"n": 174,
+"claimed": 0.271,
+"realized": 0.316
 },
 {
 "bin": "40-60%",
-"n": 85,
+"n": 87,
 "claimed": 0.485,
-"realized": 0.471
+"realized": 0.46
 },
 {
 "bin": "60-80%",
@@ -239,10 +239,10 @@
 "us_races": 138,
 "research": 3
 },
-"match_events": 270,
-"match_events_note": "90 resolved football matches x 3 outcomes (H/D/A), binary events for calibration only",
-"total": 478,
-"cutoff": "2026-12-28",
+"match_events": 279,
+"match_events_note": "93 resolved football matches x 3 outcomes (H/D/A), binary events for calibration only",
+"total": 487,
+"cutoff": "2026-12-30",
 "revisions": "the scored probability per question is the latest run that PREDATES its resolution (a live forecast's last pre-event lock); a re-run timestamped on or after the result is never scored. Blind/backtest runs all postdate resolution and score their latest run.",
 "voids": "VOID resolutions (e.g. a curtailed season with no official champion) are excluded and logged; WATCH rows ARE scored",
 "scoring_policy": "per question the OUTCOME comes from the latest resolved row, but the scored PROBABILITIES come from the latest run that predates the resolution date (a live forecast's last pre-event lock); a re-run timestamped on/after the result can never become the scored row. Blind/backtest runs all postdate resolution, so they score their latest run as before. scores.csv carries lead_days + cohort per row.",
@@ -305,6 +305,18 @@
 }
 },
 "changelog": [
+{
+"date": "2026-12-30",
+"entries": [
+{
+"title": "Scored Premier League matchweek 18",
+"items": [
+"3 fixtures resolved: favourites 0/3, mean 3-way Brier 0.806 (0.667 = guessing)"
+],
+"kind": "ledger"
+}
+]
+},
 {
 "date": "2026-12-28",
 "entries": [
@@ -3331,9 +3343,9 @@
 "pH": 0.3,
 "pD": 0.25,
 "pA": 0.45,
-"outcome": null,
-"brier": null,
-"fav_hit": null
+"outcome": "D",
+"brier": 0.85,
+"fav_hit": false
 },
 {
 "home": "Hull",
@@ -3342,9 +3354,9 @@
 "pH": 0.39,
 "pD": 0.26,
 "pA": 0.36,
-"outcome": null,
-"brier": null,
-"fav_hit": null
+"outcome": "A",
+"brier": 0.63,
+"fav_hit": false
 },
 {
 "home": "Everton",
@@ -3353,9 +3365,9 @@
 "pH": 0.21,
 "pD": 0.23,
 "pA": 0.55,
-"outcome": null,
-"brier": null,
-"fav_hit": null
+"outcome": "D",
+"brier": 0.939,
+"fav_hit": false
 },
 {
 "home": "Newcastle",
@@ -3435,7 +3447,11 @@
 "fav_hit": null
 }
 ],
-"mw_summary": null,
+"mw_summary": {
+"n": 3,
+"brier3": 0.806,
+"fav_hits": 0
+},
 "flags": [
 "Single-instrument model forecasts (shrunk-PPG Poisson, stated priors): scored on Brier/log, never gate-CALLed.",
 "Three-way Brier scale 0-2; uniform guess scores 0.667."

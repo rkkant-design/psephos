@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "overall_binary": {
   "n": 208,
   "brier": 0.1372,
@@ -71,9 +71,9 @@
   "note": "M_research (LLM research-forecaster) scored on calibrated p_research; same questions may also appear under india/world via their own instruments - each instrument answers for itself"
  },
  "matches": {
-  "n": 90,
-  "brier": 0.6348,
-  "log": -1.0508,
+  "n": 93,
+  "brier": 0.6403,
+  "log": -1.0584,
   "note": "three-way Brier, scale 0-2 (uniform ref 0.667); never pooled with binary"
  },
  "matches_skill_model_vs_market": {
@@ -166,15 +166,15 @@
   },
   {
    "bin": "20-40%",
-   "n": 167,
-   "claimed": 0.27,
-   "realized": 0.311
+   "n": 174,
+   "claimed": 0.271,
+   "realized": 0.316
   },
   {
    "bin": "40-60%",
-   "n": 85,
+   "n": 87,
    "claimed": 0.485,
-   "realized": 0.471
+   "realized": 0.46
   },
   {
    "bin": "60-80%",
@@ -203,10 +203,10 @@
    "us_races": 138,
    "research": 3
   },
-  "match_events": 270,
-  "match_events_note": "90 resolved football matches x 3 outcomes (H/D/A), binary events for calibration only",
-  "total": 478,
-  "cutoff": "2026-12-28",
+  "match_events": 279,
+  "match_events_note": "93 resolved football matches x 3 outcomes (H/D/A), binary events for calibration only",
+  "total": 487,
+  "cutoff": "2026-12-30",
   "revisions": "the scored probability per question is the latest run that PREDATES its resolution (a live forecast's last pre-event lock); a re-run timestamped on or after the result is never scored. Blind/backtest runs all postdate resolution and score their latest run.",
   "voids": "VOID resolutions (e.g. a curtailed season with no official champion) are excluded and logged; WATCH rows ARE scored",
   "scoring_policy": "per question the OUTCOME comes from the latest resolved row, but the scored PROBABILITIES come from the latest run that predates the resolution date (a live forecast's last pre-event lock); a re-run timestamped on/after the result can never become the scored row. Blind/backtest runs all postdate resolution, so they score their latest run as before. scores.csv carries lead_days + cohort per row.",
