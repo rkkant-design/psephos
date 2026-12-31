@@ -1,11 +1,11 @@
 {
  "forecast_id": "EPL2027",
- "checked_at_utc": "2026-12-22T04:50:32+00:00",
+ "checked_at_utc": "2026-12-31T08:45:36+00:00",
  "min_reachable": 2,
  "questions": [
   {
    "q": "Man City win the title",
-   "reachable": 5,
+   "reachable": 9,
    "grounded": true,
    "sources": [
     {
@@ -14,22 +14,42 @@
      "status": 200
     },
     {
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/se121880/2026-2027/spiele-und-ergebnisse",
+     "url": "https://fixturedownload.com/feed/json/epl-2026",
      "class": "ok",
      "status": 200
     },
     {
-     "url": "https://www.skysports.com/football/news/13625888/man-city-2-1-hull-enzo-maresca-says-he-was-shaking-after-gianluigi-donnarumma-error",
+     "url": "https://www.skysports.com/football/everton-vs-manchester-city/559617",
      "class": "ok",
      "status": 200
     },
     {
-     "url": "https://www.skysports.com/football/news/13626611/man-city-charges-appeal-hearing-concludes-as-club-awaits-decision-over-premier-league-rule-breaches",
+     "url": "https://www.sportsjoe.ie/football/enzo-maresca-man-city-everton-368363",
+     "class": "ok",
+     "status": 200
+    },
+    {
+     "url": "https://www.goal.com/en/news/man-city-appeal-hearing-114-premier-league-rule-breaches-ends-january-verdict-looms-points-deduction-threat/blt5c33197a3fd7d9e2",
+     "class": "ok",
+     "status": 200
+    },
+    {
+     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
+     "class": "ok",
+     "status": 200
+    },
+    {
+     "url": "https://journalarta.com/en/2026/12/25/arsenal-six-point-christmas-lead-premier-league-title/",
      "class": "ok",
      "status": 200
     },
     {
      "url": "https://www.premierleague.com/en/news/4475268/how-many-teams-have-won-premier-league-title-from-six-points-behind-leaders-after-12-matches",
+     "class": "ok",
+     "status": 200
+    },
+    {
+     "url": "https://www.cafonline.com/afcon/news/road-to-east-africa-caf-announces-kick-off-final-and-qualifiers-dates-for-the-totalenergies-caf-africa-cup-of-nations-pamoja-2027/",
      "class": "ok",
      "status": 200
     }
@@ -37,7 +57,7 @@
   },
   {
    "q": "Arsenal win the title",
-   "reachable": 6,
+   "reachable": 9,
    "grounded": true,
    "sources": [
     {
@@ -46,27 +66,42 @@
      "status": 200
     },
     {
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/se121880/2026-2027/spiele-und-ergebnisse",
+     "url": "https://fixturedownload.com/feed/json/epl-2026",
      "class": "ok",
      "status": 200
     },
     {
-     "url": "https://www.justarsenal.com/match-report-arsenal-survive-manchester-united-scare-to-move-six-points-clear/428122",
+     "url": "https://www.espn.com/soccer/report/_/gameId/401879191",
      "class": "ok",
      "status": 200
     },
     {
-     "url": "https://thefalse9.com/2026/12/arsenal-news-today-21-december-2026.html",
+     "url": "https://britbrief.co.uk/sports/football/arsenal-injury-update-saka-lewis-skelly-mosquera-latest.html",
      "class": "ok",
      "status": 200
     },
     {
-     "url": "https://www.skysports.com/football/news/13626611/man-city-charges-appeal-hearing-concludes-as-club-awaits-decision-over-premier-league-rule-breaches",
+     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
+     "class": "ok",
+     "status": 200
+    },
+    {
+     "url": "https://www.goal.com/en/news/man-city-appeal-hearing-114-premier-league-rule-breaches-ends-january-verdict-looms-points-deduction-threat/blt5c33197a3fd7d9e2",
+     "class": "ok",
+     "status": 200
+    },
+    {
+     "url": "https://journalarta.com/en/2026/12/25/arsenal-six-point-christmas-lead-premier-league-title/",
      "class": "ok",
      "status": 200
     },
     {
      "url": "https://www.premierleague.com/en/news/4475268/how-many-teams-have-won-premier-league-title-from-six-points-behind-leaders-after-12-matches",
+     "class": "ok",
+     "status": 200
+    },
+    {
+     "url": "https://www.cafonline.com/afcon/news/road-to-east-africa-caf-announces-kick-off-final-and-qualifiers-dates-for-the-totalenergies-caf-africa-cup-of-nations-pamoja-2027/",
      "class": "ok",
      "status": 200
     }
@@ -74,7 +109,7 @@
   },
   {
    "q": "Winner in {Man City, Arsenal}",
-   "reachable": 4,
+   "reachable": 7,
    "grounded": true,
    "sources": [
     {
@@ -83,17 +118,32 @@
      "status": 200
     },
     {
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/se121880/2026-2027/spiele-und-ergebnisse",
+     "url": "https://fixturedownload.com/feed/json/epl-2026",
      "class": "ok",
      "status": 200
     },
     {
-     "url": "https://www.skysports.com/football/news/13626611/man-city-charges-appeal-hearing-concludes-as-club-awaits-decision-over-premier-league-rule-breaches",
+     "url": "https://www.skysports.com/football/everton-vs-manchester-city/559617",
      "class": "ok",
      "status": 200
     },
     {
-     "url": "https://www.espn.com/soccer/report/_/gameId/401878739",
+     "url": "https://www.skysports.com/football/news/13626739/tottenham-1-1-brighton-omar-marmoush-scores-but-misses-big-chance-as-spurs-wastefulness-costs-them-win",
+     "class": "ok",
+     "status": 200
+    },
+    {
+     "url": "https://www.skysports.com/football/aston-villa-vs-liverpool/report/559614",
+     "class": "ok",
+     "status": 200
+    },
+    {
+     "url": "https://www.goal.com/en/news/man-city-appeal-hearing-114-premier-league-rule-breaches-ends-january-verdict-looms-points-deduction-threat/blt5c33197a3fd7d9e2",
+     "class": "ok",
+     "status": 200
+    },
+    {
+     "url": "https://journalarta.com/en/2026/12/25/arsenal-six-point-christmas-lead-premier-league-title/",
      "class": "ok",
      "status": 200
     }
@@ -101,7 +151,7 @@
   },
   {
    "q": "Liverpool win the title",
-   "reachable": 5,
+   "reachable": 7,
    "grounded": true,
    "sources": [
     {
@@ -110,17 +160,22 @@
      "status": 200
     },
     {
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/se121880/2026-2027/spiele-und-ergebnisse",
+     "url": "https://fixturedownload.com/feed/json/epl-2026",
      "class": "ok",
      "status": 200
     },
     {
-     "url": "https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace",
+     "url": "https://www.skysports.com/football/aston-villa-vs-liverpool/report/559614",
      "class": "ok",
      "status": 200
     },
     {
-     "url": "https://www.skysports.com/football/news/13626611/man-city-charges-appeal-hearing-concludes-as-club-awaits-decision-over-premier-league-rule-breaches",
+     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
+     "class": "ok",
+     "status": 200
+    },
+    {
+     "url": "https://www.goal.com/en/news/man-city-appeal-hearing-114-premier-league-rule-breaches-ends-january-verdict-looms-points-deduction-threat/blt5c33197a3fd7d9e2",
      "class": "ok",
      "status": 200
     },
@@ -128,12 +183,17 @@
      "url": "https://www.premierleague.com/en/news/4475268/how-many-teams-have-won-premier-league-title-from-six-points-behind-leaders-after-12-matches",
      "class": "ok",
      "status": 200
+    },
+    {
+     "url": "https://www.cafonline.com/afcon/news/road-to-east-africa-caf-announces-kick-off-final-and-qualifiers-dates-for-the-totalenergies-caf-africa-cup-of-nations-pamoja-2027/",
+     "class": "ok",
+     "status": 200
     }
    ]
   },
   {
    "q": "Winner from current top 5",
-   "reachable": 4,
+   "reachable": 8,
    "grounded": true,
    "sources": [
     {
@@ -142,17 +202,37 @@
      "status": 200
     },
     {
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/se121880/2026-2027/spiele-und-ergebnisse",
+     "url": "https://fixturedownload.com/feed/json/epl-2026",
      "class": "ok",
      "status": 200
     },
     {
-     "url": "https://www.espn.com/soccer/report/_/gameId/401878739",
+     "url": "https://www.skysports.com/football/news/13626739/tottenham-1-1-brighton-omar-marmoush-scores-but-misses-big-chance-as-spurs-wastefulness-costs-them-win",
      "class": "ok",
      "status": 200
     },
     {
-     "url": "https://www.skysports.com/football/news/13626611/man-city-charges-appeal-hearing-concludes-as-club-awaits-decision-over-premier-league-rule-breaches",
+     "url": "https://www.livescore.com/en/news/football/team/brighton/daily/wednesday-brighton-daily-news-20261230/",
+     "class": "ok",
+     "status": 200
+    },
+    {
+     "url": "https://www.espn.com/soccer/report/_/gameId/401879189",
+     "class": "ok",
+     "status": 200
+    },
+    {
+     "url": "https://www.goal.com/en/news/man-city-appeal-hearing-114-premier-league-rule-breaches-ends-january-verdict-looms-points-deduction-threat/blt5c33197a3fd7d9e2",
+     "class": "ok",
+     "status": 200
+    },
+    {
+     "url": "https://journalarta.com/en/2026/12/25/arsenal-six-point-christmas-lead-premier-league-title/",
+     "class": "ok",
+     "status": 200
+    },
+    {
+     "url": "https://www.premierleague.com/en/news/4475268/how-many-teams-have-won-premier-league-title-from-six-points-behind-leaders-after-12-matches",
      "class": "ok",
      "status": 200
     }

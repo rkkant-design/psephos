@@ -1,6 +1,6 @@
 {
  "source": "https://fixturedownload.com/feed/json/epl-2026",
- "fetched_utc": "2026-12-30T13:16:57+00:00",
+ "fetched_utc": "2026-12-31T08:42:34+00:00",
  "fixtures": [
   {
    "MatchNumber": 1,
@@ -2086,9 +2086,9 @@
    "HomeTeam": "Coventry",
    "AwayTeam": "Brentford",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 1,
+   "AwayTeamScore": 3,
+   "Winner": "Brentford"
   },
   {
    "MatchNumber": 173,
@@ -2098,9 +2098,9 @@
    "HomeTeam": "Crystal Palace",
    "AwayTeam": "Bournemouth",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 0,
+   "AwayTeamScore": 2,
+   "Winner": "Bournemouth"
   },
   {
    "MatchNumber": 175,
@@ -2110,9 +2110,9 @@
    "HomeTeam": "Fulham",
    "AwayTeam": "Arsenal",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 1,
+   "AwayTeamScore": 2,
+   "Winner": "Arsenal"
   },
   {
    "MatchNumber": 178,
@@ -2122,9 +2122,9 @@
    "HomeTeam": "Man Utd",
    "AwayTeam": "Sunderland",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 2,
+   "AwayTeamScore": 0,
+   "Winner": "Man Utd"
   },
   {
    "MatchNumber": 179,
@@ -2134,9 +2134,9 @@
    "HomeTeam": "Newcastle",
    "AwayTeam": "Nott'm Forest",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 2,
+   "AwayTeamScore": 2,
+   "Winner": "Draw"
   },
   {
    "MatchNumber": 171,
@@ -2146,9 +2146,9 @@
    "HomeTeam": "Aston Villa",
    "AwayTeam": "Liverpool",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 2,
+   "AwayTeamScore": 5,
+   "Winner": "Liverpool"
   },
   {
    "MatchNumber": 177,
@@ -2158,9 +2158,9 @@
    "HomeTeam": "Ipswich",
    "AwayTeam": "Chelsea",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 0,
+   "AwayTeamScore": 4,
+   "Winner": "Chelsea"
   },
   {
    "MatchNumber": 186,

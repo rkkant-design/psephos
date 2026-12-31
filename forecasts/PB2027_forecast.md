@@ -1,6 +1,6 @@
 # Forecast: Punjab Assembly 2027
 
-**Freeze:** 2026-12-22 · **Run:** 2026-12-22T04:51:13+00:00 · **SHA256:** `9c7a1b72a91b303d…` (full hash in ledger.csv)
+**Freeze:** 2026-12-31 · **Run:** 2026-12-31T08:44:53+00:00 · **SHA256:** `575632a8a25b2f83…` (full hash in ledger.csv)
 
 Params: α=0.467 σ_c=12.31 τ=0.5 σ_state M2=6.3 M3=6.0 (UNRATED agencies)
 
@@ -8,30 +8,30 @@ Params: α=0.467 σ_c=12.31 τ=0.5 σ_state M2=6.3 M3=6.0 (UNRATED agencies)
 
 | bloc | baseline (reblocked) | GE | M2 | M3 (corrected polls) |
 |---|---|---|---|---|
-| AAP | 42.3 | 26.2 | 34.8 | 35.5 |
-| INC | 23.1 | 26.4 | 24.7 | 25.0 |
-| NDA | 21.8 | 22.8 | 22.3 | 20.3 |
+| AAP | 42.3 | 26.2 | 34.8 | 34.8 |
+| INC | 23.1 | 26.4 | 24.7 | 25.6 |
+| NDA | 21.8 | 22.8 | 22.3 | 19.7 |
 
 ## Seat simulations (10k runs)
 
 | bloc | M2 5–95% (med) | P_maj | P_largest | M3 5–95% (med) | P_maj | P_largest |
 |---|---|---|---|---|---|---|
-| AAP | 36–87 (62) | 0.59 | 0.83 | 40–88 (65) | 0.66 | 0.87 |
-| INC | 11–56 (30) | 0.03 | 0.11 | 13–55 (31) | 0.03 | 0.10 |
-| NDA | 7–48 (22) | 0.01 | 0.06 | 5–41 (18) | 0.00 | 0.02 |
+| AAP | 36–87 (62) | 0.59 | 0.83 | 38–87 (63) | 0.62 | 0.85 |
+| INC | 11–56 (30) | 0.03 | 0.11 | 15–58 (33) | 0.05 | 0.13 |
+| NDA | 7–48 (22) | 0.01 | 0.06 | 5–40 (18) | 0.00 | 0.02 |
 
 ## Gate verdicts (dual, min(M2,M3) ≥ 0.95)
 
 | question | P M2 | P M3 | gate | verdict |
 |---|---|---|---|---|
-| AAP wins majority | 0.591 | 0.663 | 0.591 | **WATCH** |
-| AAP is largest | 0.832 | 0.875 | 0.832 | **WATCH** |
-| INC wins majority | 0.035 | 0.032 | 0.032 | **WATCH-FLAG** |
-| INC is largest | 0.113 | 0.102 | 0.102 | **WATCH** |
-| NDA wins majority | 0.010 | 0.003 | 0.003 | **WATCH-FLAG** |
-| NDA is largest | 0.055 | 0.023 | 0.023 | **WATCH** |
-| NDA (SAD+BJP) under 30 seats | 0.712 | 0.812 | 0.712 | **WATCH** |
-| Winner (largest) in {AAP, INC} | 0.945 | 0.977 | 0.945 | **WATCH** |
+| AAP wins majority | 0.591 | 0.623 | 0.591 | **WATCH** |
+| AAP is largest | 0.832 | 0.846 | 0.832 | **WATCH** |
+| INC wins majority | 0.035 | 0.046 | 0.035 | **WATCH-FLAG** |
+| INC is largest | 0.113 | 0.132 | 0.113 | **WATCH** |
+| NDA wins majority | 0.010 | 0.002 | 0.002 | **WATCH-FLAG** |
+| NDA is largest | 0.055 | 0.022 | 0.022 | **WATCH** |
+| NDA (SAD+BJP) under 30 seats | 0.712 | 0.827 | 0.712 | **WATCH** |
+| Winner (largest) in {AAP, INC} | 0.945 | 0.978 | 0.945 | **WATCH** |
 
 ## Quality flags
 

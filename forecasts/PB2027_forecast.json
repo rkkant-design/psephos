@@ -1,9 +1,9 @@
 {
  "forecast_id": "PB2027",
- "freeze_date": "2026-12-22",
+ "freeze_date": "2026-12-31",
  "new_entrant_flag": {
   "entrant": "Akali Dal (Waris Punjab De) - Amritpal Singh",
-  "evidence": "polling 8.1-14% and holding (SCORE 15-Nov-2026: 11%; Vote Vibe 12-Nov-2026: 8.1%; earlier SCORE 8.5, People's Pulse 14) with zero presence in PB2022 baseline and GE2024; satisfies the N=46 rule 'serious contender invisible to both baseline AE and prior GE'. TN2026/TVK precedent: all CALLs suppressed to WATCH-FLAG.",
+  "evidence": "polling 8.1-14% and holding (Shining India 27-Dec-2026: 8.6%; SCORE 15-Nov-2026: 11%; Vote Vibe 12-Nov-2026: 8.1%; earlier SCORE 8.5, People's Pulse 14) with zero presence in PB2022 baseline and GE2024; satisfies the N=46 rule 'serious contender invisible to both baseline AE and prior GE'. TN2026/TVK precedent: all CALLs suppressed to WATCH-FLAG.",
   "triggered": true
  },
  "params": {
@@ -27,56 +27,56 @@
   {
    "p_gate": 0.5911,
    "p_m2": 0.5911,
-   "p_m3": 0.6632,
+   "p_m3": 0.6232,
    "question": "AAP wins majority",
    "verdict": "WATCH"
   },
   {
    "p_gate": 0.8315,
    "p_m2": 0.8315,
-   "p_m3": 0.8745,
+   "p_m3": 0.8459,
    "question": "AAP is largest",
    "verdict": "WATCH"
   },
   {
-   "p_gate": 0.032,
+   "p_gate": 0.0347,
    "p_m2": 0.0347,
-   "p_m3": 0.032,
+   "p_m3": 0.0463,
    "question": "INC wins majority",
    "verdict": "WATCH-FLAG"
   },
   {
-   "p_gate": 0.1024,
+   "p_gate": 0.1132,
    "p_m2": 0.1132,
-   "p_m3": 0.1024,
+   "p_m3": 0.1321,
    "question": "INC is largest",
    "verdict": "WATCH"
   },
   {
-   "p_gate": 0.0032,
+   "p_gate": 0.0024,
    "p_m2": 0.0103,
-   "p_m3": 0.0032,
+   "p_m3": 0.0024,
    "question": "NDA wins majority",
    "verdict": "WATCH-FLAG"
   },
   {
-   "p_gate": 0.0231,
+   "p_gate": 0.022,
    "p_m2": 0.0553,
-   "p_m3": 0.0231,
+   "p_m3": 0.022,
    "question": "NDA is largest",
    "verdict": "WATCH"
   },
   {
    "p_gate": 0.7124,
    "p_m2": 0.7124,
-   "p_m3": 0.8116,
+   "p_m3": 0.8265,
    "question": "NDA (SAD+BJP) under 30 seats",
    "verdict": "WATCH"
   },
   {
    "p_gate": 0.9447,
    "p_m2": 0.9447,
-   "p_m3": 0.9769,
+   "p_m3": 0.978,
    "question": "Winner (largest) in {AAP, INC}",
    "verdict": "WATCH"
   }
@@ -93,7 +93,7 @@
   ],
   "source": "Election Commission of India official results (results.eci.gov.in), party-wise seat tally at first full declaration of all 117 seats"
  },
- "run_at_utc": "2026-12-22T04:51:13+00:00",
+ "run_at_utc": "2026-12-31T08:44:53+00:00",
  "seats_m2": {
   "AAP": {
    "med": 62,
@@ -119,25 +119,25 @@
  },
  "seats_m3": {
   "AAP": {
-   "med": 65,
-   "p5": 40,
-   "p95": 88,
-   "p_largest": 0.8745,
-   "p_majority": 0.6632
+   "med": 63,
+   "p5": 38,
+   "p95": 87,
+   "p_largest": 0.8459,
+   "p_majority": 0.6232
   },
   "INC": {
-   "med": 31,
-   "p5": 13,
-   "p95": 55,
-   "p_largest": 0.1024,
-   "p_majority": 0.032
+   "med": 33,
+   "p5": 15,
+   "p95": 58,
+   "p_largest": 0.1321,
+   "p_majority": 0.0463
   },
   "NDA": {
    "med": 18,
    "p5": 5,
-   "p95": 41,
-   "p_largest": 0.0231,
-   "p_majority": 0.0032
+   "p95": 40,
+   "p_largest": 0.022,
+   "p_majority": 0.0024
   }
  },
  "state_shares": {
@@ -157,9 +157,9 @@
    "NDA": 22.29
   },
   "m3_pred": {
-   "AAP": 35.5,
-   "INC": 25.03,
-   "NDA": 20.28
+   "AAP": 34.75,
+   "INC": 25.6,
+   "NDA": 19.65
   }
  },
  "title": "Punjab Assembly 2027",

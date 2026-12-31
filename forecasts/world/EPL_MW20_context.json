@@ -1,0 +1,64 @@
+{
+ "matchweek": 20,
+ "built_utc": "2026-12-31T08:42:32+00:00",
+ "market": {
+  "source": "oddschecker.com PL coupon best-price 1X2",
+  "source_url": "https://www.oddschecker.com/football/english/premier-league",
+  "fetched_utc": "2026-12-31T08:42:32+00:00",
+  "odds_date": "2026-12-31",
+  "odds_format": "fractional",
+  "note": "Best available price per outcome from the oddschecker PL Match Result coupon, read in the built-in browser 2026-12-31 (~08:50Z), 5-7 days before kickoff. 9 of 10 MW20 fixtures present; Man Utd v Newcastle (M198, 7 Jan 20:00Z) was not yet listed on the coupon and its match page returned 404, so it is omitted (model-only row).",
+  "odds": {
+   "EPL2627-M191": {
+    "home": "57/100",
+    "draw": "7/2",
+    "away": "5/1"
+   },
+   "EPL2627-M192": {
+    "home": "73/100",
+    "draw": "16/5",
+    "away": "15/4"
+   },
+   "EPL2627-M194": {
+    "home": "15/8",
+    "draw": "5/2",
+    "away": "29/20"
+   },
+   "EPL2627-M199": {
+    "home": "8/13",
+    "draw": "3/1",
+    "away": "24/5"
+   },
+   "EPL2627-M200": {
+    "home": "15/4",
+    "draw": "3/1",
+    "away": "7/10"
+   },
+   "EPL2627-M193": {
+    "home": "10/3",
+    "draw": "29/10",
+    "away": "84/100"
+   },
+   "EPL2627-M195": {
+    "home": "49/20",
+    "draw": "53/20",
+    "away": "112/100"
+   },
+   "EPL2627-M196": {
+    "home": "23/20",
+    "draw": "53/20",
+    "away": "23/10"
+   },
+   "EPL2627-M197": {
+    "home": "43/20",
+    "draw": "13/5",
+    "away": "122/100"
+   }
+  }
+ },
+ "midweek_matches": {
+  "source": "ESPN public scoreboard API queried per date 28 Dec 2026 - 7 Jan 2027 (eng.league_cup, eng.fa, uefa.champions, uefa.europa, uefa.europa.conf), fetched 2026-12-31: zero cup or European fixtures in the window. League MW19 (1-3 Jan) falls 2-5 days before every MW20 kickoff, but the protocol lists cup/European fixtures only, so nobody is flagged (open rule question, logged).",
+  "fetched_utc": "2026-12-31T08:42:32+00:00",
+  "matches": []
+ }
+}

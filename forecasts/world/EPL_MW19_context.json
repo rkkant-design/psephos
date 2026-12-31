@@ -1,0 +1,69 @@
+{
+ "matchweek": 19,
+ "built_utc": "2026-12-31T08:42:32+00:00",
+ "market": {
+  "source": "oddschecker.com PL coupon best-price 1X2",
+  "source_url": "https://www.oddschecker.com/football/english/premier-league",
+  "fetched_utc": "2026-12-31T08:42:32+00:00",
+  "odds_date": "2026-12-31",
+  "odds_format": "fractional",
+  "note": "Best available price per outcome from the oddschecker PL Match Result coupon, read in the built-in browser 2026-12-31 (~08:50Z), 1-3 days before kickoff. All 10 MW19 fixtures present; fixture order and kickoff times cross-checked against the feed (page shows IST).",
+  "odds": {
+   "EPL2627-M186": {
+    "home": "17/20",
+    "draw": "13/5",
+    "away": "4/1"
+   },
+   "EPL2627-M184": {
+    "home": "17/20",
+    "draw": "16/5",
+    "away": "310/100"
+   },
+   "EPL2627-M182": {
+    "home": "3/16",
+    "draw": "7/1",
+    "away": "31/2"
+   },
+   "EPL2627-M183": {
+    "home": "13/20",
+    "draw": "57/17",
+    "away": "17/4"
+   },
+   "EPL2627-M187": {
+    "home": "1/4",
+    "draw": "6/1",
+    "away": "21/2"
+   },
+   "EPL2627-M189": {
+    "home": "93/100",
+    "draw": "13/5",
+    "away": "17/5"
+   },
+   "EPL2627-M190": {
+    "home": "1/1",
+    "draw": "12/5",
+    "away": "31/10"
+   },
+   "EPL2627-M181": {
+    "home": "13/10",
+    "draw": "11/4",
+    "away": "19/10"
+   },
+   "EPL2627-M185": {
+    "home": "4/5",
+    "draw": "31/10",
+    "away": "13/4"
+   },
+   "EPL2627-M188": {
+    "home": "7/10",
+    "draw": "330/100",
+    "away": "15/4"
+   }
+  }
+ },
+ "midweek_matches": {
+  "source": "ESPN public scoreboard API queried per date 28 Dec 2026 - 7 Jan 2027 (eng.league_cup, eng.fa, uefa.champions, uefa.europa, uefa.europa.conf), fetched 2026-12-31: zero cup or European fixtures in the window. League MW18 (29-30 Dec) falls 2-4 days before every MW19 kickoff, but the protocol lists cup/European fixtures only, so nobody is flagged (open rule question, logged).",
+  "fetched_utc": "2026-12-31T08:42:32+00:00",
+  "matches": []
+ }
+}
