@@ -1,6 +1,6 @@
 {
  "source": "https://fixturedownload.com/feed/json/epl-2026",
- "fetched_utc": "2026-12-31T08:42:34+00:00",
+ "fetched_utc": "2027-01-02T12:44:19+00:00",
  "fixtures": [
   {
    "MatchNumber": 1,
@@ -2170,9 +2170,9 @@
    "HomeTeam": "Leeds",
    "AwayTeam": "Everton",
    "Group": null,
-   "HomeTeamScore": null,
-   "AwayTeamScore": null,
-   "Winner": ""
+   "HomeTeamScore": 3,
+   "AwayTeamScore": 1,
+   "Winner": "Leeds"
   },
   {
    "MatchNumber": 184,

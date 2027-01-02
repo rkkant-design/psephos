@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31",
+ "generated": "2027-01-02",
  "overall_binary": {
   "n": 208,
   "brier": 0.1372,
@@ -71,17 +71,17 @@
   "note": "M_research (LLM research-forecaster) scored on calibrated p_research; same questions may also appear under india/world via their own instruments - each instrument answers for itself"
  },
  "matches": {
-  "n": 100,
-  "brier": 0.6296,
-  "log": -1.0429,
+  "n": 101,
+  "brier": 0.626,
+  "log": -1.038,
   "note": "three-way Brier, scale 0-2 (uniform ref 0.667); never pooled with binary"
  },
  "matches_skill_model_vs_market": {
-  "n_matches": 79,
-  "n_matchweeks": 8,
-  "brier_model": 0.6146,
-  "brier_market": 0.6114,
-  "edge": -0.0032,
+  "n_matches": 80,
+  "n_matchweeks": 9,
+  "brier_model": 0.6103,
+  "brier_market": 0.6079,
+  "edge": -0.0023,
   "matchweeks": [
    {
     "matchweek": 9,
@@ -146,6 +146,14 @@
     "brier_market": 0.6481,
     "edge": -0.0015,
     "winner": "market"
+   },
+   {
+    "matchweek": 19,
+    "n": 1,
+    "brier_model": 0.2676,
+    "brier_market": 0.3331,
+    "edge": 0.0655,
+    "winner": "model"
    }
   ],
   "note": "3-way Brier (0-2 scale) on identical matches; edge > 0 means the model beats the de-vigged market",
@@ -160,21 +168,21 @@
   },
   {
    "bin": "5-20%",
-   "n": 61,
+   "n": 62,
    "claimed": 0.145,
-   "realized": 0.213
+   "realized": 0.21
   },
   {
    "bin": "20-40%",
-   "n": 185,
+   "n": 186,
    "claimed": 0.27,
-   "realized": 0.308
+   "realized": 0.306
   },
   {
    "bin": "40-60%",
-   "n": 93,
-   "claimed": 0.485,
-   "realized": 0.473
+   "n": 94,
+   "claimed": 0.486,
+   "realized": 0.479
   },
   {
    "bin": "60-80%",
@@ -203,10 +211,10 @@
    "us_races": 138,
    "research": 3
   },
-  "match_events": 300,
-  "match_events_note": "100 resolved football matches x 3 outcomes (H/D/A), binary events for calibration only",
-  "total": 508,
-  "cutoff": "2026-12-31",
+  "match_events": 303,
+  "match_events_note": "101 resolved football matches x 3 outcomes (H/D/A), binary events for calibration only",
+  "total": 511,
+  "cutoff": "2027-01-02",
   "revisions": "the scored probability per question is the latest run that PREDATES its resolution (a live forecast's last pre-event lock); a re-run timestamped on or after the result is never scored. Blind/backtest runs all postdate resolution and score their latest run.",
   "voids": "VOID resolutions (e.g. a curtailed season with no official champion) are excluded and logged; WATCH rows ARE scored",
   "scoring_policy": "per question the OUTCOME comes from the latest resolved row, but the scored PROBABILITIES come from the latest run that predates the resolution date (a live forecast's last pre-event lock); a re-run timestamped on/after the result can never become the scored row. Blind/backtest runs all postdate resolution, so they score their latest run as before. scores.csv carries lead_days + cohort per row.",
@@ -232,5 +240,40 @@
   "Every resolved pre-registered probability is scored - WATCH rows included. Hit-rate on CALLs alone is gameable by abstention; this table is not.",
   "Binary Brier: 0 perfect, 0.25 = always saying 50%, 1 = certain and wrong. Log scores use p clipped at 1e-4.",
   "Latest run per question is the scored row (re-runs supersede by timestamp, same rule as the ledger)."
- ]
+ ],
+ "correlation": {
+  "n": 154,
+  "error_corr": 0.745,
+  "codir_miss": 0.1299,
+  "codir_independent": 0.0675,
+  "codir_ratio": 1.92,
+  "formula": "error_i = p_i - outcome (outcome in {0,1}); 'backed the wrong winner' = p_i on the wrong side of 0.5. Co-miss = P(both wrong), baseline = P(M2 wrong) x P(M3 wrong) under independence. error_corr is the Pearson correlation of the signed residuals (carries a common-mode floor from sharing the realized outcome - the very risk being measured).",
+  "note": "Measured on every resolved question where both instruments forecast. The directional co-miss has a matched independence baseline; we do not report a raw same-sign rate because for binary outcomes it is mechanical.",
+  "by_cohort": [
+   {
+    "source": "forward_resolved",
+    "n": 26,
+    "error_corr": 0.962,
+    "codir_miss": 0.3077,
+    "codir_independent": 0.1775,
+    "codir_ratio": 1.73
+   },
+   {
+    "source": "retrodiction_n46",
+    "n": 128,
+    "error_corr": 0.663,
+    "codir_miss": 0.0938,
+    "codir_independent": 0.0488,
+    "codir_ratio": 1.92
+   },
+   {
+    "source": "pooled",
+    "n": 154,
+    "error_corr": 0.745,
+    "codir_miss": 0.1299,
+    "codir_independent": 0.0675,
+    "codir_ratio": 1.92
+   }
+  ]
+ }
 }
